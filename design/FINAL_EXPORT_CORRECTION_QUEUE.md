@@ -7,8 +7,8 @@ Recorded November 7, 2026. Source snapshot: 0f42936444d372b3590913bae5be7e06189e
 | Arcadia Beacon I | Widen top clearance around full finial; preserve exact name and observation function. | 321 px measured top clearance in current selected master; FINAL_EXPORT_ARCADIA_BEACON_PRIME_NEXUS_2026-12-02.md | **Closed — current master passes; no derivative needed** |
 | Prime Mind Nexus III | Widen side clearance around complete platform/outer structures; recheck bridges and lettering. | Safe-area v2 measures 30/31/81/74 px left/right/top/bottom; FINAL_EXPORT_ARCADIA_BEACON_PRIME_NEXUS_2026-12-02.md | **Closed — corrected v2 promoted** |
 | Apollo Palace II / Olympian Conservatory III | Review near-symmetric camera against collection isometric style; preserve all stages, audiences and supported tiers if correction needed. | FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md | **Closed — corrected isometric v2 masters promoted** |
-| Lunar Marina Arcology III | Review/widen crown top clearance. | MOONLINE_HARBOR_COLLECTION_QA.md | Open |
-| Tidal Array II | Review/widen mast top clearance. | MOONLINE_HARBOR_COLLECTION_QA.md | Open |
+| Lunar Marina Arcology III | Review/widen crown top clearance. | FINAL_EXPORT_MOONLINE_TOP_CLEARANCE_2026-12-02.md | **Closed — corrected v2 promoted; 57 px top clearance** |
+| Tidal Array II | Review/widen mast top clearance. | FINAL_EXPORT_MOONLINE_TOP_CLEARANCE_2026-12-02.md | **Closed — corrected v2 promoted; 78 px top clearance** |
 | Old World Steel Residential I/II/III | Review/widen side safe areas before any production crop. | OLD_WORLD_STEEL_COLLECTION_QA.md | Open |
 | All 150 selected base stage slots when complete | Standardize export safe areas, camera/style, typography and thumbnail readability; decode/checksum actual exports. | LAUNCH_CHECKLIST.md | Open |
 
@@ -42,6 +42,15 @@ This historical continuation is superseded. Current selected base coverage is 15
 - No numeric clearance is claimed for these two corrections; closure is based on native and thumbnail visual evidence of complete non-clipped silhouettes and practical sky/street reserve.
 - Final NFT certification remains 0/150. Edition rendering, rarity allocation, permanent URIs and metadata freeze remain blocked by the remaining final-export queue.
 
+## Moonline Harbor top-clearance closure — December 2, 2026
+
+- Native inspection confirmed the stale concerns: Lunar Marina Arcology's crown light began at y=12 and Tidal Array's neutral mast began at y=35, both inside the 46 px (3%) top guide.
+- Versioned v2 presentations use a uniform 94.12% point-resize over an edge-compatible extended scene. No architectural element was regenerated, and both original masters remain preserved.
+- Corrected top clearances measure 57 px for Lunar Marina Arcology and 78 px for Tidal Array.
+- Native and 256×384 review passes exact single names, complete crowns/masts, residential/research function, supported bridge/deck/pier structures, full access routes and wet-street foregrounds.
+- Equal-width Residential and Technology evidence: `assets/qa/final-export/moonline-harbor-safe-area-lineages-v2.png`.
+- Final NFT certification remains 0/150. The next specific queue gate is Old World Steel Residential I/II/III side-safe-area review.
+
 ## Arcadia collection review — November 7, 2026
 
 Actual15-source equal-width comparison completed; see ARCADIA_PRIME_COLLECTION_QA.md and ARCADIA_PRIME_LANDMARK_QA.md.15/15 base candidates retained, zero final-certified. Final camera/scale/background consistency and Residential side safe areas remain open alongside Beacon/Nexus corrections. No art generated or certification advanced. Next:Crimson Commons production brief verified against registry. Current coverage135/150 selected;15 remaining.
@@ -56,5 +65,6 @@ Built-in generation used Scarlet Habitat v1 reference. Actual output inspected: 
 Path assets/candidates/crimson-commons-crimson-arcology-stage-3-v1.png;3279182 bytes;1024×1536;PNG verified;SHA-256 aa3f774e7e9684cc79772463fe4d8f56a9bc92f44de947f2115ea106ec8e1102;Git blob f01f32381a7fe9ac19e51cf8eb4352dbe4cc415b.
 
 Totals171 assets;123 non-Neon selected+15 Neon prototypes=138/150 base slots;12 remaining;zero final-certified. Crimson3/15. Exact next:actual equal-width Residential comparison before Commons Market. Preserve III top margin and I/II site safe-area/style review on final correction queue. No paid/wallet/deploy/mint/public messaging action.
+
 
 

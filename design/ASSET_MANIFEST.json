@@ -5,8 +5,8 @@
   "scope_note": "Canonical repository inventory with historical assets preserved and all 150 current selected architectural masters explicitly recorded. Selected architectural master does not mean final NFT export certification.",
   "integrity_note": "The 150 current selected masters were reconciled against the complete Git tree at repository commit 57d29915d07d1ee8aed9aaac09bafdeab08ac71a. All declared paths, byte counts and Git blob SHAs match; no selected path/blob/recorded SHA-256 duplicates were found. SHA-256 and dimensions are carried from the per-asset inventories and prior local verification, not recomputed from all blobs in this audit.",
   "summary": {
-    "asset_files": 590,
-    "manifest_records": 504,
+    "asset_files": 593,
+    "manifest_records": 507,
     "selected_architectural_master_stage_assets": 150,
     "selected_stage_i_architectural_masters": 50,
     "selected_evolution_architectural_masters": 100,
@@ -10733,6 +10733,76 @@
       "selected_for_prototype": false,
       "final_nft_certification": false,
       "evidence": "equal-width 256×384 lineage review; design/FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md"
+    },
+    {
+      "path": "assets/candidates/final-export-corrections/lunar-marina-arcology-safe-area-v2.png",
+      "bytes": 2999907,
+      "git_blob_sha": "cfe593fbcb25dbc89e3a95cd145b971dbce4dcda",
+      "sha256": "b7ee166dbcf4687c35d95ed5fad3c3a5ff541c5e55d1b694294913ae0f4582b3",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "classification": "selected-architectural-master-final-export-corrected",
+      "neighborhood": "Moonline Harbor",
+      "identity_id": "N08-I01",
+      "identity_name": "Lunar Marina Arcology",
+      "stage": 3,
+      "building_type": "Residential",
+      "selected_for_prototype": false,
+      "selected_for_architectural_master": true,
+      "final_nft_certification": false,
+      "selection_status": "delegated_visual_selection_final_export_corrected",
+      "architecture_source_path": "assets/pixel-evolutions/lunar-marina-arcology-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/lunar-marina-arcology-v1.png",
+      "previous_top_clearance_px": 12,
+      "top_clearance_px": 57,
+      "correction_method": "uniform 94.12% point-resize on an edge-compatible scene extension; source retained",
+      "evidence": "design/FINAL_EXPORT_MOONLINE_TOP_CLEARANCE_2026-12-02.md"
+    },
+    {
+      "path": "assets/candidates/final-export-corrections/tidal-array-safe-area-v2.png",
+      "bytes": 2823283,
+      "git_blob_sha": "56b871bb56aba83448d6a4a4b627bf7e41ad9e1b",
+      "sha256": "ac43dea84ed5db169cc9fb1f51c1fd00e629dac75c7428edeaa7a31cbf7c05e4",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "classification": "selected-architectural-master-final-export-corrected",
+      "neighborhood": "Moonline Harbor",
+      "identity_id": "N08-I03",
+      "identity_name": "Tidal Array",
+      "stage": 2,
+      "building_type": "Technology",
+      "selected_for_prototype": false,
+      "selected_for_architectural_master": true,
+      "final_nft_certification": false,
+      "selection_status": "delegated_visual_selection_final_export_corrected",
+      "architecture_source_path": "assets/pixel-evolutions/tidal-array-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/tidal-array-v1.png",
+      "previous_top_clearance_px": 35,
+      "top_clearance_px": 78,
+      "correction_method": "uniform 94.12% point-resize on an edge-compatible scene extension; source retained",
+      "evidence": "design/FINAL_EXPORT_MOONLINE_TOP_CLEARANCE_2026-12-02.md"
+    },
+    {
+      "path": "assets/qa/final-export/moonline-harbor-safe-area-lineages-v2.png",
+      "bytes": 1286305,
+      "git_blob_sha": "3e7ddab3d733246385cd5d666a8f83029d18e70f",
+      "sha256": "b0c6ae6cb22d87416a92c23cb3787681552286bf636e670b655ad23508cdedcd",
+      "dimensions": {
+        "width": 768,
+        "height": 768
+      },
+      "classification": "final-export-qa-evidence",
+      "neighborhood": "Moonline Harbor",
+      "identity_name": "Residential and Technology Stage I/II/III",
+      "stage": null,
+      "building_type": "Residential / Technology",
+      "selected_for_prototype": false,
+      "final_nft_certification": false,
+      "evidence": "equal-width 256×384 lineage review; design/FINAL_EXPORT_MOONLINE_TOP_CLEARANCE_2026-12-02.md"
     }
   ]
 }

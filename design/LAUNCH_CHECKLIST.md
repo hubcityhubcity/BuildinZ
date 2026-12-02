@@ -689,8 +689,22 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 - [x] Verify exact single names, three-stage venue counts, Apollo's two central tiers, Olympian's three central tiers and side seating, supported circulation, complete crowns/bases and no people or traits.
 - [x] Recompare Muse Hall → Apollo Palace → Olympian Conservatory at equal width and record hashes/blob IDs.
 - [x] Close the Arcadia Prime Entertainment camera-style queue entry without advancing final NFT certification.
-- [ ] Audit Lunar Marina Arcology III and Tidal Array II for recorded top-clearance concerns.
+- [x] Audit Lunar Marina Arcology III and Tidal Array II for recorded top-clearance concerns; corrected v2 masters promoted with 57 px and 78 px top clearance.
 - [ ] Keep editions, rarities, metadata freeze and downstream release work held until the final-export correction queue closes.
+
+## 2026-12-02 Moonline Harbor top-clearance correction
+
+- [x] Resolve the live selected paths and reproduce source dimensions, byte counts and SHA-256 values.
+- [x] Confirm Lunar Marina Arcology fails the 46 px top guide at 12 px.
+- [x] Confirm Tidal Array fails the 46 px top guide at 35 px.
+- [x] Produce versioned uniformly scaled scene derivatives without architectural regeneration.
+- [x] Measure corrected architectural top clearances at 57 px and 78 px.
+- [x] Inspect both at native and 256×384 sizes.
+- [x] Recompare complete Residential and Technology lineages at equal width.
+- [x] Record selected paths, byte counts, SHA-256 and Git blob IDs in the inventory and manifest.
+- [x] Close both Moonline Harbor top-clearance queue entries without advancing final NFT certification.
+- [ ] Audit Old World Steel Residential I/II/III left/right safe areas.
+
 
 
 

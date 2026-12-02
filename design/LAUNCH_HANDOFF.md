@@ -1499,6 +1499,17 @@ Evidence: `FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md` and `assets/
 
 Exact next action: audit **Lunar Marina Arcology III** and **Tidal Array II** against the recorded Moonline Harbor top-clearance concerns.
 
+## 2026-12-02 Moonline Harbor top-clearance correction
+
+Closed the Lunar Marina Arcology III and Tidal Array II export-clearance entries with two versioned 1024×1536 RGB presentation masters. Live-source hashes were reproduced before editing, and both originals remain preserved.
+
+Native measurement confirmed the defects at 12 px and 35 px above the crown/mast. Uniform 94.12% point-resized scene derivatives now provide 57 px and 78 px of measured clearance. Native and 256×384 inspection preserves exact single names, Moonline palette, residential/research functions, supported bridges/decks/piles, complete access routes and wet-street foregrounds. Equal-width Residential and Technology lineages retain clear three-stage progression.
+
+Evidence: `FINAL_EXPORT_MOONLINE_TOP_CLEARANCE_2026-12-02.md` and `assets/qa/final-export/moonline-harbor-safe-area-lineages-v2.png`. Final NFT certification remains 0/150; editions, rarities, metadata freeze and downstream release work remain held.
+
+Exact next action: audit **Old World Steel Residential I/II/III** left/right safe areas and correct only stages that fail.
+
+
 
 
 
