@@ -1,5 +1,17 @@
 # Genesis production handoff
 
+## Current checkpoint — December 2, 2026 (Old World Steel Landmark and neighborhood closure)
+
+Main inspected: `e8f11addfc91908571d96f1cb192d6389407a05c`. Read this before earlier checkpoints.
+
+Rivet Monument I passes the 3% guides unchanged. Iron Crown Spire v1 and Colossus of Steel v1 are preserved; both placed lantern finials inside the top guide, and Colossus also placed its expanded base inside both side guides. Selected safe-area v2 presentations uniformly point-resize the accepted sources to 92.75% on low-frequency edge-compatible atmospheric extensions and provide 37 px horizontal / 56 px vertical retained-frame insets. A first unselected sky sample crossed the finial and produced a horizontal artifact; it was rejected before promotion. Exact signs, observation levels, telescopes, attached riveted supports, crowns, lanterns, finials, entrances, steps and approaches pass native and 512×768 review.
+
+All 15 Old World Steel masters were then re-opened in a five-row 256×384 board. The neighborhood passes naming, building-type separation, progression, structural support, palette continuity and complete primary architecture outside the guides. This closes Old World Steel's bounded architectural-master final-export review; selected coverage remains 150/150 and final NFT certification remains 0/150.
+
+**Exact next action:** reconcile the correction queue against remaining neighborhoods and select the next unclosed collection-level final-export gate. Do not begin edition rendering, rarity assignment or metadata freeze until that queue closes.
+
+Evidence: `FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md`, `assets/qa/final-export/old-world-steel-landmark-safe-area-v2.png` and `assets/qa/final-export/old-world-steel-collection-safe-area-v2.png`.
+
 ## Current checkpoint — December 2, 2026 (Old World Steel Entertainment safe-area closure)
 
 Main inspected: `6e06aac64a30d12d5c408bb87117e5cf172135b3`. Read this before earlier checkpoints.
@@ -1601,3 +1613,15 @@ Native and thumbnail inspection passed exact single signage, three instrumented 
 This closes only the Old World Steel Entertainment final-export gate. Selected architectural-master coverage remains 150/150; final NFT certification remains 0/150. No edition/rarity work, permanent URI, contract, wallet, deployment, paid mint or public message occurred.
 
 Exact next action: audit Old World Steel Landmark — Rivet Monument → Iron Crown Spire → Colossus of Steel — at native and thumbnail sizes; preserve passing masters and version only measured failures.
+
+## Old World Steel Landmark and neighborhood final-export closure — December 2, 2026
+
+Reopened the three actual selected N07-I05 PNGs from fresh main `e8f11addfc91908571d96f1cb192d6389407a05c`. Rivet Monument I clears all 3% crop guides at native and 512×768 review sizes, so no derivative was created.
+
+Iron Crown Spire v1 and Colossus of Steel v1 place their lantern finials inside the top guide; Colossus also places its expanded base inside both horizontal guides. Both originals remain preserved. Promoted `assets/candidates/final-export-corrections/iron-crown-spire-safe-area-v2.png`: 1024×1536 RGB PNG, 2,193,106 bytes, SHA-256 `e713f5228066de4b0a1c580e8167bf046a0377242209d87429e9adc1eaef056a`, Git blob `791cdaf820fe037e7f44a0f1dc788d64244a924e`; and `assets/candidates/final-export-corrections/colossus-of-steel-safe-area-v2.png`: 1024×1536 RGB PNG, 2,461,781 bytes, SHA-256 `56f0d39b31b8dcd4e1cf5273a0f2385774502fdb240d377dfc2e748654dcff8b`, Git blob `d7d9762f7b475362bc76afd34f700a7e5c4b3a3d`. Each correction uniformly point-resizes the accepted presentation to 92.75% over a low-frequency edge-compatible 1104×1656 atmospheric extension. The retained frame is inset 37 px horizontally and 56 px vertically, clearing the 31/46 px guides. An initial unselected sky sample crossed the finial and produced a horizontal artifact; it was rejected before promotion.
+
+Native and thumbnail inspection passed exact single signage, observation-level escalation, telescopes, attached riveted supports, complete crowns, lanterns, finials, entrances, steps and dry scene reserve. All 15 Old World Steel masters were then visually rechecked together at 256×384 with guides; all five lineages pass. Evidence is `assets/qa/final-export/old-world-steel-landmark-safe-area-v2.png`, `assets/qa/final-export/old-world-steel-collection-safe-area-v2.png` and `FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md`.
+
+This closes only Old World Steel's bounded architectural-master final-export review. Selected coverage remains 150/150; final NFT certification remains 0/150. No edition/rarity work, permanent URI, contract, wallet, deployment, paid mint or public message occurred.
+
+Exact next action: reconcile the correction queue against remaining neighborhoods and select the next unclosed collection-level final-export gate.

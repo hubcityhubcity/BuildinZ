@@ -1098,31 +1098,51 @@
       "identity_id": "N07-I05",
       "stage": 2,
       "stage_name": "Iron Crown Spire",
-      "path": "assets/pixel-evolutions/iron-crown-spire-v1.png",
+      "path": "assets/candidates/final-export-corrections/iron-crown-spire-safe-area-v2.png",
       "stage_i_path": "assets/pixel-stage-i/rivet-monument-v1.png",
       "architecture_reference": "assets/candidates/old-world-steel-iron-crown-spire-stage-2-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 2599507,
-      "sha256": "af10a3c84d300e825674faa0b1a027d01abd1c3b71f55825d9eb0ddaae02d760",
-      "git_blob_sha": "82741aa7aaeea99ff7fcdfc365caec24efa584e7",
-      "status": "delegated_visual_selection",
-      "review": "passes delegated Stage II review. The taller civic observation monument grows directly from Rivet Monument with exactly two distinct vertically separated enclosed blue-glass viewing levels, visible public telescopes, full riveted-lattice support, a larger attached copper crown and complete lantern finial. The red-brown brick pedestal and dry ceremonial approach remain coherent. Exact single signage, complete base/finial and future street reserve are intact; no people or occupied-building program are baked in.",
-      "reviewed_source_commit": "bef225bcae21b081d4b42e9b208140aff18516e4"
+      "bytes": 2193106,
+      "sha256": "e713f5228066de4b0a1c580e8167bf046a0377242209d87429e9adc1eaef056a",
+      "git_blob_sha": "791cdaf820fe037e7f44a0f1dc788d64244a924e",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage II review after final-export safe-area correction. The taller civic observation monument grows directly from Rivet Monument with exactly two vertically separated enclosed blue-glass viewing levels, visible public telescopes, full riveted-lattice support, a larger attached copper crown and complete lantern finial. The red-brown brick pedestal and dry ceremonial approach remain coherent. Exact single signage, complete base/finial and future street reserve are intact. The retained source frame is inset 37 px horizontally and 56 px vertically, clearing the 31/46 px crop guides; no people, occupied-building program or edition traits are baked in.",
+      "reviewed_source_commit": "e8f11addfc91908571d96f1cb192d6389407a05c",
+      "architecture_source_path": "assets/pixel-evolutions/iron-crown-spire-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/iron-crown-spire-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "final_export_correction": "uniform 92.75% point-resize on a low-frequency edge-compatible 1104x1656 atmospheric extension, centered at x=40/y=60 before canonical resize; 12 px feather limited to source-frame edge background; building-free vertical sky sample extends top reserve; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md"
     },
     {
       "identity_id": "N07-I05",
       "stage": 3,
       "stage_name": "Colossus of Steel",
-      "path": "assets/pixel-evolutions/colossus-of-steel-v1.png",
+      "path": "assets/candidates/final-export-corrections/colossus-of-steel-safe-area-v2.png",
       "stage_i_path": "assets/pixel-stage-i/rivet-monument-v1.png",
       "architecture_reference": "assets/candidates/old-world-steel-colossus-of-steel-stage-3-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 2934006,
-      "sha256": "7609cb6b3c77c673e0f90b9f34fdd2ee054baabb8d78509ebd5c889878873dd1",
-      "git_blob_sha": "f4edc5d673abc0b55844319ebe09e12b56d9ccbb",
-      "status": "delegated_visual_selection",
-      "review": "passes delegated Stage III review. The skyline-defining civic colossus decisively exceeds Iron Crown Spire with massive outer riveted ribs visibly connected from expanded brick footings to an enormous multi-tier enclosed observation crown, several supported telescope galleries, the lineage's largest copper roof system, lantern crown and complete finial. Exact single signage, complete expanded base/finial, dry ceremonial approach and future street reserve are intact; no people or occupied-building program are baked in.",
-      "reviewed_source_commit": "bef225bcae21b081d4b42e9b208140aff18516e4"
+      "bytes": 2461781,
+      "sha256": "56f0d39b31b8dcd4e1cf5273a0f2385774502fdb240d377dfc2e748654dcff8b",
+      "git_blob_sha": "d7d9762f7b475362bc76afd34f700a7e5c4b3a3d",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage III review after final-export safe-area correction. The skyline-defining civic colossus decisively exceeds Iron Crown Spire with massive outer riveted ribs connected from expanded brick footings to an enormous multi-tier enclosed observation crown, several supported telescope galleries, the lineage’s largest copper roof system, lantern crown and complete finial. Exact single signage, complete expanded base/finial, dry ceremonial approach and future street reserve are intact. The retained source frame is inset 37 px horizontally and 56 px vertically, clearing the 31/46 px crop guides; no people, occupied-building program or edition traits are baked in.",
+      "reviewed_source_commit": "e8f11addfc91908571d96f1cb192d6389407a05c",
+      "architecture_source_path": "assets/pixel-evolutions/colossus-of-steel-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/colossus-of-steel-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "final_export_correction": "uniform 92.75% point-resize on a low-frequency edge-compatible 1104x1656 atmospheric extension, centered at x=40/y=60 before canonical resize; 12 px feather limited to source-frame edge background; building-free vertical sky sample extends top reserve; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md"
     },
     {
       "identity_id": "N08-I01",
@@ -1814,6 +1834,11 @@
       "date": "2026-12-02",
       "change": "Closed the Old World Steel Entertainment safe-area gate: Boiler Hall passes unchanged; promoted Foundry Palace and Imperial Engineworks safe-area v2 presentations with 37 px horizontal and 56 px vertical retained-frame insets. Original v1 sources preserved; initial unselected edge-fragment plate rejected.",
       "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Closed the Old World Steel Landmark and neighborhood safe-area gates: Rivet Monument passes unchanged; promoted Iron Crown Spire and Colossus of Steel safe-area v2 presentations with 37 px horizontal and 56 px vertical retained-frame insets; all 15 Old World Steel masters rechecked together and pass. Original v1 sources preserved; finial-crossing sky sample rejected.",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md"
     }
   ]
 }

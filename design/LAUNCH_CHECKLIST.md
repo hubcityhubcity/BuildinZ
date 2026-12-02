@@ -753,5 +753,18 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 - [x] Rejected the first unselected scene-extension variant because it retained distorted edge-structure fragments; accepted low-frequency atmospheric extensions with no detached architecture.
 - [x] Verified exact single signage, three instrumented stages, empty audience seating, supported galleries/circulation, complete chimneys/crowns/entrances/foundations and thumbnail readability.
 - [x] Recorded dimensions, modes, bytes, SHA-256, Git blobs, source relationships and QA derivative in the evolution inventory and asset manifest.
-- [ ] Continue collection-wide final-export standardization. Next exact lineage: Old World Steel Landmark — Rivet Monument → Iron Crown Spire → Colossus of Steel.
+- [x] Continued collection-wide final-export standardization with Old World Steel Landmark — Rivet Monument → Iron Crown Spire → Colossus of Steel.
+- [ ] Keep edition rendering, rarity assignments, permanent URIs, metadata, website/contract integration and final NFT certification deferred until artwork gates complete.
+
+## December 2, 2026 — Old World Steel Landmark and neighborhood final-export checkpoint
+
+- [x] Re-opened actual selected Rivet Monument, Iron Crown Spire and Colossus of Steel repository PNGs; decoded and reviewed at 1024×1536 and equal-width 512×768.
+- [x] Applied 3% horizontal/vertical crop guides (31/46 px native; 16/23 px review size).
+- [x] Confirmed Rivet Monument I passes unchanged; preserved its hash and selected path.
+- [x] Confirmed Iron Crown Spire v1 and Colossus of Steel v1 fail the top guide; Colossus also fails both horizontal guides at its expanded base. Preserved both originals and promoted versioned safe-area v2 presentations with 37 px horizontal / 56 px vertical retained-frame insets.
+- [x] Rejected an unselected top-extension sample that crossed the source finial and produced a horizontal artifact; selected corrections use a building-free sky sample.
+- [x] Verified exact single signage, observation-level escalation, telescopes, attached riveted supports, complete crowns/lanterns/finials/entrances/steps and thumbnail readability.
+- [x] Re-opened all 15 selected Old World Steel masters in a five-row 256×384 board with guides; naming, building-type separation, evolution, support, palette continuity and primary safe-area framing pass.
+- [x] Recorded dimensions, modes, bytes, SHA-256, Git blobs, source relationships and both QA derivatives in the evolution inventory and asset manifest.
+- [ ] Reconcile the remaining collection-wide final-export correction queue and select the next unclosed neighborhood gate.
 - [ ] Keep edition rendering, rarity assignments, permanent URIs, metadata, website/contract integration and final NFT certification deferred until artwork gates complete.

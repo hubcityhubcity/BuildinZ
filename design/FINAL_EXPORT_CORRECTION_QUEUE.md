@@ -13,6 +13,7 @@ Recorded November 7, 2026. Source snapshot: 0f42936444d372b3590913bae5be7e06189e
 | Old World Steel Retail I/II/III | Audit production-crop safe area, camera and typography after Residential closure. | FINAL_EXPORT_OLD_WORLD_STEEL_RETAIL_SAFE_AREA_2026-12-02.md | **Closed — Stages I/II pass unchanged; corrected Stage III v2 promoted with 37/56 px frame inset** |
 | Old World Steel Technology I/II/III | Audit production-crop safe area, camera, typography and research-function readability. | FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted with 37/56 px frame inset** |
 | Old World Steel Entertainment I/II/III | Audit production-crop safe area, camera, typography, supports and venue-function readability. | FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted with 37/56 px frame inset** |
+| Old World Steel Landmark I/II/III | Audit production-crop safe area, camera, typography, supports and landmark-function readability. | FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted; 15-stage neighborhood review passes** |
 | All 150 selected base stage slots when complete | Standardize export safe areas, camera/style, typography and thumbnail readability; decode/checksum actual exports. | LAUNCH_CHECKLIST.md | Open |
 
 ## Closure evidence required
@@ -70,6 +71,16 @@ This historical continuation is superseded. Current selected base coverage is 15
 - Exact single signs, three instrumented stages, empty audience seating, supported galleries/circulation, complete chimneys/crowns, entrances, foundations and dry street reserve pass native and thumbnail review.
 - Equal-width evidence: `assets/qa/final-export/old-world-steel-entertainment-safe-area-v2.png`.
 - Full evidence: `FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md`. Selected coverage remains 150/150; final NFT certification remains 0/150.
+
+## Old World Steel Landmark and neighborhood closure — December 2, 2026
+
+- Rivet Monument I decodes and clears all 3% guides unchanged at native and 512×768 review sizes.
+- Iron Crown Spire v1 and Colossus of Steel v1 place their lantern finials inside the top guide; Colossus also places its expanded base inside both side guides. Both remain preserved as architecture/presentation sources.
+- Versioned `iron-crown-spire-safe-area-v2.png` and `colossus-of-steel-safe-area-v2.png` uniformly point-resize the accepted presentations to 92.75% over low-frequency edge-compatible atmospheric extensions. Their retained source frames are inset 37 px horizontally and 56 px vertically, clearing the 31/46 px native guides.
+- Exact single signs, enclosed observation levels, telescopes, attached riveted supports, crowns, lanterns, finials, entrances, steps and dry ceremonial approaches pass native and thumbnail review.
+- All five corrected Old World Steel lineages were re-opened together at 256×384. The 15-stage board passes naming, type separation, progression, support, palette continuity and crop reserve.
+- Evidence: `assets/qa/final-export/old-world-steel-landmark-safe-area-v2.png`, `assets/qa/final-export/old-world-steel-collection-safe-area-v2.png` and `FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md`.
+- Selected coverage remains 150/150; final NFT certification remains 0/150.
 
 ## Arcadia Prime Entertainment camera closure — December 2, 2026
 

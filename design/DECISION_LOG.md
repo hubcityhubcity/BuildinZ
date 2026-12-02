@@ -544,3 +544,15 @@ A later decision may supersede an entry only by adding a new dated entry that na
 - **Boundary:** This closes one final-export lineage gate only. Editions, rarity assignments, permanent URIs, metadata, contracts, minting and launch certification remain deferred.
 - **Evidence:** `FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/old-world-steel-entertainment-safe-area-v2.png`.
 - **Exact next action:** Audit Old World Steel Landmark — Rivet Monument → Iron Crown Spire → Colossus of Steel — against native/thumbnail safe-area, camera, typography, physical support and landmark-function gates; derive only a measured failure.
+
+## 2026-12-02 — Old World Steel Landmark and neighborhood final-export closure
+
+- **Measured gate:** Apply the 3% production-crop guides at native 1024×1536 and equal-width 512×768 review sizes.
+- **No-change decision:** Rivet Monument I clears all guides with its lantern, roof, observation room, riveted support, base, steps and approach; no derivative created.
+- **Correction decision:** Preserve Iron Crown Spire v1 and Colossus of Steel v1 and promote versioned safe-area v2 presentations. Each accepted presentation is uniformly point-resized to 92.75% over a low-frequency edge-compatible 1104×1656 atmospheric extension; edge feathering is limited to background.
+- **Rejected intermediate:** The first top-extension sample crossed the source finial and produced a horizontal gold artifact. Reject it on actual-output inspection; use a building-free sky sample in the selected versions. The rejected output is not committed or counted.
+- **Result:** Both retained frames are inset 37 px left/right and 56 px top/bottom. Exact signs, observation levels, telescopes, riveted supports, crowns, lanterns, finials, entrances and approaches remain intact.
+- **Neighborhood reconciliation:** Re-open all 15 selected Old World Steel masters at 256×384 with guides. All five lineages pass naming, building-type separation, progression, structural support, palette continuity and complete primary architecture outside the guides.
+- **Boundary:** This closes the bounded Old World Steel architectural-master final-export review only. Editions, rarity assignments, permanent URIs, metadata, contracts, minting and launch certification remain deferred.
+- **Evidence:** `FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/old-world-steel-landmark-safe-area-v2.png`; `assets/qa/final-export/old-world-steel-collection-safe-area-v2.png`.
+- **Exact next action:** Reconcile the correction queue against remaining neighborhoods and select the next unclosed collection-level final-export gate. Do not begin edition/rarity production until that queue closes.

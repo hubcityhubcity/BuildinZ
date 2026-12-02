@@ -1,8 +1,8 @@
 # Old World Steel collection QA
 
-Recorded November 6, 2026 (America/Chicago), parent 397772b6410d227f3128187e0720dd1cbbd74e5b.
+Recorded November 6, 2026; final-export reconciliation updated December 2, 2026 from parent `e8f11addfc91908571d96f1cb192d6389407a05c`.
 
-Evidence: `assets/qa/old-world-steel-collection-contact-sheet-v1.png`, 768×1920, 2,931,717 bytes, SHA-256 `7af3b0d845fb9bd79e11268400c57995ba7bceb2e393ff29a90a63cc376e69b5`, Git blob `0704fe98c3b2d4f849451ebaf3372247374e36c8`. Five identity rows, three equal-width stage columns. This is a review derivative, not NFT art. All 15 original 1024×1536 sources decoded; the 14 existing source SHA-256 values matched the manifest. New source integrity is recorded there too.
+Current evidence: `assets/qa/final-export/old-world-steel-collection-safe-area-v2.png`, 768×1920 RGBA PNG, 3,216,969 bytes, SHA-256 `dc6a326fe155d72884bc5bfb864506b908b6521e3479feda9a102027550f9d67`, Git blob `09a3daa922e696446a5d8230c688fc90dbd43fc8`. Five identity rows, three equal-width stage columns, with 3% horizontal/vertical guides. This is a review derivative, not NFT art. Historical v1 evidence remains preserved.
 
 | Gate | Result | Evidence |
 |---|---|---|
@@ -12,11 +12,11 @@ Evidence: `assets/qa/old-world-steel-collection-contact-sheet-v1.png`, 768×1920
 | Function separation | Pass | Apartments, shops, secured labs, theatres and civic observation structures remain distinct. |
 | Neighborhood continuity | Pass | Riveted iron, copper roofwork, industrial-blue glass, warm brick and wet-cobble dusk recur across all rows. |
 | Support | Pass | Trusses connect bridges, sky decks, balconies and observation crowns to visible structures. |
-| Silhouettes | Pass for base selection; Residential export gate closed December 2 | Bases, roofwork/crowns and approaches remain visible. Foundry Flats and Riveted Habitat pass the 3% side guide unchanged; corrected Ironclad Arcology v2 passes with a 37 px retained-frame side inset. See `FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md`. |
+| Silhouettes | Pass after bounded final-export corrections | All 15 selected masters clear the 3% guides with complete primary architecture, crowns, bases and scene reserve. Passing sources remain unchanged; versioned corrections and source preservation are recorded in the five December 2 lineage reports. |
 | Residential water | Pass | Elevated private pools and resort zones; no ground-level public pool. |
 
 ## State and limits
 
-15/15 base candidates selected under delegated authority. Existing Residential, Retail, Technology and Entertainment QA plus new Landmark QA support this collection review. The recorded Residential side-safe-area item is closed by the December 2 final-export evidence; collection-wide export standardization remains open. This is not final NFT certification. No metric height claim is made from perspective. Final typography at export size, remaining safe margins, 300 edition-stage renders, permanent storage, metadata, website integration and release/security checks remain open.
+15/15 architectural masters remain selected under delegated authority. Residential, Retail, Technology, Entertainment and Landmark native/thumbnail safe-area reviews now pass, and the five-row collection board was visually inspected after all promotions. Old World Steel's bounded architectural-master final-export review is closed. This is not final NFT certification. No metric height claim is made from perspective. The remaining collection-wide correction queue, 300 Old World Steel edition-stage renders, permanent storage, metadata, website integration and release/security checks remain open.
 
-Historical next action is complete. Current next action: continue `FINAL_EXPORT_CORRECTION_QUEUE.md` in dependency order and create versioned derivatives only for measured failures.
+Current next action: reconcile `FINAL_EXPORT_CORRECTION_QUEUE.md` against the remaining neighborhoods and select the next unclosed collection-level gate. Create versioned derivatives only for measured failures; keep edition/rarity production held until the queue closes.
