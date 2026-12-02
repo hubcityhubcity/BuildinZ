@@ -71,7 +71,8 @@ No people, vehicles, edition traits or deferred sky/street events were introduce
 
 Normalize both Technology families using the accepted plates:
 
-1. Athena Labs → Oracle Spire → Prime Mind Nexus.
-2. Ember Labs → Vermilion Spire → Phoenix Nexus.
+1. Axiom Labs → Oracle Spire → Prime Mind Nexus.
+2. Redline Labs → Vermilion Spire → Phoenix Nexus.
 
 Require zero protected-pixel changes for all four Stage II/III derivatives, then inspect both complete Technology lineages before promotion.
+

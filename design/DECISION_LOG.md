@@ -431,3 +431,16 @@ A later decision may supersede an entry only by adding a new dated entry that na
 - **Queue effect:** eight of twenty N09/N10 environment items are now closed; twelve remain.
 - **Status boundary:** no final NFT certification, edition/rarity production or metadata freeze is advanced.
 - **Evidence:** `ARTWORK_ENVIRONMENT_RETAIL_PROMOTION_2026-11-27.md`.
+
+
+## 2026-12-01 — Technology naming correction and environment-normalization promotion
+
+- **Canonical correction:** the authoritative registry and evolution inventory define N09-I03 as Axiom Labs → Oracle Spire → Prime Mind Nexus and N10-I03 as Redline Labs → Vermilion Spire → Phoenix Nexus. “Athena Labs” and “Ember Labs” in the prior Retail handoff were transcription errors, not aliases or approved names.
+- **Delegated selection:** promote deterministic derivatives for Oracle Spire, Prime Mind Nexus, Vermilion Spire and Phoenix Nexus as selected presentation masters.
+- **Preservation:** retain all four originals as architectural source masters with explicit source-to-derivative links.
+- **Verification:** binary masks protect 3,095,211 source pixels with 0 changes.
+- **Visual acceptance:** both complete Technology lineages pass exact naming, secured research-function progression, supported instrument decks and bridges, computation-core continuity, crown/base framing and scene-reserve checks.
+- **Queue effect:** twelve of twenty N09/N10 environment items are now closed; eight remain.
+- **Status boundary:** no final NFT certification, edition/rarity production or metadata freeze is advanced.
+- **Evidence:** `ARTWORK_ENVIRONMENT_TECHNOLOGY_PROMOTION_2026-12-01.md`.
+

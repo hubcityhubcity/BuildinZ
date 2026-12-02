@@ -79,7 +79,7 @@ Canonical checklist recorded October 31, 2026 (America/Chicago). A checked item 
 
 ## Current exact next action
 
-Restore six selected Residential/Retail originals for full15-source Crimson visual review. Bloodmoon Beacon v2 is selected and its tip-framing correction completed at candidate level; do not repeat it. Continue consistent-camera/evolution-height checks using v2, then remaining final-art queue.150 selected base slots;zero final-certified.
+Normalize the two Entertainment lineages—Muse Hall → Apollo Palace → Olympian Conservatory and Ember Hall → Scarlet Palace → Crimson Coliseum—with the accepted district plates and binary-mask method. Require zero protected-pixel changes for all four Stage II/III derivatives, then perform both complete three-stage comparisons before promotion. Twelve of twenty environment items are closed; eight remain. Selected base coverage remains 150/150; final-certified remains 0/150.
 
 ## Crown of Olympus checkpoint — November 7, 2026
 
@@ -644,4 +644,14 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 - [x] Promote four deterministic derivatives while retaining original source records.
 - [x] Close eight cumulative environment-normalization items; twelve remain.
 - [ ] Normalize and compare both Technology lineages before promotion.
+
+## 2026-12-01 Technology environment promotion
+
+- [x] Reconcile exact lineage names against the canonical registry: Axiom Labs → Oracle Spire → Prime Mind Nexus and Redline Labs → Vermilion Spire → Phoenix Nexus.
+- [x] Produce four binary-mask environment derivatives using the accepted Arcadia Prime and Crimson Commons plates.
+- [x] Verify 3,095,211 protected source pixels with 0 RGB changes and inspect both complete Stage I/II/III lineages at equal scale.
+- [x] Preserve all four original Stage II/III architecture files as source masters and promote only the versioned presentation derivatives.
+- [x] Close twelve cumulative environment-normalization items; eight remain.
+- [ ] Normalize and compare both Entertainment lineages before promotion.
 - [ ] Keep Entertainment, Landmark, editions and rarities held until their dependency gates close.
+

@@ -1,5 +1,19 @@
 # Genesis production handoff
 
+## Current checkpoint — December 1, 2026 (Technology promotion)
+
+Main inspected: `baff0f225e7465dbebbbaa09ba0ae2b13fd0a4dc`. Read this before earlier checkpoints.
+
+Arcadia Prime and Crimson Commons Technology environment normalization is complete at selected-presentation level. Oracle Spire, Prime Mind Nexus, Vermilion Spire and Phoenix Nexus use deterministic derivatives; original Stage II/III architecture sources remain preserved. Across 3,095,211 protected pixels, source/composite comparison reports **0 changed pixels**. Both complete Stage I/II/III Technology lineages pass exact-name, research-function progression, supported-deck/bridge, computation-core, crown/base framing and future scene-layer checks.
+
+Canonical naming was reconciled against `COLLECTION_REGISTRY.json` and `PIXEL_EVOLUTION_INVENTORY.json`: **Axiom Labs → Oracle Spire → Prime Mind Nexus** and **Redline Labs → Vermilion Spire → Phoenix Nexus**. The stale “Athena Labs” and “Ember Labs” labels below were transcription errors, not alternate canon.
+
+Twelve of twenty environment items are closed; eight remain. Final NFT certification remains 0/150. Editions, rarities and downstream launch gates remain held.
+
+**Exact next action:** normalize both Entertainment families—Muse Hall → Apollo Palace → Olympian Conservatory and Ember Hall → Scarlet Palace → Crimson Coliseum—using the accepted plates and binary masks. Require zero protected-pixel changes for all four derivatives and complete both three-stage comparisons before promotion.
+
+Evidence: `ARTWORK_ENVIRONMENT_TECHNOLOGY_PROMOTION_2026-12-01.md`.
+
 ## Current checkpoint — November 27, 2026 (Retail promotion)
 
 Main inspected: `59226b81eb97727cd5dac6d6f0b99795368a4a03`. Read this before earlier checkpoints.
@@ -8,7 +22,7 @@ Arcadia Prime and Crimson Commons Retail environment normalization is complete a
 
 Eight of twenty environment items are closed; twelve remain. Final NFT certification remains 0/150. Editions, rarities and downstream launch gates remain held.
 
-**Exact next action:** normalize both Technology families—Athena Labs → Oracle Spire → Prime Mind Nexus and Ember Labs → Vermilion Spire → Phoenix Nexus—using the accepted plates and binary masks. Require zero protected-pixel changes for all four derivatives and complete both three-stage comparisons before promotion.
+**Exact next action (superseded December 1):** normalize both Technology families—Axiom Labs → Oracle Spire → Prime Mind Nexus and Redline Labs → Vermilion Spire → Phoenix Nexus—using the accepted plates and binary masks. Require zero protected-pixel changes for all four derivatives and complete both three-stage comparisons before promotion.
 
 Evidence: `ARTWORK_ENVIRONMENT_RETAIL_PROMOTION_2026-11-27.md`.
 
@@ -1438,3 +1452,4 @@ All 15 Arcadia Prime and 15 Crimson Commons selected masters were retrieved from
 The audit found one collection-level defect: all 20 N09/N10 Stage II/III presentations use flat dark environment fields while their Stage I lineages use finished dusk sky/street scenes. The selected architecture remains valid, but final export consistency does not. `ARTWORK_ENVIRONMENT_NORMALIZATION_QUEUE_2026-11-26.md` limits correction to reversible environment normalization and prohibits architecture regeneration for presentation alone.
 
 Fresh decode/hash/contact-sheet evidence now covers all 150 selected masters across ten neighborhoods. Final NFT-certified assets remain 0/150 because the 20-asset environment queue, edition production, permanent URIs and downstream release gates remain open. Evidence index: `ARTWORK_SELECTED_MASTER_AUDIT_SUMMARY_2026-11-26.md`. Exact next action: prototype and compare Arcadia Prime Residential and Crimson Commons Residential environment normalization before batch application. Edition/rarity production remains held.
+

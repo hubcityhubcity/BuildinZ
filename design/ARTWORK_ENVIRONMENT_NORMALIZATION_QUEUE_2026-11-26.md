@@ -74,3 +74,12 @@ Closed queue items: 4. Remaining queue items: 16. Evidence and source-to-derivat
 The N09-I02 and N10-I02 Stage II/III presentation items are closed. Lyceum Galleria, Infinite Forum, Ruby Galleria and Cardinal Exchange now use deterministic environment-normalized selected derivatives. All original architecture sources remain preserved. Binary-mask protected-pixel comparisons report 0 changes across 4,854,434 pixels. Complete Stage I/II/III Retail comparisons pass exact names, progression, circulation, roof/base framing and scene-layer reserve.
 
 Closed queue items to date: 8. Remaining queue items: 12. Evidence: `ARTWORK_ENVIRONMENT_RETAIL_PROMOTION_2026-11-27.md`.
+
+## Technology family closure — December 1, 2026
+
+The N09-I03 and N10-I03 Stage II/III presentation items are closed. Oracle Spire, Prime Mind Nexus, Vermilion Spire and Phoenix Nexus now use deterministic environment-normalized selected derivatives. All original architecture sources remain preserved. Binary-mask protected-pixel comparisons report 0 changes across 3,095,211 pixels. Complete Stage I/II/III Technology comparisons pass exact names, research-function progression, supported decks/bridges, computation-core continuity, crown/base framing and scene-layer reserve.
+
+The canonical Stage I names are Axiom Labs and Redline Labs. “Athena Labs” and “Ember Labs” in the prior Retail handoff were transcription errors and are superseded.
+
+Closed queue items to date: 12. Remaining queue items: 8. Evidence: `ARTWORK_ENVIRONMENT_TECHNOLOGY_PROMOTION_2026-12-01.md`.
+
