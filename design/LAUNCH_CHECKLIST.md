@@ -79,7 +79,7 @@ Canonical checklist recorded October 31, 2026 (America/Chicago). A checked item 
 
 ## Current exact next action
 
-Normalize the two Entertainment lineages—Muse Hall → Apollo Palace → Olympian Conservatory and Ember Hall → Scarlet Palace → Crimson Coliseum—with the accepted district plates and binary-mask method. Require zero protected-pixel changes for all four Stage II/III derivatives, then perform both complete three-stage comparisons before promotion. Twelve of twenty environment items are closed; eight remain. Selected base coverage remains 150/150; final-certified remains 0/150.
+Normalize the two Landmark lineages—Arcadia Beacon → Parthenon Apex → Crown of Olympus and Bloodmoon Beacon → Cardinal Apex → Crown of Flame—with the accepted district plates and binary-mask method. Require zero protected-pixel changes for all four Stage II/III derivatives, then perform both complete three-stage comparisons before promotion and queue closure. Sixteen of twenty environment items are closed; four remain. Selected base coverage remains 150/150; final-certified remains 0/150.
 
 ## Crown of Olympus checkpoint — November 7, 2026
 
@@ -653,5 +653,14 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 - [x] Preserve all four original Stage II/III architecture files as source masters and promote only the versioned presentation derivatives.
 - [x] Close twelve cumulative environment-normalization items; eight remain.
 - [ ] Normalize and compare both Entertainment lineages before promotion.
+
+## 2026-12-02 Entertainment environment promotion
+
+- [x] Produce four binary-mask environment derivatives using the accepted Arcadia Prime and Crimson Commons plates.
+- [x] Verify 4,354,128 protected source pixels with 0 RGB changes and inspect both complete Stage I/II/III lineages at equal scale.
+- [x] Preserve all four original Stage II/III architecture files as source masters and promote only the versioned presentation derivatives.
+- [x] Close sixteen cumulative environment-normalization items; four Landmark items remain.
+- [ ] Normalize and compare both Landmark lineages before promotion and queue closure.
 - [ ] Keep Entertainment, Landmark, editions and rarities held until their dependency gates close.
+
 

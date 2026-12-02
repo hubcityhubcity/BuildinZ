@@ -83,3 +83,10 @@ The canonical Stage I names are Axiom Labs and Redline Labs. “Athena Labs” a
 
 Closed queue items to date: 12. Remaining queue items: 8. Evidence: `ARTWORK_ENVIRONMENT_TECHNOLOGY_PROMOTION_2026-12-01.md`.
 
+## Entertainment family closure — December 2, 2026
+
+The N09-I04 and N10-I04 Stage II/III presentation items are closed. Apollo Palace, Olympian Conservatory, Scarlet Palace and Crimson Coliseum now use deterministic environment-normalized selected derivatives. All original architecture sources remain preserved. Binary-mask protected-pixel comparisons report 0 changes across 4,354,128 pixels. Complete Stage I/II/III Entertainment comparisons pass exact names, venue-capacity progression, supported seating/galleries, stage/ring continuity, crown/base framing and scene-layer reserve.
+
+Closed queue items to date: 16. Remaining queue items: 4. Evidence: `ARTWORK_ENVIRONMENT_ENTERTAINMENT_PROMOTION_2026-12-02.md`.
+
+

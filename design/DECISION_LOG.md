@@ -444,3 +444,15 @@ A later decision may supersede an entry only by adding a new dated entry that na
 - **Status boundary:** no final NFT certification, edition/rarity production or metadata freeze is advanced.
 - **Evidence:** `ARTWORK_ENVIRONMENT_TECHNOLOGY_PROMOTION_2026-12-01.md`.
 
+
+## 2026-12-02 — Entertainment environment-normalization promotion
+
+- **Delegated selection:** promote deterministic derivatives for Apollo Palace, Olympian Conservatory, Scarlet Palace and Crimson Coliseum as selected presentation masters.
+- **Preservation:** retain all four originals as architectural source masters with explicit source-to-derivative links.
+- **Verification:** binary masks protect 4,354,128 source pixels with 0 changes.
+- **Visual acceptance:** both complete Entertainment lineages pass exact naming, venue-capacity progression, supported seating and galleries, stage/ring continuity, crown/base framing and scene-reserve checks.
+- **Queue effect:** sixteen of twenty N09/N10 environment items are now closed; four Landmark items remain.
+- **Status boundary:** no final NFT certification, edition/rarity production or metadata freeze is advanced.
+- **Evidence:** `ARTWORK_ENVIRONMENT_ENTERTAINMENT_PROMOTION_2026-12-02.md`.
+
+
