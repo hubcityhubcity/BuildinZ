@@ -1335,48 +1335,61 @@
       "protected_pixels_changed": 0,
       "presentation_source_path": "assets/candidates/environment-normalization/prime-mind-nexus-environment-composite-v1.png",
       "final_export_mask_path": "assets/qa/final-export/prime-mind-nexus-safe-area-mask-v2.png",
-      "safe_area_margins_px": {"left": 30, "right": 31, "top": 81, "bottom": 74},
+      "safe_area_margins_px": {
+        "left": 30,
+        "right": 31,
+        "top": 81,
+        "bottom": 74
+      },
       "final_export_correction": "94% point-resize of isolated presentation architecture, centered at x=30/y=46 on the accepted Arcadia Prime environment plate; exact source retained"
     },
     {
       "identity_id": "N09-I04",
       "stage": 2,
       "stage_name": "Apollo Palace",
-      "path": "assets/candidates/environment-normalization/apollo-palace-environment-composite-v1.png",
+      "path": "assets/candidates/final-export-corrections/apollo-palace-isometric-v2.png",
       "stage_i_path": "assets/pixel-stage-i/muse-hall-v1.png",
       "architecture_reference": "assets/candidates/arcadia-prime-apollo-palace-stage-2-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 2604884,
-      "sha256": "b776bf0a8485c8416041914fd3a9dab70913a68cc229a49ea5bee5aae5a2948d",
-      "git_blob_sha": "afdcdd58fed4b18a27abc3add37f77d683c2ff7b",
-      "status": "delegated_visual_selection_environment_normalized",
-      "review": "passes delegated Stage II review. Muse Hall grows decisively into a taller, broader performance palace with exactly three spatially separate instrumented stages: one large central stage and one side stage in each attached wing. Exactly two central upper audience tiers contain empty fixed seating and visibly bear on columns, shell ribs and gallery structure. Supported side galleries, connected stairs, the larger complete layered acoustic shell, exact single naming, full base/street and useful sky reserve remain visible. No people, performers, crowds, vehicles, retail/residential/laboratory program, floating geometry or edition traits are baked in.",
-      "reviewed_source_commit": "bc3a792123a93d4fa3b5d958913e15992b742883",
+      "bytes": 2855883,
+      "sha256": "ced3c4b87a0498833e2c6e3c96c3936f906063068032ce0d234ba75b2ab783ce",
+      "git_blob_sha": "f1ea13e3d178cce801d19f288fbf6f3a80a7a8bf",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage II review after final-export camera correction. Apollo Palace is now presented from a clearly elevated three-quarter isometric corner view while retaining exactly three spatially separate instrumented stages, exactly two central upper empty audience tiers, supported side galleries and stairs, the complete layered acoustic shell, exact single naming and the Arcadia white-stone/cobalt/cyan/gold palette. The complete roof, base and street remain inside frame with sky and foreground reserve. No people, crowds, vehicles, unrelated program or edition traits are baked in.",
+      "reviewed_source_commit": "9f402894a7085ac57a35c18bb7d0b96c35be719d",
       "architecture_source_path": "assets/pixel-evolutions/apollo-palace-v1.png",
       "environment_mask_path": "assets/qa/environment-normalization/apollo-palace-mask-v1.png",
       "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
       "protected_pixels": 989785,
-      "protected_pixels_changed": 0
+      "protected_pixels_changed": 0,
+      "presentation_source_path": "assets/candidates/environment-normalization/apollo-palace-environment-composite-v1.png",
+      "camera_reference_path": "assets/pixel-stage-i/muse-hall-v1.png",
+      "final_export_correction": "reference-guided camera reconstruction from near-frontal symmetry to elevated three-quarter isometric presentation; original architecture and environment-normalized v1 retained",
+      "evidence": "design/FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md"
     },
     {
       "identity_id": "N09-I04",
       "stage": 3,
       "stage_name": "Olympian Conservatory",
-      "path": "assets/candidates/environment-normalization/olympian-conservatory-environment-composite-v1.png",
+      "path": "assets/candidates/final-export-corrections/olympian-conservatory-isometric-v2.png",
       "stage_i_path": "assets/pixel-stage-i/muse-hall-v1.png",
       "architecture_reference": "assets/candidates/arcadia-prime-olympian-conservatory-stage-3-v2.png",
       "dimensions": "1024x1536",
-      "bytes": 2805305,
-      "sha256": "c1f9462ba5f3391810c7af19abbb3eddcc0ae31364be3a353b6b0cbad7ccf6d3",
-      "git_blob_sha": "c12481e3b731f075225fc217367149133ab46f35",
-      "status": "delegated_visual_selection_environment_normalized",
-      "review": "passes delegated Stage III review. The lineage retains exactly three primary instrumented stages while expanding to exactly three central upper empty audience tiers and substantial empty fixed seating in both side wings. Broad supported galleries, connected stairs and the largest attached layered acoustic-shell/civic crown visibly bear on massive white-stone ribs and piers. Exact single naming, full base/street and useful sky reserve remain visible. Olympian Conservatory decisively exceeds Apollo Palace in height, breadth, seating capacity, circulation and crown complexity. No people, performers, crowds, vehicles, retail/residential/laboratory program, floating geometry or edition traits are baked in.",
-      "reviewed_source_commit": "bc3a792123a93d4fa3b5d958913e15992b742883",
+      "bytes": 3016060,
+      "sha256": "75e08ed70778b2c6cea3491b9273017792a957382f2df21db6eb09be3edb0458",
+      "git_blob_sha": "c648a653b3d02e38f98076e214d317bbfc5dee76",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage III review after final-export camera correction. Olympian Conservatory is now presented from a clearly elevated three-quarter isometric corner view while retaining exactly three primary instrumented stages, exactly three central upper empty audience tiers, substantial empty fixed side-wing seating, broad supported galleries and stairs, the largest complete layered acoustic-shell/civic crown, exact single naming and the Arcadia white-stone/cobalt/cyan/gold palette. It remains decisively larger than Apollo Palace, and the complete roof, base and street remain inside frame with sky and foreground reserve. No people, crowds, vehicles, unrelated program or edition traits are baked in.",
+      "reviewed_source_commit": "9f402894a7085ac57a35c18bb7d0b96c35be719d",
       "architecture_source_path": "assets/pixel-evolutions/olympian-conservatory-v1.png",
       "environment_mask_path": "assets/qa/environment-normalization/olympian-conservatory-mask-v1.png",
       "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
       "protected_pixels": 1141942,
-      "protected_pixels_changed": 0
+      "protected_pixels_changed": 0,
+      "presentation_source_path": "assets/candidates/environment-normalization/olympian-conservatory-environment-composite-v1.png",
+      "camera_reference_path": "assets/pixel-stage-i/muse-hall-v1.png",
+      "final_export_correction": "reference-guided camera reconstruction from near-frontal symmetry to elevated three-quarter isometric presentation; original architecture and environment-normalized v1 retained",
+      "evidence": "design/FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md"
     },
     {
       "identity_id": "N09-I05",
@@ -1712,7 +1725,3 @@
     }
   ]
 }
-
-
-
-

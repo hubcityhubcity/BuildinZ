@@ -1489,6 +1489,17 @@ The audit found one collection-level defect: all 20 N09/N10 Stage II/III present
 
 Fresh decode/hash/contact-sheet evidence now covers all 150 selected masters across ten neighborhoods. Final NFT-certified assets remain 0/150 because the 20-asset environment queue, edition production, permanent URIs and downstream release gates remain open. Evidence index: `ARTWORK_SELECTED_MASTER_AUDIT_SUMMARY_2026-11-26.md`. Exact next action: prototype and compare Arcadia Prime Residential and Crimson Commons Residential environment normalization before batch application. Edition/rarity production remains held.
 
+## 2026-12-02 Arcadia Prime Entertainment camera correction
+
+Closed the Apollo Palace II / Olympian Conservatory III camera-style queue entry with two versioned 1024×1536 isometric presentation masters. The actual environment-normalized v1 selections were preserved; Muse Hall supplied the required elevated three-quarter isometric camera and pixel-style reference.
+
+Native and 256×384 review confirms exact single names, three separate instrumented stages in both evolutions, exactly two central upper Apollo tiers, exactly three central upper Olympian tiers with substantial side-wing seating, supported galleries/stairs, complete layered acoustic shells and full base/street framing. The equal-width lineage now reads coherently and Olympian remains the largest civic evolution. No people, vehicles, unrelated program or traits were added.
+
+Evidence: `FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md` and `assets/qa/final-export/arcadia-prime-entertainment-isometric-lineage-v2.png`. Final NFT certification remains 0/150; edition/rarity production and downstream release work remain held.
+
+Exact next action: audit **Lunar Marina Arcology III** and **Tidal Array II** against the recorded Moonline Harbor top-clearance concerns.
+
+
 
 
 

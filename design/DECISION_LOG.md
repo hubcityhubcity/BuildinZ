@@ -477,6 +477,18 @@ A later decision may supersede an entry only by adding a new dated entry that na
 - **Status boundary:** this closes two correction-queue entries but does not advance final NFT certification, edition rendering, permanent URIs or metadata freeze.
 - **Evidence:** `FINAL_EXPORT_ARCADIA_BEACON_PRIME_NEXUS_2026-12-02.md`.
 
+## 2026-12-02 — Arcadia Prime Entertainment camera correction
+
+- **Observed defect:** Apollo Palace II and Olympian Conservatory III retained valid venue architecture but used near-frontal symmetric presentation cameras inconsistent with Muse Hall and the Genesis isometric system.
+- **Delegated correction:** promote versioned v2 camera reconstructions using the actual v1 selected presentations as architecture/program sources and Muse Hall as the camera/pixel-style reference.
+- **Preservation:** retain original pixel-evolution masters, deterministic environment-normalized v1 presentations and all prior provenance.
+- **Acceptance:** native and 256×384 review confirms exact single names; three separate stages in both; exactly two central upper Apollo tiers; exactly three central upper Olympian tiers plus substantial side seating; supported circulation; complete shells, bases and scene reserve.
+- **Evidence boundary:** no numeric safe-area margin is claimed because no deterministic subject mask was created; the closure is visual and limited to non-clipping, camera consistency and program preservation.
+- **Queue effect:** close the Arcadia Prime Entertainment camera-style entry. Final NFT certification remains 0/150.
+- **Evidence:** `FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md`.
+- **Exact next action:** audit Lunar Marina Arcology III and Tidal Array II crown/mast top clearance.
+
+
 
 
 

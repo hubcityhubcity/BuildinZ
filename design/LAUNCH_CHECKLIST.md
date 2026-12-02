@@ -677,8 +677,21 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 - [x] Produce and inspect versioned Prime Mind Nexus safe-area v2 at native and 256×384 thumbnail sizes.
 - [x] Verify v2 margins of 30/31/81/74 px and preserve exact naming, three towers, four bridges, computation core, crown and foundations.
 - [x] Preserve the original architectural master and v1 presentation source.
-- [ ] Audit Apollo Palace and Olympian Conservatory for the recorded camera-style concern.
-- [ ] Keep Entertainment, Landmark, editions and rarities held until their dependency gates close.
+- [x] Audit Apollo Palace and Olympian Conservatory for the recorded camera-style concern; corrected isometric v2 masters promoted on December 2, 2026.
+- [x] Keep Entertainment and Landmark work held until their applicable upstream environment gates closed; editions and rarities remain held by the final-export queue.
+
+## 2026-12-02 Arcadia Prime Entertainment camera correction
+
+- [x] Re-open the actual selected Apollo Palace II and Olympian Conservatory III presentations against Muse Hall at equal width.
+- [x] Confirm the recorded defect: both evolution presentations were near-frontal and did not match the collection's elevated three-quarter isometric camera.
+- [x] Produce versioned 1024×1536 isometric v2 masters while preserving all original sources.
+- [x] Inspect both v2 outputs at native and 256×384 sizes.
+- [x] Verify exact single names, three-stage venue counts, Apollo's two central tiers, Olympian's three central tiers and side seating, supported circulation, complete crowns/bases and no people or traits.
+- [x] Recompare Muse Hall → Apollo Palace → Olympian Conservatory at equal width and record hashes/blob IDs.
+- [x] Close the Arcadia Prime Entertainment camera-style queue entry without advancing final NFT certification.
+- [ ] Audit Lunar Marina Arcology III and Tidal Array II for recorded top-clearance concerns.
+- [ ] Keep editions, rarities, metadata freeze and downstream release work held until the final-export correction queue closes.
+
 
 
 

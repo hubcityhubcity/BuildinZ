@@ -5,8 +5,8 @@
   "scope_note": "Canonical repository inventory with historical assets preserved and all 150 current selected architectural masters explicitly recorded. Selected architectural master does not mean final NFT export certification.",
   "integrity_note": "The 150 current selected masters were reconciled against the complete Git tree at repository commit 57d29915d07d1ee8aed9aaac09bafdeab08ac71a. All declared paths, byte counts and Git blob SHAs match; no selected path/blob/recorded SHA-256 duplicates were found. SHA-256 and dimensions are carried from the per-asset inventories and prior local verification, not recomputed from all blobs in this audit.",
   "summary": {
-    "asset_files": 587,
-    "manifest_records": 501,
+    "asset_files": 590,
+    "manifest_records": 504,
     "selected_architectural_master_stage_assets": 150,
     "selected_stage_i_architectural_masters": 50,
     "selected_evolution_architectural_masters": 100,
@@ -153,14 +153,14 @@
       "required_stage_assets": 15,
       "selected_prototype_stage_assets": 0,
       "final_nft_certified_stage_assets": 0,
-      "status": "15 architectural masters selected; fresh decode/integrity audit passed; 10 Stage II/III environment normalizations queued; final NFT export certification open",
+      "status": "15 architectural masters selected; fresh decode/visual audit passed; 10 Stage II/III environment normalizations closed; final-export corrections in progress",
       "provenance": "foundation-theme-adopted-under-delegated-authority",
       "selected_candidate_stage_assets": 15,
       "selected_architectural_master_stage_assets": 15,
       "selected_stage_i_architectural_masters": 5,
       "selected_evolution_architectural_masters": 10,
       "fresh_decode_visual_audited_stage_assets": 15,
-      "visual_correction_queued_stage_assets": 10
+      "visual_correction_queued_stage_assets": 0
     },
     {
       "neighborhood_id": 9,
@@ -169,14 +169,14 @@
       "required_stage_assets": 15,
       "selected_prototype_stage_assets": 0,
       "final_nft_certified_stage_assets": 0,
-      "status": "15 architectural masters selected; fresh decode/integrity audit passed; 10 Stage II/III environment normalizations queued; final NFT export certification open",
+      "status": "15 architectural masters selected; fresh decode/visual audit passed; 10 Stage II/III environment normalizations closed; final-export corrections open",
       "provenance": "foundation-theme-adopted-under-delegated-authority",
       "selected_candidate_stage_assets": 15,
       "selected_architectural_master_stage_assets": 15,
       "selected_stage_i_architectural_masters": 5,
       "selected_evolution_architectural_masters": 10,
       "fresh_decode_visual_audited_stage_assets": 15,
-      "visual_correction_queued_stage_assets": 10
+      "visual_correction_queued_stage_assets": 0
     }
   ],
   "assets": [
@@ -9982,7 +9982,10 @@
       "bytes": 5295,
       "git_blob_sha": "12f4e5f5b326a27249979aa7bb26bce02c0c62ba",
       "sha256": "7a5434d583181104edd85d05f3847ecb210c9c7ba810a900be6cd8489c463cd3",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I03",
@@ -9998,7 +10001,10 @@
       "bytes": 2393932,
       "git_blob_sha": "b40c38a537e26106fea4fe925df6f9b3a19f8044",
       "sha256": "83e43f041759f5ad2f66f909055ee43f98ec38f3797d5a31fd95866405d5440d",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-environment-normalized",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I03",
@@ -10021,7 +10027,10 @@
       "bytes": 4731,
       "git_blob_sha": "b551a5793eb4f7d7950418f141c77b2810467ff1",
       "sha256": "238320098fc8b8241945bd4cd290ea9044299d6c4be0e112f2a0b9a248203808",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I03",
@@ -10037,7 +10046,10 @@
       "bytes": 2626178,
       "git_blob_sha": "717776b60b0b7aca9271c545cd9de3faffb2690f",
       "sha256": "b9bdd289696e686f8703abeec7de418ae202827ffa43d33efe6edc3ab5ea979b",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "preserved-presentation-source-master",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I03",
@@ -10060,7 +10072,10 @@
       "bytes": 5791,
       "git_blob_sha": "ee802b94ddddf546bc8fab4ab4ae5b41052a55b5",
       "sha256": "132743ab6c67f3bff8a0fc8fc0b7ad7a1db4597b2c8bce3b6bea0b4168807979",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I03",
@@ -10076,7 +10091,10 @@
       "bytes": 2338645,
       "git_blob_sha": "01e9bb7cf431662d04ff3a34ca94253c423839b8",
       "sha256": "3577a3c2c9a89bc346a306ed3dbd5dee8a9d84b68638df47782c67be00716b26",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-environment-normalized",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I03",
@@ -10099,7 +10117,10 @@
       "bytes": 5885,
       "git_blob_sha": "4a5cf29ff64a37b5ceccd48f7788d7777b15e81d",
       "sha256": "c7926e204ca4f78fffbe955ba4f1e3c3a5405343e02abca9123aeb2090a38f3f",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I03",
@@ -10115,7 +10136,10 @@
       "bytes": 2526696,
       "git_blob_sha": "9ac4f9b62b9df6a22323ea6708c055f620592253",
       "sha256": "a189e7210217eee480e57a14b1f56b5338d921b0a95f89af936dbe96b6390941",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-environment-normalized",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I03",
@@ -10138,7 +10162,10 @@
       "bytes": 4573673,
       "git_blob_sha": "a0c5c84bf93595eaf526bf7e105b02a00fabeac1",
       "sha256": "a574f4b45ce1b28e95318e9b50f6c0e933c5d5e35c8d035e1435e379924f14c9",
-      "dimensions": {"width": 984, "height": 984},
+      "dimensions": {
+        "width": 984,
+        "height": 984
+      },
       "classification": "lineage-qa-evidence",
       "neighborhood": "Arcadia Prime / Crimson Commons",
       "identity_name": "Technology Stage I/II/III",
@@ -10153,7 +10180,10 @@
       "bytes": 3450,
       "git_blob_sha": "c50b4c4b39d58f6b4c443a5b554486daef4df9b0",
       "sha256": "12fb540e4700666d7ac703efb059e745cc9ed8f8ffa657a75730ce48abc586f9",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I04",
@@ -10169,7 +10199,10 @@
       "bytes": 2604884,
       "git_blob_sha": "afdcdd58fed4b18a27abc3add37f77d683c2ff7b",
       "sha256": "b776bf0a8485c8416041914fd3a9dab70913a68cc229a49ea5bee5aae5a2948d",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-environment-normalized",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I04",
@@ -10192,7 +10225,10 @@
       "bytes": 3560,
       "git_blob_sha": "928963b94ce49f3642e254d058d52e37e84927ad",
       "sha256": "c6a0cc6a8c8ac64e8d3f63cee38704f22f5dfa9b61fecfad2356dcddabcdb252",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I04",
@@ -10208,7 +10244,10 @@
       "bytes": 2805305,
       "git_blob_sha": "c12481e3b731f075225fc217367149133ab46f35",
       "sha256": "c1f9462ba5f3391810c7af19abbb3eddcc0ae31364be3a353b6b0cbad7ccf6d3",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-environment-normalized",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I04",
@@ -10231,7 +10270,10 @@
       "bytes": 3794,
       "git_blob_sha": "4b99c250a7bff6f1b681383dffdb249e042c8adc",
       "sha256": "840244c6e90c7745fd3b2befeb59ec69f34e522ee601833b78938656cd69e9b9",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I04",
@@ -10247,7 +10289,10 @@
       "bytes": 2617757,
       "git_blob_sha": "167e370c29178eafcf1023d78aa6cfaa0b1de9d0",
       "sha256": "cd7a1ef999b2d74d330b89434f18f09a869a4cb349ebc4d3214a1c9fd2299b91",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-environment-normalized",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I04",
@@ -10270,7 +10315,10 @@
       "bytes": 3968,
       "git_blob_sha": "29c258f71bd88c6c65307b74e881aba5f3b959a8",
       "sha256": "2e20ca2ba2b099eb95234b0c06c6a765f8d3d3c067bd0033019ae7e8f8ad7af4",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I04",
@@ -10286,7 +10334,10 @@
       "bytes": 2841662,
       "git_blob_sha": "0976917d6857fa64c7eb79f66975db51caabaf12",
       "sha256": "663430294aac5d5ad3e5f5340f7e9a7cd9c95ee3b3ad1fefbefc1d049497ea55",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-environment-normalized",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I04",
@@ -10309,7 +10360,10 @@
       "bytes": 4834904,
       "git_blob_sha": "b9fccc0201ad2d64833c8c42cd976e070e340b9f",
       "sha256": "6a7c1c4311f3411e90e5dc3069211a4952d29dbfdd6cf5aa60b3df0826c4e510",
-      "dimensions": {"width": 984, "height": 984},
+      "dimensions": {
+        "width": 984,
+        "height": 984
+      },
       "classification": "lineage-qa-evidence",
       "neighborhood": "Arcadia Prime / Crimson Commons",
       "identity_name": "Entertainment Stage I/II/III",
@@ -10324,7 +10378,10 @@
       "bytes": 5210,
       "git_blob_sha": "51668c3d35aab39ca57340ada09d34ac1ac55f94",
       "sha256": "b4d7e16617a0cd098a2043988d1dd2beadc7798960700d25e6821e3e38e79fd4",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I05",
@@ -10340,7 +10397,10 @@
       "bytes": 2354074,
       "git_blob_sha": "2c0744818affb7795c6e6ed4b4cf75f883408a71",
       "sha256": "c60d569fef2762fc321029efd22b9ccd5544062d0999baa1f33d94da2bc4f45b",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-environment-normalized",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I05",
@@ -10363,7 +10423,10 @@
       "bytes": 4888,
       "git_blob_sha": "a801479c08051f6b249d2ee56f5dd7911de4cac0",
       "sha256": "1d7220074682a032d71463c50d0cbcc7b478442c16c8d4f1eeec4a160ad0b6a1",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I05",
@@ -10379,7 +10442,10 @@
       "bytes": 2480646,
       "git_blob_sha": "1126e823a6595ebae8e623e44a61de0431d365f7",
       "sha256": "a5e33041e39d18a54a82c683c2244430a6246dd7f03fd874dd93aea1aa48af7c",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-environment-normalized",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I05",
@@ -10402,7 +10468,10 @@
       "bytes": 3470,
       "git_blob_sha": "a91be39dbb58ae8397119066f9d98b577cf31b98",
       "sha256": "cacec19eec17a6c0459397cffb5e96a17fdf5e0aee37cfcc7f4df18e4a26056c",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I05",
@@ -10418,7 +10487,10 @@
       "bytes": 2398088,
       "git_blob_sha": "cf48e01482bd24aff57e06dd38a4818303e8fc81",
       "sha256": "7c1cecda227d9d242baecfbb84dd6ad225a573150bd198bdb78806487293347a",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-environment-normalized",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I05",
@@ -10441,7 +10513,10 @@
       "bytes": 3735,
       "git_blob_sha": "c104c1fa1b80de55a28e51350e86117095316411",
       "sha256": "5495f5c2007fb2f489d90d4a7627c29d62f4a5517773a6cf48d32a7e8e1570f8",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-environment-mask",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I05",
@@ -10457,7 +10532,10 @@
       "bytes": 2599547,
       "git_blob_sha": "9a48aab775cb781c07171c6b4ee7c10a5974f6e8",
       "sha256": "cd7b63c547f14bdfbbf6f3877a12c8d6a8e105839a095ea0d0450b9dbb2ce1fb",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-environment-normalized",
       "neighborhood": "Crimson Commons",
       "identity_id": "N10-I05",
@@ -10480,7 +10558,10 @@
       "bytes": 4495143,
       "git_blob_sha": "0bc85dcccae5a4be0db10640935f3efdd3d3375c",
       "sha256": "5e611511de0d3ea02a06b1fa96f68efa46dd36d1c9ad3e0edc503ae716b6c9b1",
-      "dimensions": {"width": 984, "height": 984},
+      "dimensions": {
+        "width": 984,
+        "height": 984
+      },
       "classification": "lineage-qa-evidence",
       "neighborhood": "Arcadia Prime / Crimson Commons",
       "identity_name": "Landmark Stage I/II/III",
@@ -10495,7 +10576,10 @@
       "bytes": 2570064,
       "git_blob_sha": "1e873c265640cfaf1ddd0df92dd502cc00501f85",
       "sha256": "d0965e37a8bf6d8d4c8401e83b19bfb5147fd7de9a52e6cd15c701d9df6ba40d",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "selected-architectural-master-final-export-corrected",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I03",
@@ -10510,7 +10594,12 @@
       "presentation_source_path": "assets/candidates/environment-normalization/prime-mind-nexus-environment-composite-v1.png",
       "final_export_mask_path": "assets/qa/final-export/prime-mind-nexus-safe-area-mask-v2.png",
       "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
-      "safe_area_margins_px": {"left": 30, "right": 31, "top": 81, "bottom": 74},
+      "safe_area_margins_px": {
+        "left": 30,
+        "right": 31,
+        "top": 81,
+        "bottom": 74
+      },
       "correction_method": "94% point-resize of isolated presentation architecture centered at x=30/y=46; source and v1 presentation preserved",
       "evidence": "design/FINAL_EXPORT_ARCADIA_BEACON_PRIME_NEXUS_2026-12-02.md"
     },
@@ -10519,7 +10608,10 @@
       "bytes": 4558,
       "git_blob_sha": "953a740df13f526f14d2344bc59477ec88faf182",
       "sha256": "642fad3aa29f2cc2e78c9b000a4095c613fd531e7665376b37ae3d594eb1d3f9",
-      "dimensions": {"width": 1024, "height": 1536},
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
       "classification": "binary-final-export-mask",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I03",
@@ -10529,7 +10621,12 @@
       "selected_for_prototype": false,
       "final_nft_certification": false,
       "subject_pixels": 861147,
-      "safe_area_margins_px": {"left": 30, "right": 31, "top": 81, "bottom": 74},
+      "safe_area_margins_px": {
+        "left": 30,
+        "right": 31,
+        "top": 81,
+        "bottom": 74
+      },
       "evidence": "design/FINAL_EXPORT_ARCADIA_BEACON_PRIME_NEXUS_2026-12-02.md"
     },
     {
@@ -10537,7 +10634,10 @@
       "bytes": 2295433,
       "git_blob_sha": "c1cddec6c93315a0957040489ca4182af7321e5e",
       "sha256": "d6971091fce59ac71472108b0bc5fc556fd28a7215769de84a0663fa57aa7d31",
-      "dimensions": {"width": 984, "height": 492},
+      "dimensions": {
+        "width": 984,
+        "height": 492
+      },
       "classification": "lineage-qa-evidence",
       "neighborhood": "Arcadia Prime",
       "identity_name": "Technology Stage I/II/III safe-area comparison",
@@ -10552,7 +10652,10 @@
       "bytes": 553578,
       "git_blob_sha": "d869a1942e080367afe2705b4b4f8c8b4d494dc0",
       "sha256": "4763b46c79f40b939716cedde4be6bb3a0fc0f8984e01a80533fcae1195814eb",
-      "dimensions": {"width": 768, "height": 384},
+      "dimensions": {
+        "width": 768,
+        "height": 384
+      },
       "classification": "final-export-qa-evidence",
       "neighborhood": "Arcadia Prime",
       "identity_name": "Arcadia Beacon / Prime Mind Nexus safe-area review",
@@ -10561,10 +10664,75 @@
       "selected_for_prototype": false,
       "final_nft_certification": false,
       "evidence": "3% guide review at 256x384 thumbnail scale; FINAL_EXPORT_ARCADIA_BEACON_PRIME_NEXUS_2026-12-02.md"
+    },
+    {
+      "path": "assets/candidates/final-export-corrections/apollo-palace-isometric-v2.png",
+      "bytes": 2855883,
+      "git_blob_sha": "f1ea13e3d178cce801d19f288fbf6f3a80a7a8bf",
+      "sha256": "ced3c4b87a0498833e2c6e3c96c3936f906063068032ce0d234ba75b2ab783ce",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "classification": "selected-architectural-master-final-export-corrected",
+      "neighborhood": "Arcadia Prime",
+      "identity_id": "N09-I04",
+      "identity_name": "Apollo Palace",
+      "stage": 2,
+      "building_type": "Entertainment",
+      "selected_for_prototype": false,
+      "selected_for_architectural_master": true,
+      "final_nft_certification": false,
+      "selection_status": "delegated_visual_selection_final_export_corrected",
+      "architecture_source_path": "assets/pixel-evolutions/apollo-palace-v1.png",
+      "presentation_source_path": "assets/candidates/environment-normalization/apollo-palace-environment-composite-v1.png",
+      "camera_reference_path": "assets/pixel-stage-i/muse-hall-v1.png",
+      "correction_method": "reference-guided reconstruction to elevated three-quarter isometric camera; source and v1 presentation preserved",
+      "evidence": "design/FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md"
+    },
+    {
+      "path": "assets/candidates/final-export-corrections/olympian-conservatory-isometric-v2.png",
+      "bytes": 3016060,
+      "git_blob_sha": "c648a653b3d02e38f98076e214d317bbfc5dee76",
+      "sha256": "75e08ed70778b2c6cea3491b9273017792a957382f2df21db6eb09be3edb0458",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "classification": "selected-architectural-master-final-export-corrected",
+      "neighborhood": "Arcadia Prime",
+      "identity_id": "N09-I04",
+      "identity_name": "Olympian Conservatory",
+      "stage": 3,
+      "building_type": "Entertainment",
+      "selected_for_prototype": false,
+      "selected_for_architectural_master": true,
+      "final_nft_certification": false,
+      "selection_status": "delegated_visual_selection_final_export_corrected",
+      "architecture_source_path": "assets/pixel-evolutions/olympian-conservatory-v1.png",
+      "presentation_source_path": "assets/candidates/environment-normalization/olympian-conservatory-environment-composite-v1.png",
+      "camera_reference_path": "assets/pixel-stage-i/muse-hall-v1.png",
+      "correction_method": "reference-guided reconstruction to elevated three-quarter isometric camera; source and v1 presentation preserved",
+      "evidence": "design/FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md"
+    },
+    {
+      "path": "assets/qa/final-export/arcadia-prime-entertainment-isometric-lineage-v2.png",
+      "bytes": 623706,
+      "git_blob_sha": "c61b6b17b1a85d1c5ab290ca4cfd66c2c24bb510",
+      "sha256": "12c9a96ce97deacb501af7d780df0cb48de42cf5c212bd1e0e780140018d730d",
+      "dimensions": {
+        "width": 768,
+        "height": 384
+      },
+      "classification": "final-export-qa-evidence",
+      "neighborhood": "Arcadia Prime",
+      "identity_id": "N09-I04",
+      "identity_name": "Muse Hall / Apollo Palace / Olympian Conservatory",
+      "stage": null,
+      "building_type": "Entertainment",
+      "selected_for_prototype": false,
+      "final_nft_certification": false,
+      "evidence": "equal-width 256×384 lineage review; design/FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md"
     }
   ]
 }
-
-
-
-
