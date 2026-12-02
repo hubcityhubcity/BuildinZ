@@ -522,3 +522,14 @@ A later decision may supersede an entry only by adding a new dated entry that na
 - **Boundary:** This closes one final-export lineage gate only. Editions, rarity assignments, permanent URIs, metadata, contracts, minting and launch certification remain deferred.
 - **Evidence:** `FINAL_EXPORT_OLD_WORLD_STEEL_RETAIL_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/old-world-steel-retail-safe-area-v2.png`.
 - **Exact next action:** Audit Old World Steel Technology — Gearhouse Labs → Titan Mill → Machina Nexus — against native/thumbnail safe-area, camera, typography and function gates; derive only a measured failure.
+
+## 2026-12-02 — Old World Steel Technology final-export safe-area closure
+
+- **Measured gate:** Apply the 3% production-crop guides at native 1024×1536 and equal-width 512×768 review sizes.
+- **No-change decision:** Gearhouse Labs I clears all guides with its complete roof, chimney, secure lab, attached yard, entrance and approach; no derivative created.
+- **Correction decision:** Preserve Titan Mill v1 and Machina Nexus v1 and promote versioned safe-area v2 presentations. Each accepted presentation is uniformly point-resized to 92.75% over an edge-compatible 1104×1656 extension; edge feathering is limited to background.
+- **Result:** Both retained frames are inset 37 px left/right and 56 px top/bottom. Exact signs, research progression, sealed blue labs, orange engineering rigs, gear/robotics systems, supported decks/bridges, crowns, secure yards and street reserve remain intact.
+- **Manifest reconciliation:** Validation exposed four superseded presentation sources still flagged selected. Demote Lunar Marina Arcology v1, Tidal Array v1, Apollo Palace environment-composite v1 and Olympian Conservatory environment-composite v1 to preserved sources; restore the missing N09-I01/N10-I01 IDs on selected Harmony Habitat and Scarlet Habitat composites. Canonical inventory paths and artwork remain unchanged; the explicit manifest set is again 150 records / 150 unique slots.
+- **Boundary:** This closes one final-export lineage gate only. Editions, rarity assignments, permanent URIs, metadata, contracts, minting and launch certification remain deferred.
+- **Evidence:** `FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/old-world-steel-technology-safe-area-v2.png`.
+- **Exact next action:** Audit Old World Steel Entertainment — Boiler Hall → Foundry Palace → Imperial Engineworks — against native/thumbnail safe-area, camera, typography, physical support and venue-function gates; derive only a measured failure.

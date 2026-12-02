@@ -998,31 +998,51 @@
       "identity_id": "N07-I03",
       "stage": 2,
       "stage_name": "Titan Mill",
-      "path": "assets/pixel-evolutions/titan-mill-v1.png",
+      "path": "assets/candidates/final-export-corrections/titan-mill-safe-area-v2.png",
       "stage_i_path": "assets/pixel-stage-i/gearhouse-labs-v1.png",
       "architecture_reference": "assets/candidates/old-world-steel-titan-mill-stage-2-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 3151950,
-      "sha256": "54415e70a261d70b9e273128fd5fcbbb2b0586f733b14615782a022bc5349bf2",
-      "git_blob_sha": "6ad60c7612a6518800b637ef7b684561bd85be1e",
-      "status": "delegated_visual_selection",
-      "review": "passes delegated Stage II review. The nine-plus-level secured research mill grows directly from Gearhouse Labs with multiple enclosed industrial-blue robotics chambers, visible orange engineering rigs, supported external test decks and a complete chimney-and-machinery crown. Brick piers, coal-black riveted iron, copper service roofs and furnace-orange diagnostics remain coherent. Exact single signage, complete crown/base, secure dry service yard and future street reserve are intact; no people, water, public retail or residential program are baked in.",
-      "reviewed_source_commit": "38ddf3fbd71d86a4972cc939b6df8c8c1ddb1582"
+      "bytes": 2783226,
+      "sha256": "acbc2b82563ebb9659a0ce48eefacadbc2994d5e10c059c4da4d61fc39e4c802",
+      "git_blob_sha": "af09e9ea80ea4b9d4090631affeeb87285bb592a",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage II review after final-export safe-area correction. The nine-plus-level secured research mill grows directly from Gearhouse Labs with multiple sealed industrial-blue robotics chambers, visible orange engineering rigs, supported external test decks and a complete chimney-and-machinery crown. Brick piers, coal-black riveted iron, copper service roofs and furnace-orange diagnostics remain coherent. Exact single signage, complete crown/base, secure dry service yard and future street reserve are intact. The retained source frame is inset 37 px horizontally and 56 px vertically, clearing the 31/46 px crop guides; no people, water, public retail, residential program or edition traits are baked in.",
+      "reviewed_source_commit": "b03556f66a98f653f72e1f0538ef66bb4ab2df98",
+      "architecture_source_path": "assets/pixel-evolutions/titan-mill-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/titan-mill-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "final_export_correction": "uniform 92.75% point-resize on an edge-compatible 1104x1656 scene extension, centered at x=40/y=60 before canonical resize; 12 px feather limited to source-frame edge background; building-free vertical sky sample extends top reserve; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md"
     },
     {
       "identity_id": "N07-I03",
       "stage": 3,
       "stage_name": "Machina Nexus",
-      "path": "assets/pixel-evolutions/machina-nexus-v1.png",
+      "path": "assets/candidates/final-export-corrections/machina-nexus-safe-area-v2.png",
       "stage_i_path": "assets/pixel-stage-i/gearhouse-labs-v1.png",
       "architecture_reference": "assets/candidates/old-world-steel-machina-nexus-stage-3-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 3352949,
-      "sha256": "7214a59b7f1c20c64fd6886b0b7a0ffd90409f0f8860c2d5eb6d4982cc877ac6",
-      "git_blob_sha": "91378aefcf8fbc0b49d3a78d29ad4d15da469554",
-      "status": "delegated_visual_selection",
-      "review": "passes delegated Stage III review. Three connected research towers, a dominant luminous central computation core, several enclosed truss-supported service bridges, dense visible robotics and a monumental attached machinery crown decisively exceed Titan Mill in breadth, program, connectivity and crown complexity. Brick piers, coal-black iron, copper roofs, blue sealed glazing and orange diagnostics preserve the family. Exact single signage, complete crown/base, secure dry yard and future street reserve are intact; no people, water, public retail or residential program are baked in.",
-      "reviewed_source_commit": "38ddf3fbd71d86a4972cc939b6df8c8c1ddb1582"
+      "bytes": 2919013,
+      "sha256": "60431d7a8e63f16905d3e977b6bcf7d46d54d5b5596f63a75d4b58955fde5232",
+      "git_blob_sha": "41d3693736b790c8a33fbaa7962bbeff83b00fb4",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage III review after final-export safe-area correction. Three connected research towers, a dominant luminous central computation core, enclosed truss-supported service bridges, visible robotics and a monumental attached machinery crown decisively exceed Titan Mill. Brick piers, coal-black iron, copper roofs, blue sealed glazing and orange diagnostics preserve the family. Exact single signage, complete crown/base, secure dry yard and future street reserve are intact. The retained source frame is inset 37 px horizontally and 56 px vertically, clearing the 31/46 px crop guides; no people, water, public retail, residential program or edition traits are baked in.",
+      "reviewed_source_commit": "b03556f66a98f653f72e1f0538ef66bb4ab2df98",
+      "architecture_source_path": "assets/pixel-evolutions/machina-nexus-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/machina-nexus-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "final_export_correction": "uniform 92.75% point-resize on an edge-compatible 1104x1656 scene extension, centered at x=40/y=60 before canonical resize; 12 px feather limited to source-frame edge background; building-free vertical sky sample extends top reserve; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md"
     },
     {
       "identity_id": "N07-I04",
@@ -1764,6 +1784,11 @@
       "date": "2026-12-02",
       "change": "Closed the Old World Steel Retail safe-area gate: Forge Market and Steelworks Arcade pass unchanged; promoted Grand Industrial Exchange safe-area v2 with a 37 px horizontal and 56 px vertical retained-frame inset. Original v1 preserved.",
       "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_RETAIL_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Closed the Old World Steel Technology safe-area gate: Gearhouse Labs passes unchanged; promoted Titan Mill and Machina Nexus safe-area v2 presentations with 37 px horizontal and 56 px vertical retained-frame insets. Original v1 sources preserved.",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md"
     }
   ]
 }

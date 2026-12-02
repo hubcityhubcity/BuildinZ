@@ -5,8 +5,8 @@
   "scope_note": "Canonical repository inventory with historical assets preserved and all 150 current selected architectural masters explicitly recorded. Selected architectural master does not mean final NFT export certification.",
   "integrity_note": "The 150 current selected masters were reconciled against the complete Git tree at repository commit 57d29915d07d1ee8aed9aaac09bafdeab08ac71a. All declared paths, byte counts and Git blob SHAs match; no selected path/blob/recorded SHA-256 duplicates were found. SHA-256 and dimensions are carried from the per-asset inventories and prior local verification, not recomputed from all blobs in this audit.",
   "summary": {
-    "asset_files": 597,
-    "manifest_records": 511,
+    "asset_files": 600,
+    "manifest_records": 514,
     "selected_architectural_master_stage_assets": 150,
     "selected_stage_i_architectural_masters": 50,
     "selected_evolution_architectural_masters": 100,
@@ -6959,17 +6959,17 @@
         "width": 1024,
         "height": 1536
       },
-      "classification": "selected-architectural-master",
+      "classification": "preserved-architectural-presentation-source-master",
       "neighborhood": "Moonline Harbor",
       "identity_id": "N08-I01",
       "identity_name": "Lunar Marina Arcology",
       "stage": 3,
       "building_type": "Residential",
       "selected_for_prototype": false,
-      "selected_for_architectural_master": true,
+      "selected_for_architectural_master": false,
       "final_nft_certification": false,
-      "evidence": "design/PIXEL_EVOLUTION_INVENTORY.json",
-      "selection_status": "delegated_visual_selection",
+      "evidence": "design/FINAL_EXPORT_MOONLINE_TOP_CLEARANCE_2026-12-02.md",
+      "selection_status": "preserved_source_replaced_by_safe_area_v2",
       "decode_audit_status": "passed_2026-11-26",
       "decode_audit_evidence": "design/ARTWORK_DECODE_VISUAL_AUDIT_N07_N08_2026-11-26.md"
     },
@@ -7031,17 +7031,17 @@
         "width": 1024,
         "height": 1536
       },
-      "classification": "selected-architectural-master",
+      "classification": "preserved-architectural-presentation-source-master",
       "neighborhood": "Old World Steel",
       "identity_id": "N07-I03",
       "identity_name": "Machina Nexus",
       "stage": 3,
       "building_type": "Technology",
       "selected_for_prototype": false,
-      "selected_for_architectural_master": true,
+      "selected_for_architectural_master": false,
       "final_nft_certification": false,
-      "evidence": "design/PIXEL_EVOLUTION_INVENTORY.json",
-      "selection_status": "delegated_visual_selection",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md",
+      "selection_status": "preserved_source_replaced_by_safe_area_v2",
       "decode_audit_status": "passed_2026-11-26",
       "decode_audit_evidence": "design/ARTWORK_DECODE_VISUAL_AUDIT_N07_N08_2026-11-26.md"
     },
@@ -7969,17 +7969,17 @@
         "width": 1024,
         "height": 1536
       },
-      "classification": "selected-architectural-master",
+      "classification": "preserved-architectural-presentation-source-master",
       "neighborhood": "Moonline Harbor",
       "identity_id": "N08-I03",
       "identity_name": "Tidal Array",
       "stage": 2,
       "building_type": "Technology",
       "selected_for_prototype": false,
-      "selected_for_architectural_master": true,
+      "selected_for_architectural_master": false,
       "final_nft_certification": false,
-      "evidence": "design/PIXEL_EVOLUTION_INVENTORY.json",
-      "selection_status": "delegated_visual_selection",
+      "evidence": "design/FINAL_EXPORT_MOONLINE_TOP_CLEARANCE_2026-12-02.md",
+      "selection_status": "preserved_source_replaced_by_safe_area_v2",
       "decode_audit_status": "passed_2026-11-26",
       "decode_audit_evidence": "design/ARTWORK_DECODE_VISUAL_AUDIT_N07_N08_2026-11-26.md"
     },
@@ -7992,17 +7992,17 @@
         "width": 1024,
         "height": 1536
       },
-      "classification": "selected-architectural-master",
+      "classification": "preserved-architectural-presentation-source-master",
       "neighborhood": "Old World Steel",
       "identity_id": "N07-I03",
       "identity_name": "Titan Mill",
       "stage": 2,
       "building_type": "Technology",
       "selected_for_prototype": false,
-      "selected_for_architectural_master": true,
+      "selected_for_architectural_master": false,
       "final_nft_certification": false,
-      "evidence": "design/PIXEL_EVOLUTION_INVENTORY.json",
-      "selection_status": "delegated_visual_selection",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md",
+      "selection_status": "preserved_source_replaced_by_safe_area_v2",
       "decode_audit_status": "passed_2026-11-26",
       "decode_audit_evidence": "design/ARTWORK_DECODE_VISUAL_AUDIT_N07_N08_2026-11-26.md"
     },
@@ -9631,7 +9631,8 @@
       "architecture_source_path": "assets/pixel-evolutions/harmony-habitat-v1.png",
       "environment_mask_path": "assets/qa/environment-normalization/harmony-habitat-mask-v1.png",
       "protected_pixels": 1069843,
-      "protected_pixels_changed": 0
+      "protected_pixels_changed": 0,
+      "identity_id": "N09-I01"
     },
     {
       "path": "assets/candidates/environment-normalization/scarlet-habitat-environment-composite-v2.png",
@@ -9655,7 +9656,8 @@
       "architecture_source_path": "assets/pixel-evolutions/scarlet-habitat-v1.png",
       "environment_mask_path": "assets/qa/environment-normalization/scarlet-habitat-mask-v1.png",
       "protected_pixels": 747322,
-      "protected_pixels_changed": 0
+      "protected_pixels_changed": 0,
+      "identity_id": "N10-I01"
     },
     {
       "path": "assets/qa/environment-normalization/stage-i-ii-residential-comparison-v2.png",
@@ -10203,22 +10205,22 @@
         "width": 1024,
         "height": 1536
       },
-      "classification": "selected-architectural-master-environment-normalized",
+      "classification": "preserved-architectural-presentation-source-master",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I04",
       "identity_name": "Apollo Palace",
       "stage": 2,
       "building_type": "Entertainment",
       "selected_for_prototype": true,
-      "selected_for_architectural_master": true,
+      "selected_for_architectural_master": false,
       "final_nft_certification": false,
-      "selection_status": "delegated_visual_selection_environment_normalized",
+      "selection_status": "preserved_presentation_source_replaced_by_isometric_v2",
       "architecture_source_path": "assets/pixel-evolutions/apollo-palace-v1.png",
       "environment_mask_path": "assets/qa/environment-normalization/apollo-palace-mask-v1.png",
       "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
       "protected_pixels": 989785,
       "protected_pixels_changed": 0,
-      "evidence": "design/ARTWORK_ENVIRONMENT_ENTERTAINMENT_PROMOTION_2026-12-02.md"
+      "evidence": "design/FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md"
     },
     {
       "path": "assets/qa/environment-normalization/olympian-conservatory-mask-v1.png",
@@ -10248,22 +10250,22 @@
         "width": 1024,
         "height": 1536
       },
-      "classification": "selected-architectural-master-environment-normalized",
+      "classification": "preserved-architectural-presentation-source-master",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I04",
       "identity_name": "Olympian Conservatory",
       "stage": 3,
       "building_type": "Entertainment",
       "selected_for_prototype": true,
-      "selected_for_architectural_master": true,
+      "selected_for_architectural_master": false,
       "final_nft_certification": false,
-      "selection_status": "delegated_visual_selection_environment_normalized",
+      "selection_status": "preserved_presentation_source_replaced_by_isometric_v2",
       "architecture_source_path": "assets/pixel-evolutions/olympian-conservatory-v1.png",
       "environment_mask_path": "assets/qa/environment-normalization/olympian-conservatory-mask-v1.png",
       "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
       "protected_pixels": 1141942,
       "protected_pixels_changed": 0,
-      "evidence": "design/ARTWORK_ENVIRONMENT_ENTERTAINMENT_PROMOTION_2026-12-02.md"
+      "evidence": "design/FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md"
     },
     {
       "path": "assets/qa/environment-normalization/scarlet-palace-mask-v1.png",
@@ -10899,6 +10901,84 @@
       "selected_for_prototype": false,
       "final_nft_certification": false,
       "evidence": "equal-width 512×768 lineage review with 3% horizontal/vertical guides; design/FINAL_EXPORT_OLD_WORLD_STEEL_RETAIL_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "path": "assets/candidates/final-export-corrections/titan-mill-safe-area-v2.png",
+      "bytes": 2783226,
+      "git_blob_sha": "af09e9ea80ea4b9d4090631affeeb87285bb592a",
+      "sha256": "acbc2b82563ebb9659a0ce48eefacadbc2994d5e10c059c4da4d61fc39e4c802",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "classification": "selected-architectural-master-final-export-corrected",
+      "neighborhood": "Old World Steel",
+      "identity_id": "N07-I03",
+      "identity_name": "Titan Mill",
+      "stage": 2,
+      "building_type": "Technology",
+      "selected_for_prototype": false,
+      "selected_for_architectural_master": true,
+      "final_nft_certification": false,
+      "selection_status": "delegated_visual_selection_final_export_corrected",
+      "architecture_source_path": "assets/pixel-evolutions/titan-mill-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/titan-mill-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "correction_method": "uniform 92.75% point-resize on an edge-compatible 1104x1656 extension; centered x=40/y=60; source-frame edge-background feather only; building-free vertical sky sample extends top reserve; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "path": "assets/candidates/final-export-corrections/machina-nexus-safe-area-v2.png",
+      "bytes": 2919013,
+      "git_blob_sha": "41d3693736b790c8a33fbaa7962bbeff83b00fb4",
+      "sha256": "60431d7a8e63f16905d3e977b6bcf7d46d54d5b5596f63a75d4b58955fde5232",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "classification": "selected-architectural-master-final-export-corrected",
+      "neighborhood": "Old World Steel",
+      "identity_id": "N07-I03",
+      "identity_name": "Machina Nexus",
+      "stage": 3,
+      "building_type": "Technology",
+      "selected_for_prototype": false,
+      "selected_for_architectural_master": true,
+      "final_nft_certification": false,
+      "selection_status": "delegated_visual_selection_final_export_corrected",
+      "architecture_source_path": "assets/pixel-evolutions/machina-nexus-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/machina-nexus-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "correction_method": "uniform 92.75% point-resize on an edge-compatible 1104x1656 extension; centered x=40/y=60; source-frame edge-background feather only; building-free vertical sky sample extends top reserve; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "path": "assets/qa/final-export/old-world-steel-technology-safe-area-v2.png",
+      "bytes": 2556908,
+      "git_blob_sha": "d95c896a6b3d9fdd171f91ca1c96b1e41e24a06a",
+      "sha256": "41b3ae225f57ca94f320d6c12897a9c8bec24e12e24fda5274aeceae8dc88ff6",
+      "dimensions": {
+        "width": 1536,
+        "height": 768
+      },
+      "classification": "final-export-qa-evidence",
+      "neighborhood": "Old World Steel",
+      "identity_name": "Gearhouse Labs / Titan Mill / Machina Nexus",
+      "stage": null,
+      "building_type": "Technology",
+      "selected_for_prototype": false,
+      "final_nft_certification": false,
+      "evidence": "equal-width 512×768 lineage review with 3% horizontal/vertical guides; design/FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md"
     }
   ]
 }

@@ -1,5 +1,15 @@
 # Genesis production handoff
 
+## Current checkpoint — December 2, 2026 (Old World Steel Technology safe-area closure)
+
+Main inspected: `b03556f66a98f653f72e1f0538ef66bb4ab2df98`. Read this before earlier checkpoints.
+
+Gearhouse Labs I passes the 3% guides unchanged. Titan Mill v1 and Machina Nexus v1 are preserved; both placed their attached secure-yard walls inside the left guide. Selected safe-area v2 presentations uniformly point-resize the accepted sources to 92.75% on edge-compatible extensions and provide 37 px horizontal / 56 px vertical retained-frame insets. Exact single signs, sealed blue labs, orange engineering rigs, gear/robotics systems, supported test decks/bridges, crowns, secure yards and dry street reserve pass native and 512×768 review. Validation also corrected four stale selected flags on already-superseded source records and restored two missing identity IDs; the explicit manifest set is now 150 records / 150 unique slots without changing canonical artwork paths. Final NFT certification remains 0/150.
+
+**Exact next action:** audit Old World Steel Entertainment — Boiler Hall → Foundry Palace → Imperial Engineworks — against native/thumbnail safe-area, camera, typography, support and venue-function gates; preserve passing masters and version only measured failures.
+
+Evidence: `FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md` and `assets/qa/final-export/old-world-steel-technology-safe-area-v2.png`.
+
 ## Current checkpoint — December 2, 2026 (Old World Steel Retail safe-area closure)
 
 Main inspected: `63333dd9bae444e894fd5cf940a4e304e2b008cc`. Read this before earlier checkpoints.
@@ -1557,3 +1567,15 @@ Native and thumbnail inspection passed exact single signage, complete public-ret
 This closes only the Old World Steel Retail final-export gate. Selected architectural-master coverage remains 150/150; final NFT certification remains 0/150. No edition/rarity work, permanent URI, contract, wallet, deployment, paid mint or public message occurred.
 
 Exact next action: audit Old World Steel Technology — Gearhouse Labs → Titan Mill → Machina Nexus — at native and thumbnail sizes; preserve passing masters and version only measured failures.
+
+## Old World Steel Technology final-export safe-area closure — December 2, 2026
+
+Reopened the three actual selected N07-I03 PNGs from fresh main `b03556f66a98f653f72e1f0538ef66bb4ab2df98`. Gearhouse Labs I clears all 3% crop guides at native and 512×768 review sizes, so no derivative was created.
+
+Titan Mill v1 and Machina Nexus v1 place their attached secure-yard walls inside the left guide and remain preserved. Promoted `assets/candidates/final-export-corrections/titan-mill-safe-area-v2.png`: 1024×1536 RGB PNG, 2,783,226 bytes, SHA-256 `acbc2b82563ebb9659a0ce48eefacadbc2994d5e10c059c4da4d61fc39e4c802`, Git blob `af09e9ea80ea4b9d4090631affeeb87285bb592a`; and `assets/candidates/final-export-corrections/machina-nexus-safe-area-v2.png`: 1024×1536 RGB PNG, 2,919,013 bytes, SHA-256 `60431d7a8e63f16905d3e977b6bcf7d46d54d5b5596f63a75d4b58955fde5232`, Git blob `41d3693736b790c8a33fbaa7962bbeff83b00fb4`. Each deterministic correction uniformly point-resizes the accepted presentation to 92.75% over an edge-compatible 1104×1656 extension. The retained frame is inset 37 px horizontally and 56 px vertically, clearing the 31/46 px guides.
+
+Native and thumbnail inspection passed exact single signage, clear research escalation, sealed blue labs, orange engineering rigs, gear/robotics systems, supported decks/bridges, complete crowns, secure yards, entrances, bases and dry scene reserve. Equal-width evidence is `assets/qa/final-export/old-world-steel-technology-safe-area-v2.png`; full method and hashes are in `FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md`.
+
+This closes only the Old World Steel Technology final-export gate. Selected architectural-master coverage remains 150/150; final NFT certification remains 0/150. No edition/rarity work, permanent URI, contract, wallet, deployment, paid mint or public message occurred.
+
+Exact next action: audit Old World Steel Entertainment — Boiler Hall → Foundry Palace → Imperial Engineworks — at native and thumbnail sizes; preserve passing masters and version only measured failures.
