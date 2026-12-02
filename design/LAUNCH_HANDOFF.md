@@ -1,5 +1,17 @@
 # Genesis production handoff
 
+## Current checkpoint — December 2, 2026 (Arcadia safe-area correction)
+
+Main inspected: `2169ddc6a3f376a8046987051104f1bb373c9ff0`. Read this before earlier checkpoints.
+
+The first two final-export correction items were reconciled against current selected files. Arcadia Beacon is a stale false positive: its actual finial begins at y=321 and the complete selected master passes the 3% guide without modification. Prime Mind Nexus v1 genuinely touched both side edges; versioned safe-area v2 uses a 94% point-resized isolated presentation layer on the accepted Arcadia Prime plate and now measures 30/31/81/74 px left/right/top/bottom.
+
+Native and 256×384 inspection confirms exact PRIME MIND NEXUS signage, three towers, four enclosed bridges, computation core, crown, foundations and Stage III progression. The original architecture and v1 selected presentation remain preserved. Selected coverage remains 150/150; final NFT certification remains 0/150.
+
+**Exact next action:** audit Apollo Palace and Olympian Conservatory against current isometric camera/style and safe-area guides at native and thumbnail sizes. Correct only if the actual comparison demonstrates a reproducible camera or readability failure.
+
+Evidence: `FINAL_EXPORT_ARCADIA_BEACON_PRIME_NEXUS_2026-12-02.md`.
+
 ## Current checkpoint — December 2, 2026 (Landmark promotion and queue closure)
 
 Main inspected: `6efe2d874d18de1acf06fcd40811ae296b142d80`. Read this before earlier checkpoints.
@@ -1476,6 +1488,7 @@ All 15 Arcadia Prime and 15 Crimson Commons selected masters were retrieved from
 The audit found one collection-level defect: all 20 N09/N10 Stage II/III presentations use flat dark environment fields while their Stage I lineages use finished dusk sky/street scenes. The selected architecture remains valid, but final export consistency does not. `ARTWORK_ENVIRONMENT_NORMALIZATION_QUEUE_2026-11-26.md` limits correction to reversible environment normalization and prohibits architecture regeneration for presentation alone.
 
 Fresh decode/hash/contact-sheet evidence now covers all 150 selected masters across ten neighborhoods. Final NFT-certified assets remain 0/150 because the 20-asset environment queue, edition production, permanent URIs and downstream release gates remain open. Evidence index: `ARTWORK_SELECTED_MASTER_AUDIT_SUMMARY_2026-11-26.md`. Exact next action: prototype and compare Arcadia Prime Residential and Crimson Commons Residential environment normalization before batch application. Edition/rarity production remains held.
+
 
 
 

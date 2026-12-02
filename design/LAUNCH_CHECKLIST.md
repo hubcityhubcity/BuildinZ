@@ -79,7 +79,7 @@ Canonical checklist recorded October 31, 2026 (America/Chicago). A checked item 
 
 ## Current exact next action
 
-Re-audit and reconcile `FINAL_EXPORT_CORRECTION_QUEUE.md` against the current 150 selected presentation masters. Begin with measured native-size and thumbnail-size safe-area checks for Arcadia Beacon and Prime Mind Nexus. Preserve originals and close only defects with actual corrected-file evidence. The 20-item N09/N10 environment-normalization queue is complete; selected base coverage remains 150/150 and final-certified remains 0/150.
+Audit Apollo Palace and Olympian Conservatory against current isometric camera/style and safe-area guides at native and 256×384 thumbnail sizes. Preserve both selected sources; create a versioned correction only if the actual comparison demonstrates a reproducible camera, framing or readability failure. Arcadia Beacon and Prime Mind Nexus correction items are closed. Selected base coverage remains 150/150 and final-certified remains 0/150.
 
 ## Crown of Olympus checkpoint — November 7, 2026
 
@@ -669,7 +669,17 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 - [x] Preserve all four original Stage II/III architecture files as source masters and promote only the versioned presentation derivatives.
 - [x] Close all twenty Arcadia Prime/Crimson Commons environment-normalization items; none remain.
 - [ ] Reconcile the final-export correction queue against current selected paths and measured native/thumbnail evidence.
+
+## 2026-12-02 Arcadia Beacon / Prime Mind Nexus final-export correction
+
+- [x] Close the stale Arcadia Beacon top-clearance item against the actual selected master: measured finial clearance is 321 px; no derivative required.
+- [x] Confirm Prime Mind Nexus v1 fails the safe-area guide at 0/0/37/30 px left/right/top/bottom.
+- [x] Produce and inspect versioned Prime Mind Nexus safe-area v2 at native and 256×384 thumbnail sizes.
+- [x] Verify v2 margins of 30/31/81/74 px and preserve exact naming, three towers, four bridges, computation core, crown and foundations.
+- [x] Preserve the original architectural master and v1 presentation source.
+- [ ] Audit Apollo Palace and Olympian Conservatory for the recorded camera-style concern.
 - [ ] Keep Entertainment, Landmark, editions and rarities held until their dependency gates close.
+
 
 
 

@@ -467,4 +467,16 @@ A later decision may supersede an entry only by adding a new dated entry that na
 - **Evidence:** `ARTWORK_ENVIRONMENT_LANDMARK_PROMOTION_2026-12-02.md`.
 
 
+## 2026-12-02 — Arcadia Beacon and Prime Mind Nexus final-export disposition
+
+- **Arcadia Beacon disposition:** close the stale top-clearance item without creating a derivative. The selected pixel master has 321 px measured clearance above the finial and passes native/thumbnail review.
+- **Prime Mind Nexus correction:** promote safe-area v2, produced by point-resizing the isolated v1 presentation architecture to 94% and centering it at x=30/y=46 over the accepted Arcadia Prime plate.
+- **Measured result:** v1 subject margins were 0/0/37/30 px; v2 margins are 30/31/81/74 px left/right/top/bottom.
+- **Preservation:** retain the original architecture master, environment-normalized v1 presentation and binary masks.
+- **Acceptance:** exact name, three research towers, four enclosed bridges, computation core, sensor crown, foundations and Stage III lineage progression pass native and 256×384 review.
+- **Status boundary:** this closes two correction-queue entries but does not advance final NFT certification, edition rendering, permanent URIs or metadata freeze.
+- **Evidence:** `FINAL_EXPORT_ARCADIA_BEACON_PRIME_NEXUS_2026-12-02.md`.
+
+
+
 

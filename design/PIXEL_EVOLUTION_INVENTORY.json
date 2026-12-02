@@ -1318,21 +1318,25 @@
       "identity_id": "N09-I03",
       "stage": 3,
       "stage_name": "Prime Mind Nexus",
-      "path": "assets/candidates/environment-normalization/prime-mind-nexus-environment-composite-v1.png",
+      "path": "assets/candidates/final-export-corrections/prime-mind-nexus-safe-area-v2.png",
       "stage_i_path": "assets/pixel-stage-i/axiom-labs-v1.png",
       "architecture_reference": "assets/candidates/arcadia-prime-prime-mind-nexus-stage-3-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 2626178,
-      "sha256": "b9bdd289696e686f8703abeec7de418ae202827ffa43d33efe6edc3ab5ea979b",
-      "git_blob_sha": "717776b60b0b7aca9271c545cd9de3faffb2690f",
-      "status": "delegated_visual_selection_environment_normalized",
+      "bytes": 2570064,
+      "sha256": "d0965e37a8bf6d8d4c8401e83b19bfb5147fd7de9a52e6cd15c701d9df6ba40d",
+      "git_blob_sha": "1e873c265640cfaf1ddd0df92dd502cc00501f85",
+      "status": "delegated_visual_selection_final_export_corrected",
       "review": "passes delegated Stage III review. The lineage becomes exactly three substantial connected research towers around a dominant luminous computation core with visible server arrays, data conduits, robotics and sealed testing chambers. Exactly four enclosed cyan-glass service bridges connect the center tower to the side towers; every bridge is attached between tower piers and reinforced by visible exterior trusses. A monumental supported scientific sensor crown, exact single naming, full base/street and useful sky reserve remain visible. Prime Mind Nexus decisively exceeds Oracle Spire in height, research capacity, computation and structural complexity. No people, vehicles, retail/residential/performance program, mystical imagery, floating geometry or edition traits are baked in. Environment presentation normalized by binary-mask compositing; every protected source RGB pixel is unchanged. Complete three-stage Technology comparison passed December 1, 2026.",
-      "reviewed_source_commit": "baff0f225e7465dbebbbaa09ba0ae2b13fd0a4dc",
+      "reviewed_source_commit": "2169ddc6a3f376a8046987051104f1bb373c9ff0",
       "architecture_source_path": "assets/pixel-evolutions/prime-mind-nexus-v1.png",
       "environment_mask_path": "assets/qa/environment-normalization/prime-mind-nexus-mask-v1.png",
       "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
       "protected_pixels": 974117,
-      "protected_pixels_changed": 0
+      "protected_pixels_changed": 0,
+      "presentation_source_path": "assets/candidates/environment-normalization/prime-mind-nexus-environment-composite-v1.png",
+      "final_export_mask_path": "assets/qa/final-export/prime-mind-nexus-safe-area-mask-v2.png",
+      "safe_area_margins_px": {"left": 30, "right": 31, "top": 81, "bottom": 74},
+      "final_export_correction": "94% point-resize of isolated presentation architecture, centered at x=30/y=46 on the accepted Arcadia Prime environment plate; exact source retained"
     },
     {
       "identity_id": "N09-I04",
@@ -1700,9 +1704,15 @@
       "date": "2026-12-02",
       "change": "Promoted deterministic environment-normalized presentation masters for N09-I05 Arcadia Beacon → Parthenon Apex → Crown of Olympus and N10-I05 Bloodmoon Beacon → Cardinal Apex → Crown of Flame; originals preserved; 0 protected pixels changed across four derivatives. The 20-item queue is closed.",
       "evidence": "design/ARTWORK_ENVIRONMENT_LANDMARK_PROMOTION_2026-12-02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Closed Arcadia Beacon top-clearance queue item against the actual selected file (321 px measured finial clearance; no correction needed) and promoted Prime Mind Nexus safe-area v2 with measured 30/31/81/74 px margins. Previous selected presentation retained.",
+      "evidence": "design/FINAL_EXPORT_ARCADIA_BEACON_PRIME_NEXUS_2026-12-02.md"
     }
   ]
 }
+
 
 
 
