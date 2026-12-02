@@ -9,7 +9,7 @@ Recorded November 7, 2026. Source snapshot: 0f42936444d372b3590913bae5be7e06189e
 | Apollo Palace II / Olympian Conservatory III | Review near-symmetric camera against collection isometric style; preserve all stages, audiences and supported tiers if correction needed. | FINAL_EXPORT_ARCADIA_ENTERTAINMENT_CAMERA_2026-12-02.md | **Closed — corrected isometric v2 masters promoted** |
 | Lunar Marina Arcology III | Review/widen crown top clearance. | FINAL_EXPORT_MOONLINE_TOP_CLEARANCE_2026-12-02.md | **Closed — corrected v2 promoted; 57 px top clearance** |
 | Tidal Array II | Review/widen mast top clearance. | FINAL_EXPORT_MOONLINE_TOP_CLEARANCE_2026-12-02.md | **Closed — corrected v2 promoted; 78 px top clearance** |
-| Old World Steel Residential I/II/III | Review/widen side safe areas before any production crop. | OLD_WORLD_STEEL_COLLECTION_QA.md | Open |
+| Old World Steel Residential I/II/III | Review/widen side safe areas before any production crop. | FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md | **Closed — Stages I/II pass unchanged; corrected Stage III v2 promoted with 37 px side inset** |
 | All 150 selected base stage slots when complete | Standardize export safe areas, camera/style, typography and thumbnail readability; decode/checksum actual exports. | LAUNCH_CHECKLIST.md | Open |
 
 ## Closure evidence required
@@ -31,6 +31,15 @@ Evidence: `FINAL_EXPORT_ARCADIA_BEACON_PRIME_NEXUS_2026-12-02.md`. Selected cove
 ## Production continuation
 
 This historical continuation is superseded. Current selected base coverage is 150/150, the N09/N10 environment-normalization queue is closed, and final NFT certification remains 0/150. Use the newest handoff/checklist checkpoint for the next action.
+
+## Old World Steel Residential side-safe-area closure — December 2, 2026
+
+- Foundry Flats I and Riveted Habitat II were decoded and inspected at native 1024×1536 and 512×768 with the 3% horizontal crop guide visible; both pass without derivatives.
+- Ironclad Arcology v1 approaches/crosses the side guide and remains preserved as the architecture/presentation source.
+- Versioned `ironclad-arcology-safe-area-v2.png` uniformly point-resizes the accepted presentation to 92.75% over an edge-compatible scene extension. The retained source frame is inset 37 px horizontally and 56 px vertically, clearing the 31 px native guide.
+- Exact single signage, all three inhabited towers, supported bridges/private lounges, two elevated pools, restrained planting, crown, entrance and attached base pass native and thumbnail review.
+- Equal-width evidence: `assets/qa/final-export/old-world-steel-residential-safe-area-v2.png`.
+- Full evidence: `FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md`. Selected coverage remains 150/150; final NFT certification remains 0/150.
 
 ## Arcadia Prime Entertainment camera closure — December 2, 2026
 

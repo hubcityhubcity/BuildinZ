@@ -1,5 +1,15 @@
 # Genesis production handoff
 
+## Current checkpoint — December 2, 2026 (Old World Steel Residential safe-area closure)
+
+Main inspected: `afde1aa9529bde42f1ed260660dcd20d3c030325`. Read this before earlier checkpoints.
+
+Foundry Flats I and Riveted Habitat II pass the 3% side guide unchanged. Ironclad Arcology v1 is preserved; selected safe-area v2 uniformly point-resizes the accepted presentation to 92.75% on an edge-compatible extension and provides a 37 px horizontal / 56 px vertical retained-frame inset. Exact name, three inhabited towers, supported sky zones, two elevated pools, crown, entrance and base pass native and 512×768 review. Selected coverage remains 150/150; final NFT certification remains 0/150.
+
+**Exact next action:** audit Old World Steel Retail — Forge Market → Steelworks Arcade → Grand Industrial Exchange — against native/thumbnail safe-area, camera and typography gates; preserve passing masters and version only measured failures.
+
+Evidence: `FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md` and `assets/qa/final-export/old-world-steel-residential-safe-area-v2.png`.
+
 ## Current checkpoint — December 2, 2026 (Arcadia safe-area correction)
 
 Main inspected: `2169ddc6a3f376a8046987051104f1bb373c9ff0`. Read this before earlier checkpoints.
@@ -1514,3 +1524,14 @@ Exact next action: audit **Old World Steel Residential I/II/III** left/right saf
 
 
 
+## Old World Steel Residential final-export side-safe-area closure — December 2, 2026
+
+Reopened the three actual selected N07-I01 PNGs from fresh main `afde1aa9529bde42f1ed260660dcd20d3c030325`. Foundry Flats I and Riveted Habitat II clear the 3% horizontal crop guide at native and 512×768 review sizes, so no derivatives were created for them.
+
+Ironclad Arcology v1 approaches the side guide and remains preserved. Promoted `assets/candidates/final-export-corrections/ironclad-arcology-safe-area-v2.png`: 1024×1536 RGB PNG, 3,072,364 bytes, SHA-256 `1d6ab014609421ca0b696efdfeb92af2f083b6972fb6170238dd286d87b208ae`, Git blob `24f77b026dd2a82bed4126061e0acee255815eb6`. The deterministic correction uniformly point-resizes the accepted presentation to 92.75% over an edge-compatible 1104×1656 extension. The retained frame is inset 37 px horizontally and 56 px vertically, clearing the 31 px guide.
+
+Native and thumbnail inspection passed exact single signage, all three inhabited towers, supported residential bridges/private lounges, two elevated pools, restrained planting, iron/copper crown, entrance and attached base. Equal-width evidence is `assets/qa/final-export/old-world-steel-residential-safe-area-v2.png`; full method and hashes are in `FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md`.
+
+This closes only the Old World Steel Residential side-safe-area queue item. Selected architectural-master coverage remains 150/150; final NFT certification remains 0/150. No edition/rarity work, permanent URI, contract, wallet, deployment, paid mint or public message occurred.
+
+Exact next action: audit Old World Steel Retail — Forge Market → Steelworks Arcade → Grand Industrial Exchange — against native/thumbnail safe-area, camera and typography gates; preserve passing masters and version only a measured failure.

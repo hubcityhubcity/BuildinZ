@@ -12,11 +12,11 @@ Evidence: `assets/qa/old-world-steel-collection-contact-sheet-v1.png`, 768×1920
 | Function separation | Pass | Apartments, shops, secured labs, theatres and civic observation structures remain distinct. |
 | Neighborhood continuity | Pass | Riveted iron, copper roofwork, industrial-blue glass, warm brick and wet-cobble dusk recur across all rows. |
 | Support | Pass | Trusses connect bridges, sky decks, balconies and observation crowns to visible structures. |
-| Silhouettes | Pass for base selection | Bases, roofwork/crowns and approaches remain visible. Residential side margins are narrow; review production crop and safe area before final export. |
+| Silhouettes | Pass for base selection; Residential export gate closed December 2 | Bases, roofwork/crowns and approaches remain visible. Foundry Flats and Riveted Habitat pass the 3% side guide unchanged; corrected Ironclad Arcology v2 passes with a 37 px retained-frame side inset. See `FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md`. |
 | Residential water | Pass | Elevated private pools and resort zones; no ground-level public pool. |
 
 ## State and limits
 
-15/15 base candidates selected under delegated authority. Existing Residential, Retail, Technology and Entertainment QA plus new Landmark QA support this collection review. This is not final NFT certification. No metric height claim is made from perspective. Final typography at export size, safe margins, 300 edition-stage renders, permanent storage, metadata, website integration and release/security checks remain open.
+15/15 base candidates selected under delegated authority. Existing Residential, Retail, Technology and Entertainment QA plus new Landmark QA support this collection review. The recorded Residential side-safe-area item is closed by the December 2 final-export evidence; collection-wide export standardization remains open. This is not final NFT certification. No metric height claim is made from perspective. Final typography at export size, remaining safe margins, 300 edition-stage renders, permanent storage, metadata, website integration and release/security checks remain open.
 
-Next: Moonline Harbor production brief and Tidelight Residences → Moonwake Habitat → Lunar Marina Arcology, using registry palette and distinct waterfront architecture.
+Historical next action is complete. Current next action: continue `FINAL_EXPORT_CORRECTION_QUEUE.md` in dependency order and create versioned derivatives only for measured failures.

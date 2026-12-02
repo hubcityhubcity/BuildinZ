@@ -933,16 +933,26 @@
       "identity_id": "N07-I01",
       "stage": 3,
       "stage_name": "Ironclad Arcology",
-      "path": "assets/pixel-evolutions/ironclad-arcology-v1.png",
+      "path": "assets/candidates/final-export-corrections/ironclad-arcology-safe-area-v2.png",
       "stage_i_path": "assets/pixel-stage-i/foundry-flats-v1.png",
       "architecture_reference": "assets/candidates/old-world-steel-ironclad-arcology-stage-3-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 3487337,
-      "sha256": "fc3a005da227fbba1f01802ec587f12b329b8b228ef706f75fac2095326c5163",
-      "git_blob_sha": "d4dbc4e0281a796f37a525d612e83aacdfb0c020",
-      "status": "delegated_visual_selection",
-      "review": "passes delegated Stage III review. Three distinct twenty-plus-level inhabited apartment towers decisively exceed Riveted Habitat in height, breadth and residential program while preserving the brick, riveted-iron, copper-sawtooth, blue-glass and furnace-lit family. Multiple enclosed supported residential bridges and lounges create distinct private sky zones; two elevated resident pools occupy supported terraces at separate heights; the broad attached iron-and-copper crown is the lineage maximum. Exact single signage, complete base/crown, dry street reserve and restrained planting are intact; no people, vehicles, hotel program, public resort or ground-level water are baked in.",
-      "reviewed_source_commit": "9ca26e8ebfc09f530573cca777d432147c4cd084"
+      "bytes": 3072364,
+      "sha256": "1d6ab014609421ca0b696efdfeb92af2f083b6972fb6170238dd286d87b208ae",
+      "git_blob_sha": "24f77b026dd2a82bed4126061e0acee255815eb6",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage III review after final-export side-safe-area correction. Three distinct twenty-plus-level inhabited apartment towers decisively exceed Riveted Habitat in height, breadth and residential program while preserving the brick, riveted-iron, copper-sawtooth, blue-glass and furnace-lit family. Multiple enclosed supported residential bridges and lounges create distinct private sky zones; two elevated resident pools occupy supported terraces at separate heights; the broad attached iron-and-copper crown is the lineage maximum. Exact single signage, complete base/crown, dry street reserve and restrained planting remain intact. The retained source frame is inset 37 px from each side and 56 px vertically, clearing the 31 px crop guide; no people, vehicles, hotel program, public resort, ground-level water or edition traits are baked in.",
+      "reviewed_source_commit": "afde1aa9529bde42f1ed260660dcd20d3c030325",
+      "architecture_source_path": "assets/pixel-evolutions/ironclad-arcology-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/ironclad-arcology-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "final_export_correction": "uniform 92.75% point-resize on an edge-compatible 1104x1656 scene extension, centered at x=40/y=60 before canonical resize; 12 px feather limited to source-frame edge background; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md"
     },
     {
       "identity_id": "N07-I02",
@@ -1734,6 +1744,11 @@
       "date": "2026-12-02",
       "change": "Closed Arcadia Beacon top-clearance queue item against the actual selected file (321 px measured finial clearance; no correction needed) and promoted Prime Mind Nexus safe-area v2 with measured 30/31/81/74 px margins. Previous selected presentation retained.",
       "evidence": "design/FINAL_EXPORT_ARCADIA_BEACON_PRIME_NEXUS_2026-12-02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Closed the Old World Steel Residential side-safe-area queue: Foundry Flats and Riveted Habitat pass unchanged; promoted Ironclad Arcology safe-area v2 with a 37 px horizontal and 56 px vertical retained-frame inset. Original v1 preserved.",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md"
     }
   ]
 }

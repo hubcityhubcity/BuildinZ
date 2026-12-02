@@ -503,3 +503,12 @@ A later decision may supersede an entry only by adding a new dated entry that na
 
 
 
+## 2026-12-02 — Old World Steel Residential final-export safe-area closure
+
+- **Measured gate:** Use the 3% horizontal production-crop guide (31 px at 1024 px width) for this bounded lineage audit.
+- **No-change decisions:** Foundry Flats I and Riveted Habitat II clear the guide with complete architecture/base/street visible; do not create unnecessary derivatives.
+- **Correction decision:** Preserve Ironclad Arcology v1 and promote versioned safe-area v2 after native and 512×768 inspection. The accepted presentation is uniformly point-resized to 92.75% over an edge-compatible 1104×1656 extension, with source-frame edge feathering limited to background.
+- **Result:** Retained-frame inset is 37 px left/right and 56 px top/bottom. Exact single name, three-tower Residential program, supported sky zones, two elevated pools, restrained planting, crown and attached base remain intact.
+- **Boundary:** This closes one final-export correction item only. It does not approve editions, rarity assignments, permanent URIs, metadata, contracts, minting or launch certification.
+- **Evidence:** `FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/old-world-steel-residential-safe-area-v2.png`.
+- **Exact next action:** Audit Old World Steel Retail — Forge Market → Steelworks Arcade → Grand Industrial Exchange — against the same native/thumbnail safe-area, camera and typography gates; derive only a measured failure.

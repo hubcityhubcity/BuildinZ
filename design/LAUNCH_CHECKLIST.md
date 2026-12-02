@@ -710,3 +710,13 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 
 
 
+## December 2, 2026 — Old World Steel Residential final-export checkpoint
+
+- [x] Re-opened actual selected Foundry Flats, Riveted Habitat and Ironclad Arcology repository PNGs; decoded and reviewed at 1024×1536 and equal-width 512×768.
+- [x] Applied the 3% horizontal crop guide (31 px native / 16 px review width) without treating prompt intent as evidence.
+- [x] Confirmed Stages I and II pass unchanged; preserved their hashes and selected paths.
+- [x] Preserved Ironclad Arcology v1 and promoted versioned safe-area v2 with a 37 px horizontal / 56 px vertical retained-frame inset.
+- [x] Verified exact single signage, complete three-tower silhouette, supported bridges/private lounges, two elevated pools, restrained greenery, full crown, entrance, attached base and thumbnail readability.
+- [x] Recorded dimensions, bytes, SHA-256, Git blobs, source relationship and QA derivative in the evolution inventory and asset manifest.
+- [ ] Continue collection-wide final-export standardization. Next exact lineage: Old World Steel Retail — Forge Market → Steelworks Arcade → Grand Industrial Exchange.
+- [ ] Keep edition rendering, rarity assignments, permanent URIs, metadata, website/contract integration and final NFT certification deferred until artwork gates complete.
