@@ -1,5 +1,15 @@
 # Genesis production handoff
 
+## Current checkpoint — December 2, 2026 (Old World Steel Entertainment safe-area closure)
+
+Main inspected: `6e06aac64a30d12d5c408bb87117e5cf172135b3`. Read this before earlier checkpoints.
+
+Boiler Hall I passes the 3% guides unchanged. Foundry Palace v1 and Imperial Engineworks v1 are preserved; both placed attached side-hall/edge structures inside the horizontal guides. Selected safe-area v2 presentations uniformly point-resize the accepted sources to 92.75% on low-frequency edge-compatible atmospheric extensions and provide 37 px horizontal / 56 px vertical retained-frame insets. The first unselected plate variant retained distorted edge fragments and was rejected before promotion. Exact single signs, three instrumented stages, empty seating, supported galleries/circulation, chimneys, crowns, entrances, foundations and dry street reserve pass native and 512×768 review. Selected coverage remains 150/150; final NFT certification remains 0/150.
+
+**Exact next action:** audit Old World Steel Landmark — Rivet Monument → Iron Crown Spire → Colossus of Steel — against native/thumbnail safe-area, camera, typography, support and landmark-function gates; preserve passing masters and version only measured failures.
+
+Evidence: `FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md` and `assets/qa/final-export/old-world-steel-entertainment-safe-area-v2.png`.
+
 ## Current checkpoint — December 2, 2026 (Old World Steel Technology safe-area closure)
 
 Main inspected: `b03556f66a98f653f72e1f0538ef66bb4ab2df98`. Read this before earlier checkpoints.
@@ -1579,3 +1589,15 @@ Native and thumbnail inspection passed exact single signage, clear research esca
 This closes only the Old World Steel Technology final-export gate. Selected architectural-master coverage remains 150/150; final NFT certification remains 0/150. No edition/rarity work, permanent URI, contract, wallet, deployment, paid mint or public message occurred.
 
 Exact next action: audit Old World Steel Entertainment — Boiler Hall → Foundry Palace → Imperial Engineworks — at native and thumbnail sizes; preserve passing masters and version only measured failures.
+
+## Old World Steel Entertainment final-export safe-area closure — December 2, 2026
+
+Reopened the three actual selected N07-I04 PNGs from fresh main `6e06aac64a30d12d5c408bb87117e5cf172135b3`. Boiler Hall I clears all 3% crop guides at native and 512×768 review sizes, so no derivative was created.
+
+Foundry Palace v1 and Imperial Engineworks v1 place attached side-hall/edge structures inside the horizontal guides and remain preserved. Promoted `assets/candidates/final-export-corrections/foundry-palace-safe-area-v2.png`: 1024×1536 RGB PNG, 2,451,965 bytes, SHA-256 `efecfca17390a5cd6e180137e7b3f4604f44f46609796eb0f686f9758a64a1de`, Git blob `8fe4e62eeea10664ff7e30002b347898fbe6ded4`; and `assets/candidates/final-export-corrections/imperial-engineworks-safe-area-v2.png`: 1024×1536 RGB PNG, 2,602,036 bytes, SHA-256 `479e9cdd582c4b4ab5204c318fc62bcdcb241b87d67fa549e7451e9a6fe5321a`, Git blob `00833dab7fab23c6d066f6795983a2261746f10a`. Each correction uniformly point-resizes the accepted presentation to 92.75% over a low-frequency edge-compatible 1104×1656 atmospheric extension. The retained frame is inset 37 px horizontally and 56 px vertically, clearing the 31/46 px guides. An initial unselected plate retained edge-structure fragments and was rejected before promotion.
+
+Native and thumbnail inspection passed exact single signage, three instrumented stages, empty audience seating, supported galleries/circulation, complete chimneys/crowns, entrances, foundations and dry scene reserve. Equal-width evidence is `assets/qa/final-export/old-world-steel-entertainment-safe-area-v2.png`; full method and hashes are in `FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md`.
+
+This closes only the Old World Steel Entertainment final-export gate. Selected architectural-master coverage remains 150/150; final NFT certification remains 0/150. No edition/rarity work, permanent URI, contract, wallet, deployment, paid mint or public message occurred.
+
+Exact next action: audit Old World Steel Landmark — Rivet Monument → Iron Crown Spire → Colossus of Steel — at native and thumbnail sizes; preserve passing masters and version only measured failures.

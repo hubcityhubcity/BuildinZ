@@ -533,3 +533,14 @@ A later decision may supersede an entry only by adding a new dated entry that na
 - **Boundary:** This closes one final-export lineage gate only. Editions, rarity assignments, permanent URIs, metadata, contracts, minting and launch certification remain deferred.
 - **Evidence:** `FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/old-world-steel-technology-safe-area-v2.png`.
 - **Exact next action:** Audit Old World Steel Entertainment — Boiler Hall → Foundry Palace → Imperial Engineworks — against native/thumbnail safe-area, camera, typography, physical support and venue-function gates; derive only a measured failure.
+
+## 2026-12-02 — Old World Steel Entertainment final-export safe-area closure
+
+- **Measured gate:** Apply the 3% production-crop guides at native 1024×1536 and equal-width 512×768 review sizes.
+- **No-change decision:** Boiler Hall I clears all guides with its chimney, complete roof/hall, entrance steps and approach; no derivative created.
+- **Correction decision:** Preserve Foundry Palace v1 and Imperial Engineworks v1 and promote versioned safe-area v2 presentations. Each accepted presentation is uniformly point-resized to 92.75% over a low-frequency edge-compatible 1104×1656 atmospheric extension; edge feathering is limited to background.
+- **Rejected intermediate:** The first unselected extension retained distorted edge-structure fragments. Reject it before manifest/inventory promotion and use the blurred atmospheric extension so the added margin contains no duplicated/detached architecture.
+- **Result:** Both retained frames are inset 37 px left/right and 56 px top/bottom. Exact signs, three-stage venue program, instruments, empty seating, supported galleries/circulation, chimneys, crowns, entrances and street reserve remain intact.
+- **Boundary:** This closes one final-export lineage gate only. Editions, rarity assignments, permanent URIs, metadata, contracts, minting and launch certification remain deferred.
+- **Evidence:** `FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/old-world-steel-entertainment-safe-area-v2.png`.
+- **Exact next action:** Audit Old World Steel Landmark — Rivet Monument → Iron Crown Spire → Colossus of Steel — against native/thumbnail safe-area, camera, typography, physical support and landmark-function gates; derive only a measured failure.

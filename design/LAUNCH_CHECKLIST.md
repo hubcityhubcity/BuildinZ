@@ -741,5 +741,17 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 - [x] Verified exact single signage, clear research escalation, sealed blue labs, orange engineering rigs, gear/robotics systems, supported decks/bridges, complete crowns/yards/bases and thumbnail readability.
 - [x] Recorded dimensions, modes, bytes, SHA-256, Git blobs, source relationships and QA derivative in the evolution inventory and asset manifest.
 - [x] Reconciled stale manifest selection flags from prior correction batches: exactly 150 records now cover 150 unique identity/stage slots; no canonical inventory path changed.
-- [ ] Continue collection-wide final-export standardization. Next exact lineage: Old World Steel Entertainment — Boiler Hall → Foundry Palace → Imperial Engineworks.
+- [x] Continued collection-wide final-export standardization with Old World Steel Entertainment — Boiler Hall → Foundry Palace → Imperial Engineworks.
+- [ ] Keep edition rendering, rarity assignments, permanent URIs, metadata, website/contract integration and final NFT certification deferred until artwork gates complete.
+
+## December 2, 2026 — Old World Steel Entertainment final-export checkpoint
+
+- [x] Re-opened actual selected Boiler Hall, Foundry Palace and Imperial Engineworks repository PNGs; decoded and reviewed at 1024×1536 and equal-width 512×768.
+- [x] Applied 3% horizontal/vertical crop guides (31/46 px native; 16/23 px review size).
+- [x] Confirmed Boiler Hall I passes unchanged; preserved its hash and selected path.
+- [x] Confirmed Foundry Palace v1 and Imperial Engineworks v1 fail the horizontal guides at attached side-hall/edge structures; preserved both originals and promoted versioned safe-area v2 presentations with 37 px horizontal / 56 px vertical retained-frame insets.
+- [x] Rejected the first unselected scene-extension variant because it retained distorted edge-structure fragments; accepted low-frequency atmospheric extensions with no detached architecture.
+- [x] Verified exact single signage, three instrumented stages, empty audience seating, supported galleries/circulation, complete chimneys/crowns/entrances/foundations and thumbnail readability.
+- [x] Recorded dimensions, modes, bytes, SHA-256, Git blobs, source relationships and QA derivative in the evolution inventory and asset manifest.
+- [ ] Continue collection-wide final-export standardization. Next exact lineage: Old World Steel Landmark — Rivet Monument → Iron Crown Spire → Colossus of Steel.
 - [ ] Keep edition rendering, rarity assignments, permanent URIs, metadata, website/contract integration and final NFT certification deferred until artwork gates complete.

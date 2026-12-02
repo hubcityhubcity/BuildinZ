@@ -12,6 +12,7 @@ Recorded November 7, 2026. Source snapshot: 0f42936444d372b3590913bae5be7e06189e
 | Old World Steel Residential I/II/III | Review/widen side safe areas before any production crop. | FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md | **Closed — Stages I/II pass unchanged; corrected Stage III v2 promoted with 37 px side inset** |
 | Old World Steel Retail I/II/III | Audit production-crop safe area, camera and typography after Residential closure. | FINAL_EXPORT_OLD_WORLD_STEEL_RETAIL_SAFE_AREA_2026-12-02.md | **Closed — Stages I/II pass unchanged; corrected Stage III v2 promoted with 37/56 px frame inset** |
 | Old World Steel Technology I/II/III | Audit production-crop safe area, camera, typography and research-function readability. | FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted with 37/56 px frame inset** |
+| Old World Steel Entertainment I/II/III | Audit production-crop safe area, camera, typography, supports and venue-function readability. | FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted with 37/56 px frame inset** |
 | All 150 selected base stage slots when complete | Standardize export safe areas, camera/style, typography and thumbnail readability; decode/checksum actual exports. | LAUNCH_CHECKLIST.md | Open |
 
 ## Closure evidence required
@@ -60,6 +61,15 @@ This historical continuation is superseded. Current selected base coverage is 15
 - Exact single signs, sealed blue labs, orange engineering rigs, gear/robotics systems, supported test decks/bridges, crowns, secure yards and dry street reserve pass native and thumbnail review.
 - Equal-width evidence: `assets/qa/final-export/old-world-steel-technology-safe-area-v2.png`.
 - Full evidence: `FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md`. Selected coverage remains 150/150; final NFT certification remains 0/150.
+
+## Old World Steel Entertainment safe-area closure — December 2, 2026
+
+- Boiler Hall I decodes and clears all 3% guides unchanged at native and 512×768 review sizes.
+- Foundry Palace v1 and Imperial Engineworks v1 place attached side-hall/edge structures inside the horizontal guides; both remain preserved as architecture/presentation sources.
+- Versioned `foundry-palace-safe-area-v2.png` and `imperial-engineworks-safe-area-v2.png` uniformly point-resize the accepted presentations to 92.75% over low-frequency edge-compatible atmospheric extensions. Their retained source frames are inset 37 px horizontally and 56 px vertically, clearing the 31/46 px native guides.
+- Exact single signs, three instrumented stages, empty audience seating, supported galleries/circulation, complete chimneys/crowns, entrances, foundations and dry street reserve pass native and thumbnail review.
+- Equal-width evidence: `assets/qa/final-export/old-world-steel-entertainment-safe-area-v2.png`.
+- Full evidence: `FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md`. Selected coverage remains 150/150; final NFT certification remains 0/150.
 
 ## Arcadia Prime Entertainment camera closure — December 2, 2026
 

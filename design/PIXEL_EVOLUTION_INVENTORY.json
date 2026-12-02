@@ -1048,31 +1048,51 @@
       "identity_id": "N07-I04",
       "stage": 2,
       "stage_name": "Foundry Palace",
-      "path": "assets/pixel-evolutions/foundry-palace-v1.png",
+      "path": "assets/candidates/final-export-corrections/foundry-palace-safe-area-v2.png",
       "stage_i_path": "assets/pixel-stage-i/boiler-hall-v1.png",
       "architecture_reference": "assets/candidates/old-world-steel-foundry-palace-stage-2-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 2980414,
-      "sha256": "06354ccb5f248f6921e988cdd9e894942c3eb4f73fd644713f9738a3b07ca76f",
-      "git_blob_sha": "76af2fff7210a7c5e76349a7d7016a76f300c28f",
-      "status": "delegated_visual_selection",
-      "review": "passes delegated Stage II review. The larger civic performance palace grows directly from Boiler Hall with one dominant central theatre and two substantial side performance halls, exactly three visible instrumented stages, expanded empty tiered seating, supported audience galleries/circulation and a complete copper-and-iron canopy. Brick piers, blue glazing and furnace-orange venue lighting remain coherent. Exact single signage, complete chimney/roof/base, dry public approach and future street reserve are intact; no people, hotel, residential, laboratory or retail program are baked in.",
-      "reviewed_source_commit": "31867a4c30693ccbdc0b5ffbe93395e3d039d5cb"
+      "bytes": 2451965,
+      "sha256": "efecfca17390a5cd6e180137e7b3f4604f44f46609796eb0f686f9758a64a1de",
+      "git_blob_sha": "8fe4e62eeea10664ff7e30002b347898fbe6ded4",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage II review after final-export safe-area correction. The larger civic performance palace grows directly from Boiler Hall with one dominant central theatre and two substantial side performance halls, exactly three visible instrumented stages, expanded empty tiered seating, supported audience galleries/circulation and a complete copper-and-iron canopy. Brick piers, blue glazing and furnace-orange venue lighting remain coherent. Exact single signage, complete chimney/roof/base, dry public approach and future street reserve are intact. The retained source frame is inset 37 px horizontally and 56 px vertically, clearing the 31/46 px crop guides; no people, water, hotel, residential, laboratory, retail program or edition traits are baked in.",
+      "reviewed_source_commit": "6e06aac64a30d12d5c408bb87117e5cf172135b3",
+      "architecture_source_path": "assets/pixel-evolutions/foundry-palace-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/foundry-palace-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "final_export_correction": "uniform 92.75% point-resize on a low-frequency edge-compatible 1104x1656 atmospheric extension, centered at x=40/y=60 before canonical resize; 12 px feather limited to source-frame edge background; building-free vertical sky sample extends top reserve; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md"
     },
     {
       "identity_id": "N07-I04",
       "stage": 3,
       "stage_name": "Imperial Engineworks",
-      "path": "assets/pixel-evolutions/imperial-engineworks-v1.png",
+      "path": "assets/candidates/final-export-corrections/imperial-engineworks-safe-area-v2.png",
       "stage_i_path": "assets/pixel-stage-i/boiler-hall-v1.png",
       "architecture_reference": "assets/candidates/old-world-steel-imperial-engineworks-stage-3-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 3172704,
-      "sha256": "a8dae6124f29ac6fb93305e8de9435a756101ccbc22c459b99c56fcfd92587c3",
-      "git_blob_sha": "1b5e02923f0ca19525badd2fa21029ac03be5266",
-      "status": "delegated_visual_selection",
-      "review": "passes delegated Stage III review. The monumental broad performance complex decisively exceeds Foundry Palace with a vast central stage, two substantial side stages, much larger empty central audience tiers, several stacked supported galleries and enclosed circulation, plus the family's largest attached engine-and-gear crown. Brick, riveted iron, copper roofs, blue glazing and furnace-orange lighting preserve the lineage. Exact single signage, complete chimneys/crown/base, dry public approach and future street reserve are intact; no people, hotel, residential, laboratory or retail program are baked in.",
-      "reviewed_source_commit": "31867a4c30693ccbdc0b5ffbe93395e3d039d5cb"
+      "bytes": 2602036,
+      "sha256": "479e9cdd582c4b4ab5204c318fc62bcdcb241b87d67fa549e7451e9a6fe5321a",
+      "git_blob_sha": "00833dab7fab23c6d066f6795983a2261746f10a",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage III review after final-export safe-area correction. The monumental broad performance complex decisively exceeds Foundry Palace with a vast central stage, two substantial side stages, much larger empty central audience tiers, stacked supported galleries and enclosed circulation, plus the family’s largest attached engine-and-gear crown. Brick, riveted iron, copper roofs, blue glazing and furnace-orange lighting preserve the lineage. Exact single signage, complete chimneys/crown/base, dry public approach and future street reserve are intact. The retained source frame is inset 37 px horizontally and 56 px vertically, clearing the 31/46 px crop guides; no people, water, hotel, residential, laboratory, retail program or edition traits are baked in.",
+      "reviewed_source_commit": "6e06aac64a30d12d5c408bb87117e5cf172135b3",
+      "architecture_source_path": "assets/pixel-evolutions/imperial-engineworks-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/imperial-engineworks-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "final_export_correction": "uniform 92.75% point-resize on a low-frequency edge-compatible 1104x1656 atmospheric extension, centered at x=40/y=60 before canonical resize; 12 px feather limited to source-frame edge background; building-free vertical sky sample extends top reserve; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md"
     },
     {
       "identity_id": "N07-I05",
@@ -1789,6 +1809,11 @@
       "date": "2026-12-02",
       "change": "Closed the Old World Steel Technology safe-area gate: Gearhouse Labs passes unchanged; promoted Titan Mill and Machina Nexus safe-area v2 presentations with 37 px horizontal and 56 px vertical retained-frame insets. Original v1 sources preserved.",
       "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Closed the Old World Steel Entertainment safe-area gate: Boiler Hall passes unchanged; promoted Foundry Palace and Imperial Engineworks safe-area v2 presentations with 37 px horizontal and 56 px vertical retained-frame insets. Original v1 sources preserved; initial unselected edge-fragment plate rejected.",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md"
     }
   ]
 }

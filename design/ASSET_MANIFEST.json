@@ -5,8 +5,8 @@
   "scope_note": "Canonical repository inventory with historical assets preserved and all 150 current selected architectural masters explicitly recorded. Selected architectural master does not mean final NFT export certification.",
   "integrity_note": "The 150 current selected masters were reconciled against the complete Git tree at repository commit 57d29915d07d1ee8aed9aaac09bafdeab08ac71a. All declared paths, byte counts and Git blob SHAs match; no selected path/blob/recorded SHA-256 duplicates were found. SHA-256 and dimensions are carried from the per-asset inventories and prior local verification, not recomputed from all blobs in this audit.",
   "summary": {
-    "asset_files": 600,
-    "manifest_records": 514,
+    "asset_files": 603,
+    "manifest_records": 517,
     "selected_architectural_master_stage_assets": 150,
     "selected_stage_i_architectural_masters": 50,
     "selected_evolution_architectural_masters": 100,
@@ -6516,17 +6516,17 @@
         "width": 1024,
         "height": 1536
       },
-      "classification": "selected-architectural-master",
+      "classification": "preserved-architectural-presentation-source-master",
       "neighborhood": "Old World Steel",
       "identity_id": "N07-I04",
       "identity_name": "Foundry Palace",
       "stage": 2,
       "building_type": "Entertainment",
       "selected_for_prototype": false,
-      "selected_for_architectural_master": true,
+      "selected_for_architectural_master": false,
       "final_nft_certification": false,
-      "evidence": "design/PIXEL_EVOLUTION_INVENTORY.json",
-      "selection_status": "delegated_visual_selection",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md",
+      "selection_status": "preserved_source_replaced_by_safe_area_v2",
       "decode_audit_status": "passed_2026-11-26",
       "decode_audit_evidence": "design/ARTWORK_DECODE_VISUAL_AUDIT_N07_N08_2026-11-26.md"
     },
@@ -6749,17 +6749,17 @@
         "width": 1024,
         "height": 1536
       },
-      "classification": "selected-architectural-master",
+      "classification": "preserved-architectural-presentation-source-master",
       "neighborhood": "Old World Steel",
       "identity_id": "N07-I04",
       "identity_name": "Imperial Engineworks",
       "stage": 3,
       "building_type": "Entertainment",
       "selected_for_prototype": false,
-      "selected_for_architectural_master": true,
+      "selected_for_architectural_master": false,
       "final_nft_certification": false,
-      "evidence": "design/PIXEL_EVOLUTION_INVENTORY.json",
-      "selection_status": "delegated_visual_selection",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md",
+      "selection_status": "preserved_source_replaced_by_safe_area_v2",
       "decode_audit_status": "passed_2026-11-26",
       "decode_audit_evidence": "design/ARTWORK_DECODE_VISUAL_AUDIT_N07_N08_2026-11-26.md"
     },
@@ -10979,6 +10979,84 @@
       "selected_for_prototype": false,
       "final_nft_certification": false,
       "evidence": "equal-width 512×768 lineage review with 3% horizontal/vertical guides; design/FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "path": "assets/candidates/final-export-corrections/foundry-palace-safe-area-v2.png",
+      "bytes": 2451965,
+      "git_blob_sha": "8fe4e62eeea10664ff7e30002b347898fbe6ded4",
+      "sha256": "efecfca17390a5cd6e180137e7b3f4604f44f46609796eb0f686f9758a64a1de",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "classification": "selected-architectural-master-final-export-corrected",
+      "neighborhood": "Old World Steel",
+      "identity_id": "N07-I04",
+      "identity_name": "Foundry Palace",
+      "stage": 2,
+      "building_type": "Entertainment",
+      "selected_for_prototype": false,
+      "selected_for_architectural_master": true,
+      "final_nft_certification": false,
+      "selection_status": "delegated_visual_selection_final_export_corrected",
+      "architecture_source_path": "assets/pixel-evolutions/foundry-palace-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/foundry-palace-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "correction_method": "uniform 92.75% point-resize on a low-frequency edge-compatible 1104x1656 atmospheric extension; centered x=40/y=60; source-frame edge-background feather only; building-free vertical sky sample extends top reserve; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "path": "assets/candidates/final-export-corrections/imperial-engineworks-safe-area-v2.png",
+      "bytes": 2602036,
+      "git_blob_sha": "00833dab7fab23c6d066f6795983a2261746f10a",
+      "sha256": "479e9cdd582c4b4ab5204c318fc62bcdcb241b87d67fa549e7451e9a6fe5321a",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "classification": "selected-architectural-master-final-export-corrected",
+      "neighborhood": "Old World Steel",
+      "identity_id": "N07-I04",
+      "identity_name": "Imperial Engineworks",
+      "stage": 3,
+      "building_type": "Entertainment",
+      "selected_for_prototype": false,
+      "selected_for_architectural_master": true,
+      "final_nft_certification": false,
+      "selection_status": "delegated_visual_selection_final_export_corrected",
+      "architecture_source_path": "assets/pixel-evolutions/imperial-engineworks-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/imperial-engineworks-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "correction_method": "uniform 92.75% point-resize on a low-frequency edge-compatible 1104x1656 atmospheric extension; centered x=40/y=60; source-frame edge-background feather only; building-free vertical sky sample extends top reserve; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "path": "assets/qa/final-export/old-world-steel-entertainment-safe-area-v2.png",
+      "bytes": 2436319,
+      "git_blob_sha": "4cac38c1d42d1f7f9483893a380cd028da5c3933",
+      "sha256": "60edc180ee12fa3e827e54cf1cd18aba87134c4a232be2f104b363888c164f83",
+      "dimensions": {
+        "width": 1536,
+        "height": 768
+      },
+      "classification": "final-export-qa-evidence",
+      "neighborhood": "Old World Steel",
+      "identity_name": "Boiler Hall / Foundry Palace / Imperial Engineworks",
+      "stage": null,
+      "building_type": "Entertainment",
+      "selected_for_prototype": false,
+      "final_nft_certification": false,
+      "evidence": "equal-width 512×768 lineage review with 3% horizontal/vertical guides; design/FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md"
     }
   ]
 }
