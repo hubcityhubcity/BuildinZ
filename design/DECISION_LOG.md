@@ -512,3 +512,13 @@ A later decision may supersede an entry only by adding a new dated entry that na
 - **Boundary:** This closes one final-export correction item only. It does not approve editions, rarity assignments, permanent URIs, metadata, contracts, minting or launch certification.
 - **Evidence:** `FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/old-world-steel-residential-safe-area-v2.png`.
 - **Exact next action:** Audit Old World Steel Retail — Forge Market → Steelworks Arcade → Grand Industrial Exchange — against the same native/thumbnail safe-area, camera and typography gates; derive only a measured failure.
+
+## 2026-12-02 — Old World Steel Retail final-export safe-area closure
+
+- **Measured gate:** Apply the 3% production-crop guides at native and 512×768 review sizes before deriving artwork.
+- **No-change decisions:** Forge Market I and Steelworks Arcade II clear all guides with complete roofs, chimney, bases and approaches; no derivatives created.
+- **Correction decision:** Preserve Grand Industrial Exchange v1 and promote versioned safe-area v2. The accepted presentation is uniformly point-resized to 92.75% over an edge-compatible 1104×1656 extension; edge feathering is limited to background and top architecture remains opaque.
+- **Result:** Retained-frame inset is 37 px left/right and 56 px top/bottom. Exact name, public-retail program, stacked atria/escalators, supported galleries/crossings, chimney, crown, entrance and approach remain intact.
+- **Boundary:** This closes one final-export lineage gate only. Editions, rarity assignments, permanent URIs, metadata, contracts, minting and launch certification remain deferred.
+- **Evidence:** `FINAL_EXPORT_OLD_WORLD_STEEL_RETAIL_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/old-world-steel-retail-safe-area-v2.png`.
+- **Exact next action:** Audit Old World Steel Technology — Gearhouse Labs → Titan Mill → Machina Nexus — against native/thumbnail safe-area, camera, typography and function gates; derive only a measured failure.

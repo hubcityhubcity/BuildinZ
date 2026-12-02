@@ -1,5 +1,15 @@
 # Genesis production handoff
 
+## Current checkpoint — December 2, 2026 (Old World Steel Retail safe-area closure)
+
+Main inspected: `63333dd9bae444e894fd5cf940a4e304e2b008cc`. Read this before earlier checkpoints.
+
+Forge Market I and Steelworks Arcade II pass the 3% horizontal/vertical guides unchanged. Grand Industrial Exchange v1 is preserved; selected safe-area v2 uniformly point-resizes the accepted presentation to 92.75% on an edge-compatible extension and provides a 37 px horizontal / 56 px vertical retained-frame inset. Exact name, stocked public-retail program, stacked atria/escalators, supported galleries/crossings, chimney, crown, entrance and approach pass native and 512×768 review. Selected coverage remains 150/150; final NFT certification remains 0/150.
+
+**Exact next action:** audit Old World Steel Technology — Gearhouse Labs → Titan Mill → Machina Nexus — against native/thumbnail safe-area, camera, typography and function gates; preserve passing masters and version only measured failures.
+
+Evidence: `FINAL_EXPORT_OLD_WORLD_STEEL_RETAIL_SAFE_AREA_2026-12-02.md` and `assets/qa/final-export/old-world-steel-retail-safe-area-v2.png`.
+
 ## Current checkpoint — December 2, 2026 (Old World Steel Residential safe-area closure)
 
 Main inspected: `afde1aa9529bde42f1ed260660dcd20d3c030325`. Read this before earlier checkpoints.
@@ -1535,3 +1545,15 @@ Native and thumbnail inspection passed exact single signage, all three inhabited
 This closes only the Old World Steel Residential side-safe-area queue item. Selected architectural-master coverage remains 150/150; final NFT certification remains 0/150. No edition/rarity work, permanent URI, contract, wallet, deployment, paid mint or public message occurred.
 
 Exact next action: audit Old World Steel Retail — Forge Market → Steelworks Arcade → Grand Industrial Exchange — against native/thumbnail safe-area, camera and typography gates; preserve passing masters and version only a measured failure.
+
+## Old World Steel Retail final-export safe-area closure — December 2, 2026
+
+Reopened the three actual selected N07-I02 PNGs from fresh main `63333dd9bae444e894fd5cf940a4e304e2b008cc`. Forge Market I and Steelworks Arcade II clear all 3% crop guides at native and 512×768 review sizes, so no derivatives were created for them.
+
+Grand Industrial Exchange v1 places its highest crown finial and right approach inside the guides and remains preserved. Promoted `assets/candidates/final-export-corrections/grand-industrial-exchange-safe-area-v2.png`: 1024×1536 RGB PNG, 3,207,471 bytes, SHA-256 `b2595d241faa1ea2f052827d0bbf6942f92ce7ea3159a7a9484bef43bf29b0d5`, Git blob `d848445474fd0ddb36fe763c78dadee2bb928370`. The deterministic correction uniformly point-resizes the accepted presentation to 92.75% over an edge-compatible 1104×1656 extension. The retained frame is inset 37 px horizontally and 56 px vertically, clearing the 31/46 px native guides.
+
+Native and thumbnail inspection passed exact single signage, complete public-retail program, stacked atria/escalators, supported galleries/crossings, chimney, copper/iron crown, entrance and attached approach. Equal-width evidence is `assets/qa/final-export/old-world-steel-retail-safe-area-v2.png`; full method and hashes are in `FINAL_EXPORT_OLD_WORLD_STEEL_RETAIL_SAFE_AREA_2026-12-02.md`.
+
+This closes only the Old World Steel Retail final-export gate. Selected architectural-master coverage remains 150/150; final NFT certification remains 0/150. No edition/rarity work, permanent URI, contract, wallet, deployment, paid mint or public message occurred.
+
+Exact next action: audit Old World Steel Technology — Gearhouse Labs → Titan Mill → Machina Nexus — at native and thumbnail sizes; preserve passing masters and version only measured failures.

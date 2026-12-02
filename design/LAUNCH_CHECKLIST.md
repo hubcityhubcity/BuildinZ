@@ -720,3 +720,14 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 - [x] Recorded dimensions, bytes, SHA-256, Git blobs, source relationship and QA derivative in the evolution inventory and asset manifest.
 - [ ] Continue collection-wide final-export standardization. Next exact lineage: Old World Steel Retail — Forge Market → Steelworks Arcade → Grand Industrial Exchange.
 - [ ] Keep edition rendering, rarity assignments, permanent URIs, metadata, website/contract integration and final NFT certification deferred until artwork gates complete.
+
+## December 2, 2026 — Old World Steel Retail final-export checkpoint
+
+- [x] Re-opened actual selected Forge Market, Steelworks Arcade and Grand Industrial Exchange repository PNGs; decoded and reviewed at 1024×1536 and equal-width 512×768.
+- [x] Applied 3% horizontal/vertical crop guides (31/46 px native; 16/23 px review size).
+- [x] Confirmed Stages I and II pass unchanged; preserved their hashes and selected paths.
+- [x] Confirmed Grand Industrial Exchange v1 fails the top/right guides; preserved v1 and promoted versioned safe-area v2 with a 37 px horizontal / 56 px vertical retained-frame inset.
+- [x] Verified exact single signage, complete crown/chimney/base, stocked shops, stacked atria/escalators, supported galleries/crossings, entrance, approach and thumbnail readability.
+- [x] Recorded dimensions, modes, bytes, SHA-256, Git blobs, source relationship and QA derivative in the evolution inventory and asset manifest.
+- [ ] Continue collection-wide final-export standardization. Next exact lineage: Old World Steel Technology — Gearhouse Labs → Titan Mill → Machina Nexus.
+- [ ] Keep edition rendering, rarity assignments, permanent URIs, metadata, website/contract integration and final NFT certification deferred until artwork gates complete.

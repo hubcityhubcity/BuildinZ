@@ -973,16 +973,26 @@
       "identity_id": "N07-I02",
       "stage": 3,
       "stage_name": "Grand Industrial Exchange",
-      "path": "assets/pixel-evolutions/grand-industrial-exchange-v1.png",
+      "path": "assets/candidates/final-export-corrections/grand-industrial-exchange-safe-area-v2.png",
       "stage_i_path": "assets/pixel-stage-i/forge-market-v2.png",
       "architecture_reference": "assets/candidates/old-world-steel-grand-industrial-exchange-stage-3-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 3727106,
-      "sha256": "d6c22f8ad4bfe2ca2a49318a896baad2798c28dc13be136c63246cfe09b7669c",
-      "git_blob_sha": "d5b7607e30d3e05f040a684d5a88035f1a4359ad",
-      "status": "delegated_visual_selection",
-      "review": "passes delegated Stage III review. The eight-plus-level vertical market exchange decisively exceeds Steelworks Arcade with stacked retail atria, dense merchandise storefronts, multiple broad escalator banks, several supported merchant galleries and at least three short riveted shopping crossings. The largest attached copper-and-iron lattice crown completes the silhouette while brick arches, blue-black iron and copper sawtooth roofs preserve the Forge Market lineage. Exact single signage, complete crown/base, dry ceremonial approach and future street reserve are intact; no people, water or non-retail program are baked in.",
-      "reviewed_source_commit": "7629b1286574feb7dc16e35efea8ddd38fc36986"
+      "bytes": 3207471,
+      "sha256": "b2595d241faa1ea2f052827d0bbf6942f92ce7ea3159a7a9484bef43bf29b0d5",
+      "git_blob_sha": "d848445474fd0ddb36fe763c78dadee2bb928370",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage III review after final-export safe-area correction. The eight-plus-level vertical market exchange decisively exceeds Steelworks Arcade with stacked retail atria, dense merchandise storefronts, multiple broad escalator banks, several supported merchant galleries and short riveted shopping crossings. The attached copper-and-iron lattice crown, chimney, brick arches, blue-black iron and copper sawtooth roofs preserve the Forge Market lineage. Exact single signage, complete crown/base, dry ceremonial approach and future street reserve remain intact. The retained source frame is inset 37 px horizontally and 56 px vertically, clearing the 31/46 px crop guides; no people, water, non-retail program or edition traits are baked in.",
+      "reviewed_source_commit": "63333dd9bae444e894fd5cf940a4e304e2b008cc",
+      "architecture_source_path": "assets/pixel-evolutions/grand-industrial-exchange-v1.png",
+      "presentation_source_path": "assets/pixel-evolutions/grand-industrial-exchange-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "final_export_correction": "uniform 92.75% point-resize on an edge-compatible 1104x1656 scene extension, centered at x=40/y=60 before canonical resize; 12 px feather limited to source-frame edge background; original retained",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_RETAIL_SAFE_AREA_2026-12-02.md"
     },
     {
       "identity_id": "N07-I03",
@@ -1749,6 +1759,11 @@
       "date": "2026-12-02",
       "change": "Closed the Old World Steel Residential side-safe-area queue: Foundry Flats and Riveted Habitat pass unchanged; promoted Ironclad Arcology safe-area v2 with a 37 px horizontal and 56 px vertical retained-frame inset. Original v1 preserved.",
       "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_RESIDENTIAL_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Closed the Old World Steel Retail safe-area gate: Forge Market and Steelworks Arcade pass unchanged; promoted Grand Industrial Exchange safe-area v2 with a 37 px horizontal and 56 px vertical retained-frame inset. Original v1 preserved.",
+      "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_RETAIL_SAFE_AREA_2026-12-02.md"
     }
   ]
 }
