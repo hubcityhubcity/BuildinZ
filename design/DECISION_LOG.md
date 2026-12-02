@@ -456,3 +456,15 @@ A later decision may supersede an entry only by adding a new dated entry that na
 - **Evidence:** `ARTWORK_ENVIRONMENT_ENTERTAINMENT_PROMOTION_2026-12-02.md`.
 
 
+## 2026-12-02 — Landmark environment-normalization promotion and queue closure
+
+- **Delegated selection:** promote deterministic derivatives for Parthenon Apex, Crown of Olympus, Cardinal Apex and Crown of Flame as selected presentation masters.
+- **Preservation:** retain all four originals as architectural source masters with explicit source-to-derivative links.
+- **Verification:** binary masks protect 3,258,872 source pixels with 0 changes.
+- **Visual acceptance:** both complete Landmark lineages pass exact naming, observation-capacity progression, structural support, ceremonial crown/base framing and scene-reserve checks.
+- **Queue effect:** all twenty N09/N10 environment-normalization items are closed; no items remain.
+- **Status boundary:** queue closure is presentation-environment evidence only. It does not advance final NFT certification, edition/rarity production, permanent URI assignment or metadata freeze.
+- **Evidence:** `ARTWORK_ENVIRONMENT_LANDMARK_PROMOTION_2026-12-02.md`.
+
+
+

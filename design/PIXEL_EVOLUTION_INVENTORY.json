@@ -1378,31 +1378,41 @@
       "identity_id": "N09-I05",
       "stage": 2,
       "stage_name": "Parthenon Apex",
-      "path": "assets/pixel-evolutions/parthenon-apex-v1.png",
+      "path": "assets/candidates/environment-normalization/parthenon-apex-environment-composite-v1.png",
       "stage_i_path": "assets/pixel-stage-i/arcadia-beacon-v1.png",
       "architecture_reference": "assets/candidates/arcadia-prime-parthenon-apex-stage-2-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 2012922,
-      "sha256": "9f473cecedce3a2d8672c7d8ae8c251af0d7bd71ac280600bdc4695bb7b4e1f9",
-      "git_blob_sha": "4858de319dea9739a3d5320f2fc7470ce15d64c6",
-      "status": "delegated_visual_selection",
+      "bytes": 2354074,
+      "sha256": "c60d569fef2762fc321029efd22b9ccd5544062d0999baa1f33d94da2bc4f45b",
+      "git_blob_sha": "2c0744818affb7795c6e6ed4b4cf75f883408a71",
+      "status": "delegated_visual_selection_environment_normalized",
       "review": "passes delegated Stage II review. Arcadia Beacon grows decisively into a taller unoccupied civic landmark with exactly two enclosed cyan-glass observation galleries, clearly separated vertically. Both empty galleries contain only observation instruments and visibly bear on attached ring beams, columns, brackets and diagonal braces. A larger complete lantern/sensor crown remains structurally attached above the second gallery; the expanded ceremonial base, exact single naming, full street and useful sky reserve remain visible. No people, occupants, vehicles, commercial/residential/office program, floating geometry or edition traits are baked in.",
-      "reviewed_source_commit": "09e7887d21c7b9e9942ef19869fda98fc5b9169a"
+      "reviewed_source_commit": "6efe2d874d18de1acf06fcd40811ae296b142d80",
+      "architecture_source_path": "assets/pixel-evolutions/parthenon-apex-v1.png",
+      "environment_mask_path": "assets/qa/environment-normalization/parthenon-apex-mask-v1.png",
+      "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
+      "protected_pixels": 535234,
+      "protected_pixels_changed": 0
     },
     {
       "identity_id": "N09-I05",
       "stage": 3,
       "stage_name": "Crown of Olympus",
-      "path": "assets/pixel-evolutions/crown-of-olympus-v1.png",
+      "path": "assets/candidates/environment-normalization/crown-of-olympus-environment-composite-v1.png",
       "stage_i_path": "assets/pixel-stage-i/arcadia-beacon-v1.png",
       "architecture_reference": "assets/candidates/arcadia-prime-crown-of-olympus-stage-3-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 2143958,
-      "sha256": "e0ddd5a4014ab9d1377b0d3559d17cc925094a6aba9052103c0de9f259aea718",
-      "git_blob_sha": "49c8a499e4385bf066ffc4a35df8afb845e4bf9f",
-      "status": "delegated_visual_selection",
+      "bytes": 2480646,
+      "sha256": "a5e33041e39d18a54a82c683c2244430a6246dd7f03fd874dd93aea1aa48af7c",
+      "git_blob_sha": "1126e823a6595ebae8e623e44a61de0431d365f7",
+      "status": "delegated_visual_selection_environment_normalized",
       "review": "passes delegated Stage III review. The lineage becomes a broad monumental unoccupied civic landmark with exactly three enclosed, vertically separated observation galleries; each empty gallery contains only viewing instruments and visibly bears on attached ring beams, brackets, columns and braces. Monumental outer ribs and colonnades begin at the expanded ceremonial base and connect upward into the tower/gallery support system. The largest distinct lantern/sensor crown is structurally attached above the third gallery and does not read as a fourth gallery. Exact single naming, full base/street and useful sky reserve remain visible. Crown of Olympus decisively exceeds Parthenon Apex in breadth, observation capacity, structural complexity, base monumentality and crown scale. No people, occupants, vehicles, commercial/residential/office program, floating geometry or edition traits are baked in.",
-      "reviewed_source_commit": "09e7887d21c7b9e9942ef19869fda98fc5b9169a"
+      "reviewed_source_commit": "6efe2d874d18de1acf06fcd40811ae296b142d80",
+      "architecture_source_path": "assets/pixel-evolutions/crown-of-olympus-v1.png",
+      "environment_mask_path": "assets/qa/environment-normalization/crown-of-olympus-mask-v1.png",
+      "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
+      "protected_pixels": 742260,
+      "protected_pixels_changed": 0
     },
     {
       "identity_id": "N10-I01",
@@ -1570,31 +1580,41 @@
       "identity_id": "N10-I05",
       "stage": 2,
       "stage_name": "Cardinal Apex",
-      "path": "assets/pixel-evolutions/cardinal-apex-v1.png",
+      "path": "assets/candidates/environment-normalization/cardinal-apex-environment-composite-v1.png",
       "stage_i_path": "assets/pixel-stage-i/bloodmoon-beacon-v1.png",
       "architecture_reference": "assets/candidates/crimson-commons-cardinal-apex-stage-2-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 2196805,
-      "sha256": "e14c6376ebbdb6b65b368401dc3731a7d1e7aa157124dd830f770c6fbc364da8",
-      "git_blob_sha": "8d67a10551eb526e00644180eeb438bd69b37b0f",
-      "status": "delegated_visual_selection",
+      "bytes": 2398088,
+      "sha256": "7c1cecda227d9d242baecfbb84dd6ad225a573150bd198bdb78806487293347a",
+      "git_blob_sha": "cf48e01482bd24aff57e06dd38a4818303e8fc81",
+      "status": "delegated_visual_selection_environment_normalized",
       "review": "passes delegated Stage II review. The monumental civic gate grows decisively taller while preserving its central arch and ceremonial base. Exactly two vertically separated enclosed observation galleries contain only telescopes and are carried by attached ring beams, columns and diagonal braces. A complete ember-glass lantern crown, exact single mounted name, full dry base and sky/street reserve are visible. No people, vehicles, literal flame, smoke or edition traits are baked in.",
-      "reviewed_source_commit": "ec0ce2611df4b5b862139bffa86d81327cdba02d"
+      "reviewed_source_commit": "6efe2d874d18de1acf06fcd40811ae296b142d80",
+      "architecture_source_path": "assets/pixel-evolutions/cardinal-apex-v1.png",
+      "environment_mask_path": "assets/qa/environment-normalization/cardinal-apex-mask-v1.png",
+      "environment_plate_path": "assets/qa/environment-normalization/crimson-commons-environment-plate-v2.png",
+      "protected_pixels": 875909,
+      "protected_pixels_changed": 0
     },
     {
       "identity_id": "N10-I05",
       "stage": 3,
       "stage_name": "Crown of Flame",
-      "path": "assets/pixel-evolutions/crown-of-flame-v1.png",
+      "path": "assets/candidates/environment-normalization/crown-of-flame-environment-composite-v1.png",
       "stage_i_path": "assets/pixel-stage-i/bloodmoon-beacon-v1.png",
       "architecture_reference": "assets/candidates/crimson-commons-crown-of-flame-stage-3-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 2486461,
-      "sha256": "9dca54b01b7af7cd5bdb29fe5032464bc756a4661663cabb60a71c8dc513a5f3",
-      "git_blob_sha": "805e538c26c7e05b41de0afeab628eef71617fbe",
-      "status": "delegated_visual_selection",
+      "bytes": 2599547,
+      "sha256": "cd7b63c547f14bdfbbf6f3877a12c8d6a8e105839a095ea0d0450b9dbb2ce1fb",
+      "git_blob_sha": "9a48aab775cb781c07171c6b4ee7c10a5974f6e8",
+      "status": "delegated_visual_selection_environment_normalized",
       "review": "passes delegated Stage III review. The gate expands in height and breadth to exactly three vertically separated enclosed telescope galleries. Monumental outer ribs and colonnades begin at the expanded ceremonial base and connect into the gallery supports. The largest distinct attached ember lantern sits above the third gallery without reading as a fourth room. Exact single naming, full framing and scene-layer reserve pass; no people, vehicles, literal fire, smoke or edition traits are baked in.",
-      "reviewed_source_commit": "ec0ce2611df4b5b862139bffa86d81327cdba02d"
+      "reviewed_source_commit": "6efe2d874d18de1acf06fcd40811ae296b142d80",
+      "architecture_source_path": "assets/pixel-evolutions/crown-of-flame-v1.png",
+      "environment_mask_path": "assets/qa/environment-normalization/crown-of-flame-mask-v1.png",
+      "environment_plate_path": "assets/qa/environment-normalization/crimson-commons-environment-plate-v2.png",
+      "protected_pixels": 1105469,
+      "protected_pixels_changed": 0
     }
   ],
   "revision_history": [
@@ -1675,8 +1695,14 @@
       "date": "2026-12-02",
       "change": "Promoted deterministic environment-normalized presentation masters for N09-I04 Muse Hall → Apollo Palace → Olympian Conservatory and N10-I04 Ember Hall → Scarlet Palace → Crimson Coliseum; originals preserved; 0 protected pixels changed across four derivatives.",
       "evidence": "design/ARTWORK_ENVIRONMENT_ENTERTAINMENT_PROMOTION_2026-12-02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Promoted deterministic environment-normalized presentation masters for N09-I05 Arcadia Beacon → Parthenon Apex → Crown of Olympus and N10-I05 Bloodmoon Beacon → Cardinal Apex → Crown of Flame; originals preserved; 0 protected pixels changed across four derivatives. The 20-item queue is closed.",
+      "evidence": "design/ARTWORK_ENVIRONMENT_LANDMARK_PROMOTION_2026-12-02.md"
     }
   ]
 }
+
 
 

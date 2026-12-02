@@ -89,4 +89,11 @@ The N09-I04 and N10-I04 Stage II/III presentation items are closed. Apollo Palac
 
 Closed queue items to date: 16. Remaining queue items: 4. Evidence: `ARTWORK_ENVIRONMENT_ENTERTAINMENT_PROMOTION_2026-12-02.md`.
 
+## Landmark family closure — December 2, 2026
+
+The N09-I05 and N10-I05 Stage II/III presentation items are closed. Parthenon Apex, Crown of Olympus, Cardinal Apex and Crown of Flame now use deterministic environment-normalized selected derivatives. All original architecture sources remain preserved. Binary-mask protected-pixel comparisons report 0 changes across 3,258,872 pixels. Complete Stage I/II/III Landmark comparisons pass exact names, observation-capacity progression, structural support, ceremonial crown/base framing and scene-layer reserve.
+
+Closed queue items to date: 20. Remaining queue items: 0. The environment-normalization queue is complete. Evidence: `ARTWORK_ENVIRONMENT_LANDMARK_PROMOTION_2026-12-02.md`.
+
+
 
