@@ -781,3 +781,16 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 - [x] Recorded dimensions, bytes, SHA-256, Git blobs, architecture/presentation provenance and equal-width QA evidence in the canonical inventory and manifest.
 - [ ] Reconcile all 15 Arcadia Prime masters for collection-wide camera scale/background consistency, especially the smaller-on-canvas Crown of Olympus Stage III.
 - [ ] Keep edition rendering, rarity assignments, permanent URIs, metadata, website/contract integration and final NFT certification deferred until artwork gates complete.
+
+## December 2, 2026 — Arcadia Prime 15-stage final-export closure
+
+- [x] Re-opened all 15 current selected Arcadia Prime masters at native 1024×1536 and on a five-row 256×384 board with 3% guides.
+- [x] Measured the actual protected masks instead of relying on the November 7 camera impression.
+- [x] Confirmed Crown of Olympus is not smaller in current protected geometry: 742,260 protected pixels / 1010×1494 bound versus Parthenon Apex's 535,234 pixels / 1010×1465 bound.
+- [x] Confirmed Lyceum Galleria II, Infinite Forum III, Oracle Spire II, Parthenon Apex II and Crown of Olympus III each fail at least one 31/46 px guide.
+- [x] Preserved all five environment-normalized v1 presentations and original architecture masters; promoted versioned safe-area v2 presentations with 37 px horizontal / 56 px vertical retained-frame insets.
+- [x] Inspected Retail, Technology and Landmark corrected lineages at larger review size; exact names, functions, structural supports, progression, crowns/domes/antennae, entrances and bases pass without duplicated edge architecture or visible seams.
+- [x] Re-opened Residential and Entertainment corrections and unchanged Stage I masters on the final board; all 15 pass collection-level naming, type separation, progression, palette continuity and primary safe-area framing.
+- [x] Recorded six new asset records, updated five selected inventory paths and preserved full architecture/presentation provenance.
+- [ ] Reconcile the remaining final-export queue against Crimson Commons and select its first unclosed lineage gate.
+- [ ] Keep edition rendering, rarity assignments, permanent URIs, metadata, website/contract integration and final NFT certification deferred until artwork gates complete.

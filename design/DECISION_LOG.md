@@ -567,3 +567,15 @@ A later decision may supersede an entry only by adding a new dated entry that na
 - **Boundary:** This closes one final-export lineage gate only. Editions, rarity assignments, permanent URIs, metadata, contracts, minting and launch certification remain deferred.
 - **Evidence:** `FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/arcadia-prime-residential-safe-area-v2.png`.
 - **Exact next action:** Reconcile all 15 Arcadia Prime selected masters for camera scale, background continuity and safe-area consistency, especially the smaller-on-canvas Crown of Olympus Stage III; preserve program growth and avoid pixel-height claims.
+
+## 2026-12-02 — Arcadia Prime 15-stage final-export closure
+
+- **Measured gate:** Re-open all 15 current selected masters at native 1024×1536 and on a five-row guided board; use deterministic protected masks where available.
+- **Superseded observation:** The November 7 visual note that Crown of Olympus appeared smaller is stale. Crown's protected geometry is 742,260 pixels with a 1010×1494 bound; Parthenon Apex is 535,234 pixels with a 1010×1465 bound. Preserve both architectures and close the scale concern by measurement.
+- **Measured failures:** Lyceum Galleria touches both side edges; Infinite Forum touches both sides and begins 17 px from the top; Oracle Spire begins 28 px from the top; Parthenon Apex has 7/7/27/44 px left/right/top/bottom reserve; Crown of Olympus has 7/7/10/32 px.
+- **Correction decision:** Preserve all five environment-normalized v1 presentations and original architecture sources. Promote versioned safe-area v2 presentations using a uniform 92.75% retained-frame scale inside low-frequency 1104×1656 atmospheric extensions.
+- **Result:** Each corrected master has a 37 px horizontal / 56 px vertical retained-frame inset. Exact names, stocked Retail, secured research Technology, observation Landmark programs, attached supports, domes/crowns/antennae, entrances and bases remain intact.
+- **Neighborhood result:** All 15 Arcadia Prime masters pass the collection-level naming, building-type separation, evolution, support, palette, primary safe-area and scene-reserve review.
+- **Boundary:** This closes the Arcadia Prime architectural-master collection gate only. Edition renders, rarity assignment, permanent URIs, metadata, contracts, minting and launch certification remain deferred.
+- **Evidence:** `FINAL_EXPORT_ARCADIA_PRIME_COLLECTION_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/arcadia-prime-collection-safe-area-v2.png`.
+- **Exact next action:** Reconcile the remaining final-export queue against Crimson Commons and select its first unclosed lineage gate.

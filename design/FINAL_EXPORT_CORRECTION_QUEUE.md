@@ -15,6 +15,7 @@ Recorded November 7, 2026. Source snapshot: 0f42936444d372b3590913bae5be7e06189e
 | Old World Steel Entertainment I/II/III | Audit production-crop safe area, camera, typography, supports and venue-function readability. | FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted with 37/56 px frame inset** |
 | Old World Steel Landmark I/II/III | Audit production-crop safe area, camera, typography, supports and landmark-function readability. | FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted; 15-stage neighborhood review passes** |
 | Arcadia Prime Residential I/II/III | Verify/widen outer side and vertical safe areas at production export size. | FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted with 37/56 px frame inset** |
+| Arcadia Prime Retail II/III, Technology II, Landmark II/III and full 15-stage collection | Reconcile protected-mask crop reserve and stale camera-scale note; recheck all five lineages together. | FINAL_EXPORT_ARCADIA_PRIME_COLLECTION_SAFE_AREA_2026-12-02.md | **Closed — five corrected v2 masters promoted; 15-stage neighborhood review passes** |
 | All 150 selected base stage slots when complete | Standardize export safe areas, camera/style, typography and thumbnail readability; decode/checksum actual exports. | LAUNCH_CHECKLIST.md | Open |
 
 ## Closure evidence required
@@ -104,10 +105,10 @@ This historical continuation is superseded. Current selected base coverage is 15
 
 ## Arcadia collection review — November 7, 2026
 
-Actual15-source equal-width comparison completed; see ARCADIA_PRIME_COLLECTION_QA.md and ARCADIA_PRIME_LANDMARK_QA.md.15/15 base candidates retained, zero final-certified. Final camera/scale/background consistency and Residential side safe areas remain open alongside Beacon/Nexus corrections. No art generated or certification advanced. Next:Crimson Commons production brief verified against registry. Current coverage135/150 selected;15 remaining.
+Historical November 7 equal-width comparison completed; see ARCADIA_PRIME_COLLECTION_QA.md and ARCADIA_PRIME_LANDMARK_QA.md. Its open concerns are now superseded by the December 2 Residential and 15-stage closures below. Arcadia retains 15/15 selected architectural masters and zero final-certified assets.
 
 - [x] Arcadia Residential I/II/III: verified at production export size; Stage I passes unchanged and corrected Stage II/III v2 presentations are promoted.
-- [ ] Arcadia collection: reconcile camera scale/background variation, including smaller-on-canvas Landmark III; preserve program growth and avoid pixel-height claims.
+- [x] Arcadia collection: reconciled all 15 current masters; protected-mask measurement disproves the stale smaller-on-canvas Landmark III note, five measured safe-area failures are corrected, and program growth is preserved without pixel-height claims.
 
 ## Arcadia Prime Residential safe-area closure — December 2, 2026
 
@@ -117,6 +118,16 @@ Actual15-source equal-width comparison completed; see ARCADIA_PRIME_COLLECTION_Q
 - Exact single names, Residential escalation, inhabited balconies, Harmony's two towers/one braced private lounge/one elevated pool, Elysium's three towers/two supported bridges/several elevated pools, crowns, entrances, attached bases and dry scene reserve pass native and thumbnail review.
 - Equal-width evidence: `assets/qa/final-export/arcadia-prime-residential-safe-area-v2.png`.
 - Full evidence: `FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md`. Selected coverage remains 150/150; final NFT certification remains 0/150.
+
+## Arcadia Prime 15-stage collection closure — December 2, 2026
+
+- Re-opened all 15 current selected Arcadia Prime masters in canonical lineage order at native size and on a five-row 256×384 guided board.
+- Protected masks measured five remaining failures: Lyceum Galleria (0 px horizontal), Infinite Forum (0 px horizontal / 17 px top), Oracle Spire (28 px top), Parthenon Apex (7 px sides / 27 px top / 44 px bottom) and Crown of Olympus (7 px sides / 10 px top / 32 px bottom).
+- Versioned safe-area v2 presentations uniformly retain 92.75% of each accepted frame inside low-frequency atmospheric extensions, adding 37 px horizontal and 56 px vertical retained-frame insets. Original architecture and environment-normalized v1 presentations remain preserved.
+- Crown of Olympus is not smaller in the current protected geometry: 742,260 protected pixels and a 1010×1494 bound exceed Parthenon Apex's 535,234 pixels and 1010×1465 bound. The stale camera-scale concern is closed by measurement rather than architecture alteration.
+- All five lineages pass exact naming, function separation, I → II → III program growth, attached supports, Arcadia palette, primary safe-area framing and scene reserve on the final 15-stage board.
+- Evidence: `assets/qa/final-export/arcadia-prime-collection-safe-area-v2.png` and `FINAL_EXPORT_ARCADIA_PRIME_COLLECTION_SAFE_AREA_2026-12-02.md`.
+- Final NFT certification remains 0/150. Exact next gate: reconcile the remaining queue against Crimson Commons.
 
 ## Crimson Arcology checkpoint — November 7, 2026
 

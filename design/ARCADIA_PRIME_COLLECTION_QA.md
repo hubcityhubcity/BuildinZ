@@ -24,13 +24,15 @@ November 7, 2026. Source commit f31df3983e2d461c6617db3af0868d64ea0004aa. Actual
 
 All five functional identities remain distinct: domestic balcony units/private pools; stocked shops/escalators; robotics/testing; stages/audiences; civic viewing galleries. White stone/cobalt/cyan and gold/laurel trim recur. Each lineage adds program and structural complexity. Residential bridges/resort terraces, Retail galleries, Technology service bridges, Entertainment balconies and Landmark crown ribs visibly attach to supporting structures.
 
-Landmark progression is one enclosed viewing gallery at Arcadia Beacon, two separated viewing galleries/colonnaded summit at Parthenon Apex, then three crown galleries with broad outer ribs at Crown of Olympus. Exact names agree with selected manifest. III uses a wider camera and appears smaller on canvas: do not claim metric height progression from pixel height. Collection-wide scale/camera consistency requires final export review.
+Landmark progression is one enclosed viewing gallery at Arcadia Beacon, two separated viewing galleries/colonnaded summit at Parthenon Apex, then three crown galleries with broad outer ribs at Crown of Olympus. Exact names agree with selected manifest. December 2 protected-mask measurement supersedes the visual “smaller Stage III” impression: Crown occupies more protected pixels and a taller bound than Parthenon. No metric-height claim is made from pixel height.
 
 ## Open gates
 
-- Beacon finial top clearance and Nexus outer side clearance require correction.
+- Beacon finial top clearance and Nexus outer side clearance are closed; Beacon passes unchanged and Prime Mind Nexus safe-area v2 is selected.
 - Residential safe areas were closed December 2, 2026: Stage I passes unchanged; versioned Stage II/III safe-area v2 presentations are selected with 37 px horizontal / 56 px vertical retained-frame insets. See `FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md`.
-- Near-symmetric Entertainment II/III camera and varying backgrounds/scales need collection-wide style reconciliation.
-- Standardized margins, typography/thumbnail readability, actual edition renders, permanent storage/metadata and final release audit remain open.
+- Entertainment II/III camera consistency is closed with selected isometric v2 presentations.
+- Retail II/III, Technology II and Landmark II/III safe-area failures are closed with versioned safe-area v2 presentations.
+- All 15 selected Arcadia Prime architectural masters pass the collection-level native/thumbnail safe-area, naming, function, progression, support, palette and scene-reserve review recorded in `FINAL_EXPORT_ARCADIA_PRIME_COLLECTION_SAFE_AREA_2026-12-02.md`.
+- Actual edition renders, permanent storage/metadata and final release audit remain open.
 
-15/15 Arcadia base candidates retained; zero final-certified. No placeholder counted. Genesis coverage135/150 selected;15 remaining. Next: Crimson Commons production brief verified against registry before any generation. Preserve all originals and version corrections.
+15/15 Arcadia architectural masters remain selected; zero final-certified. No placeholder counted. All originals and version corrections are preserved. Next: reconcile the remaining final-export queue against Crimson Commons.

@@ -29,3 +29,5 @@ All three PNGs decoded/inspected at native1024×1536 and compared at equal512×7
 ## Required final corrections and limits
 
 Widen Nexus side framing before final export; recheck full silhouette and lettering after correction. Current candidate is not a final NFT render. Final standardized safe-area/thumbnail/text QA, 20 edition-finish renders per stage, permanent URI/metadata mapping and release audit remain open. Do not count temporary equal-width contact sheet as token artwork. All source originals retained. Next:Muse Hall, then Apollo Palace and Olympian Conservatory.
+
+Final-export addendum — December 2, 2026: Prime Mind Nexus side framing was already corrected in safe-area v2. Axiom Labs passes unchanged. Oracle Spire's protected mast begins 28 px from the top, inside the 46 px guide; its environment-normalized v1 presentation remains preserved and safe-area v2 is promoted with 37 px horizontal / 56 px vertical retained-frame insets. Exact names, research function, secured access, instrument decks, supported bridges, crowns and I → II → III progression pass the final 15-stage review. See `FINAL_EXPORT_ARCADIA_PRIME_COLLECTION_SAFE_AREA_2026-12-02.md`.

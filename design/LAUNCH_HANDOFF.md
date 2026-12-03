@@ -1,5 +1,31 @@
 # Genesis production handoff
 
+## Current checkpoint — December 2, 2026 (Arcadia Prime 15-stage final-export closure)
+
+Main inspected: `19c87de1a5e684e327e69c7041c992479e6ce868`. Read this before earlier checkpoints.
+
+All 15 current selected Arcadia Prime masters were decoded and reviewed together at native size and on a five-row 256×384 board with 3% production guides. Protected-mask measurement supersedes the stale November 7 impression that Crown of Olympus was smaller: Crown contains 742,260 protected pixels with a 1010×1494 bound, versus Parthenon Apex's 535,234 pixels and 1010×1465 bound.
+
+Five real safe-area failures were corrected:
+
+- Lyceum Galleria II: 0 px horizontal reserve.
+- Infinite Forum III: 0 px horizontal / 17 px top.
+- Oracle Spire II: 28 px top.
+- Parthenon Apex II: 7/7/27/44 px left/right/top/bottom.
+- Crown of Olympus III: 7/7/10/32 px.
+
+All five environment-normalized v1 presentations and original pixel architecture masters remain preserved. Selected safe-area v2 presentations retain 92.75% of the accepted frame within low-frequency atmospheric extensions, providing 37 px horizontal and 56 px vertical retained-frame insets. No architecture, sign, retail inventory, research deck, viewing gallery, support or crown was regenerated.
+
+The final board passes exact names, five distinct building functions, I → II → III program growth, physical supports, Arcadia palette, complete primary architecture and practical sky/street reserve. Arcadia Prime's 15-stage architectural-master collection-level final-export gate is closed. Final NFT certification remains 0/150; edition rendering and downstream launch work remain deferred behind the remaining artwork queue.
+
+Evidence:
+
+- `design/FINAL_EXPORT_ARCADIA_PRIME_COLLECTION_SAFE_AREA_2026-12-02.md`
+- `assets/qa/final-export/arcadia-prime-collection-safe-area-v2.png`
+- five selected v2 masters under `assets/candidates/final-export-corrections/`
+
+Exact next action: reconcile the remaining final-export correction queue against Crimson Commons and select its first unclosed lineage gate. Do not begin edition/rarity production until the artwork queue is closed.
+
 ## Current checkpoint — December 2, 2026 (Arcadia Prime Residential safe-area closure)
 
 Main inspected: `70cd7ae452ccafd6c0e28b4428610d136c5925c3`. Read this before earlier checkpoints.
