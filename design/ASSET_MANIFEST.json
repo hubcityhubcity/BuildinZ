@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0.0",
   "recorded_date": "2026-12-02",
-  "repository_commit": "d4d54ad4443c512a23d1ab49ce2a78cd7cc4c4d6",
+  "repository_commit": "168b19b5d139ab025de6f6f092e4b097633ac884",
   "scope_note": "Canonical repository inventory with historical assets preserved and all 150 current selected architectural masters explicitly recorded. Selected architectural master does not mean final NFT export certification.",
-  "integrity_note": "The 150 current selected masters were reconciled against the complete Git tree at repository commit d4d54ad4443c512a23d1ab49ce2a78cd7cc4c4d6. All selected paths resolve to that tree; the Arcadia Prime Residential additions were decoded locally and their dimensions, byte counts, SHA-256 and Git blob SHAs were reproduced before publication. Historical SHA-256 and dimensions remain carried from per-asset inventories and prior verification.",
+  "integrity_note": "The 150 current selected masters were reconciled against the complete Git tree at repository commit 168b19b5d139ab025de6f6f092e4b097633ac884. All selected paths resolve to that tree; the Arcadia Prime collection additions were decoded locally and their dimensions, byte counts, SHA-256 and Git blob SHAs were reproduced before publication. Historical SHA-256 and dimensions remain carried from per-asset inventories and prior verification.",
   "summary": {
     "asset_files": 616,
     "manifest_records": 530,
