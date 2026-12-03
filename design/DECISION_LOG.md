@@ -556,3 +556,14 @@ A later decision may supersede an entry only by adding a new dated entry that na
 - **Boundary:** This closes the bounded Old World Steel architectural-master final-export review only. Editions, rarity assignments, permanent URIs, metadata, contracts, minting and launch certification remain deferred.
 - **Evidence:** `FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/old-world-steel-landmark-safe-area-v2.png`; `assets/qa/final-export/old-world-steel-collection-safe-area-v2.png`.
 - **Exact next action:** Reconcile the correction queue against remaining neighborhoods and select the next unclosed collection-level final-export gate. Do not begin edition/rarity production until that queue closes.
+
+## 2026-12-02 — Arcadia Prime Residential final-export safe-area closure
+
+- **Measured gate:** Apply the 3% production-crop guides at native 1024×1536 and equal-width 512×768 review sizes.
+- **No-change decision:** Arcadian Residences I clears all guides with its complete dome, Residential facade, entrance, attached base and dry street reserve; do not create an unnecessary derivative.
+- **Correction decision:** Preserve the accepted Harmony Habitat and Elysium Arcology environment-normalized v1 presentations and promote versioned safe-area v2 presentations. Uniformly point-resize each accepted frame to 92.75% over a low-frequency edge-compatible 1104×1656 atmospheric extension; confine feathering to background.
+- **Result:** Both retained frames are inset 37 px left/right and 56 px top/bottom. Exact names, inhabited balconies, Harmony's two towers/one supported private lounge/one elevated pool, Elysium's three towers/two supported private sky bridges/several elevated pools, crowns, entrances, attached bases and scene reserve remain intact.
+- **Provenance:** Original pixel-evolution architecture masters and deterministic environment-normalized v1 presentations remain preserved. Their prior protected-pixel findings remain 1,069,843/0 changed for Harmony and 1,072,722/0 changed for Elysium.
+- **Boundary:** This closes one final-export lineage gate only. Editions, rarity assignments, permanent URIs, metadata, contracts, minting and launch certification remain deferred.
+- **Evidence:** `FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md`; `assets/qa/final-export/arcadia-prime-residential-safe-area-v2.png`.
+- **Exact next action:** Reconcile all 15 Arcadia Prime selected masters for camera scale, background continuity and safe-area consistency, especially the smaller-on-canvas Crown of Olympus Stage III; preserve program growth and avoid pixel-height claims.

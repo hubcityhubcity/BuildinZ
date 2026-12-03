@@ -1,5 +1,24 @@
 # Genesis production handoff
 
+## Current checkpoint — December 2, 2026 (Arcadia Prime Residential safe-area closure)
+
+Main inspected: `70cd7ae452ccafd6c0e28b4428610d136c5925c3`. Read this before earlier checkpoints.
+
+Arcadian Residences I passes the 3% production-crop guides unchanged. Harmony Habitat's accepted environment-normalized presentation reached the side/bottom reserve. Elysium Arcology's accepted environment-normalized presentation reached the side/bottom reserve and placed its crown finial inside the top guide. Both v1 presentations and original architecture masters remain preserved.
+
+Selected versioned safe-area v2 presentations uniformly point-resize the accepted Stage II/III frames to 92.75% over low-frequency edge-compatible atmospheric extensions. The retained source frames are inset 37 px horizontally and 56 px vertically. No building, sign, amenity or support was regenerated. Exact single names, inhabited Residential function, Harmony's exactly two towers/one enclosed braced private lounge/one elevated pool, Elysium's exactly three towers/two distinct supported private sky bridges/several elevated pools, complete crowns, entrances, bases and future scene reserve pass native and thumbnail review.
+
+Evidence:
+
+- `design/FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md`
+- `assets/qa/final-export/arcadia-prime-residential-safe-area-v2.png`
+- `assets/candidates/final-export-corrections/harmony-habitat-safe-area-v2.png`
+- `assets/candidates/final-export-corrections/elysium-arcology-safe-area-v2.png`
+
+Selected architectural-master coverage remains 150/150; final NFT certification remains 0/150. Edition traits, rarity assignments, permanent URIs, metadata freeze, website/contract integration, minting and launch certification stay deferred behind the artwork queue.
+
+Exact next action: reconcile all 15 Arcadia Prime selected masters for camera scale, background continuity and safe-area consistency, with special attention to the smaller-on-canvas Crown of Olympus Stage III. Preserve program growth and avoid metric-height claims based on pixel height.
+
 ## Current checkpoint — December 2, 2026 (Old World Steel Landmark and neighborhood closure)
 
 Main inspected: `e8f11addfc91908571d96f1cb192d6389407a05c`. Read this before earlier checkpoints.

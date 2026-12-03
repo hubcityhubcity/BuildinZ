@@ -15,4 +15,6 @@ Recorded November 6, 2026 (America/Chicago), parent 1f676b9e7cd78cb7b83fa107bf3f
 
 Detailed architecture is delegated production choice, not prior owner artwork approval. No screens introduced; Neon Heights screen escalation remains specific to approved Neon architecture. Candidate selection is not final NFT/edition certification, permanent storage/metadata or launch/security readiness. Temporary comparison not release art.
 
-Next:Agora Plaza → Lyceum Galleria → Infinite Forum under ARCADIA_PRIME_PRODUCTION_BRIEF.md.
+Final-export addendum — December 2, 2026: the current Stage I selected master passes the 3% production-crop guides unchanged. The accepted environment-normalized Stage II and III presentations reached/crossed horizontal or vertical guides, so versioned safe-area v2 presentations were promoted with 37 px horizontal and 56 px vertical retained-frame insets. Architecture, naming, Residential program and prior zero-change environment-normalization provenance are preserved. See `FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md` and `assets/qa/final-export/arcadia-prime-residential-safe-area-v2.png`.
+
+Next: reconcile all 15 Arcadia Prime selected masters for collection-wide camera scale/background consistency, especially the smaller-on-canvas Landmark III.

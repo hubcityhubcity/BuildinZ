@@ -5,8 +5,8 @@
   "scope_note": "Canonical repository inventory with historical assets preserved and all 150 current selected architectural masters explicitly recorded. Selected architectural master does not mean final NFT export certification.",
   "integrity_note": "The 150 current selected masters were reconciled against the complete Git tree at repository commit 57d29915d07d1ee8aed9aaac09bafdeab08ac71a. All declared paths, byte counts and Git blob SHAs match; no selected path/blob/recorded SHA-256 duplicates were found. SHA-256 and dimensions are carried from the per-asset inventories and prior local verification, not recomputed from all blobs in this audit.",
   "summary": {
-    "asset_files": 607,
-    "manifest_records": 521,
+    "asset_files": 610,
+    "manifest_records": 524,
     "selected_architectural_master_stage_assets": 150,
     "selected_stage_i_architectural_masters": 50,
     "selected_evolution_architectural_masters": 100,
@@ -9618,16 +9618,16 @@
         "width": 1024,
         "height": 1536
       },
-      "classification": "selected-architectural-master-environment-normalized",
+      "classification": "preserved-architectural-presentation-source-master",
       "neighborhood": "Arcadia Prime",
       "identity_name": "Harmony Habitat",
       "stage": 2,
       "building_type": "Residential",
       "selected_for_prototype": true,
-      "selected_for_architectural_master": true,
+      "selected_for_architectural_master": false,
       "final_nft_certification": false,
-      "evidence": "design/ARTWORK_ENVIRONMENT_RESIDENTIAL_PROMOTION_2026-11-27.md",
-      "selection_status": "delegated_visual_selection_environment_normalized",
+      "evidence": "design/FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md",
+      "selection_status": "preserved_presentation_source_replaced_by_safe_area_v2",
       "architecture_source_path": "assets/pixel-evolutions/harmony-habitat-v1.png",
       "environment_mask_path": "assets/qa/environment-normalization/harmony-habitat-mask-v1.png",
       "protected_pixels": 1069843,
@@ -9722,21 +9722,21 @@
         "width": 1024,
         "height": 1536
       },
-      "classification": "selected-architectural-master-environment-normalized",
+      "classification": "preserved-architectural-presentation-source-master",
       "neighborhood": "Arcadia Prime",
       "identity_id": "N09-I01",
       "identity_name": "Elysium Arcology",
       "stage": 3,
       "building_type": "Residential",
       "selected_for_prototype": true,
-      "selected_for_architectural_master": true,
+      "selected_for_architectural_master": false,
       "final_nft_certification": false,
-      "selection_status": "delegated_visual_selection_environment_normalized",
+      "selection_status": "preserved_presentation_source_replaced_by_safe_area_v2",
       "architecture_source_path": "assets/pixel-evolutions/elysium-arcology-v1.png",
       "environment_mask_path": "assets/qa/environment-normalization/elysium-arcology-mask-v1.png",
       "protected_pixels": 1072722,
       "protected_pixels_changed": 0,
-      "evidence": "design/ARTWORK_ENVIRONMENT_RESIDENTIAL_PROMOTION_2026-11-27.md"
+      "evidence": "design/FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md"
     },
     {
       "path": "assets/candidates/environment-normalization/crimson-arcology-environment-composite-v1.png",
@@ -11153,6 +11153,92 @@
       "selected_for_prototype": false,
       "final_nft_certification": false,
       "evidence": "five-row 256×384 review of all selected Old World Steel stages with 3% guides; design/FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "path": "assets/candidates/final-export-corrections/harmony-habitat-safe-area-v2.png",
+      "bytes": 2178405,
+      "git_blob_sha": "9f644afb5aeae8c12cf7ef883d32f13c4af725cb",
+      "sha256": "32c2bf792c6701ce3074f2faede767f65219fbe36e4ec470b2995eaa2f02763f",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "classification": "selected-architectural-master-final-export-corrected",
+      "neighborhood": "Arcadia Prime",
+      "identity_id": "N09-I01",
+      "identity_name": "Harmony Habitat",
+      "stage": 2,
+      "building_type": "Residential",
+      "selected_for_prototype": true,
+      "selected_for_architectural_master": true,
+      "final_nft_certification": false,
+      "selection_status": "delegated_visual_selection_final_export_corrected",
+      "architecture_source_path": "assets/pixel-evolutions/harmony-habitat-v1.png",
+      "presentation_source_path": "assets/candidates/environment-normalization/harmony-habitat-environment-composite-v1.png",
+      "environment_mask_path": "assets/qa/environment-normalization/harmony-habitat-mask-v1.png",
+      "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
+      "protected_pixels": 1069843,
+      "protected_pixels_changed": 0,
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "correction_method": "uniform 92.75% point-resize on a low-frequency edge-compatible 1104x1656 atmospheric extension; centered x=40/y=60; source-frame edge-background feather only; original retained",
+      "evidence": "design/FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "path": "assets/candidates/final-export-corrections/elysium-arcology-safe-area-v2.png",
+      "bytes": 2344730,
+      "git_blob_sha": "4d95e32012e2a868adb5251003ac6e0bbfd0f09b",
+      "sha256": "1908cb6e8224df2daccf858ac2b9a263163edbddde02bcab8a52b458b373e7df",
+      "dimensions": {
+        "width": 1024,
+        "height": 1536
+      },
+      "classification": "selected-architectural-master-final-export-corrected",
+      "neighborhood": "Arcadia Prime",
+      "identity_id": "N09-I01",
+      "identity_name": "Elysium Arcology",
+      "stage": 3,
+      "building_type": "Residential",
+      "selected_for_prototype": true,
+      "selected_for_architectural_master": true,
+      "final_nft_certification": false,
+      "selection_status": "delegated_visual_selection_final_export_corrected",
+      "architecture_source_path": "assets/pixel-evolutions/elysium-arcology-v1.png",
+      "presentation_source_path": "assets/candidates/environment-normalization/elysium-arcology-environment-composite-v1.png",
+      "environment_mask_path": "assets/qa/environment-normalization/elysium-arcology-mask-v1.png",
+      "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
+      "protected_pixels": 1072722,
+      "protected_pixels_changed": 0,
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "correction_method": "uniform 92.75% point-resize on a low-frequency edge-compatible 1104x1656 atmospheric extension; centered x=40/y=60; source-frame edge-background feather only; building-free vertical sky sample extends top reserve; original retained",
+      "evidence": "design/FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "path": "assets/qa/final-export/arcadia-prime-residential-safe-area-v2.png",
+      "bytes": 2205559,
+      "git_blob_sha": "0e1612580323fa7c00d8ec3e46ce59094ffe3f1d",
+      "sha256": "5164970a7d47bf394cefd8d15402b9b41f602612b94c8758dad8b26e260a328d",
+      "dimensions": {
+        "width": 1536,
+        "height": 768
+      },
+      "classification": "final-export-qa-evidence",
+      "neighborhood": "Arcadia Prime",
+      "identity_name": "Arcadian Residences / Harmony Habitat / Elysium Arcology",
+      "stage": null,
+      "building_type": "Residential",
+      "selected_for_prototype": false,
+      "final_nft_certification": false,
+      "evidence": "equal-width 512×768 lineage review with 3% horizontal/vertical guides; design/FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md"
     }
   ]
 }

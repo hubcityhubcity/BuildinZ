@@ -1310,41 +1310,59 @@
       "identity_id": "N09-I01",
       "stage": 2,
       "stage_name": "Harmony Habitat",
-      "path": "assets/candidates/environment-normalization/harmony-habitat-environment-composite-v1.png",
+      "path": "assets/candidates/final-export-corrections/harmony-habitat-safe-area-v2.png",
       "stage_i_path": "assets/pixel-stage-i/arcadian-residences-v2.png",
       "architecture_reference": "assets/candidates/arcadia-prime-harmony-habitat-stage-2-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 2433132,
-      "sha256": "98d70bd38e0b1aeeb419dc3beda6edf05901ecc3236977cbdc6c280666c45205",
-      "git_blob_sha": "955c1dc4c93cb854eacc060cfd6c6e3a7eb9b7cd",
-      "status": "delegated_visual_selection_environment_normalized",
-      "review": "passes delegated Stage II review. Arcadian Residences grows decisively into exactly two substantially taller inhabited apartment towers. One enclosed private sky lounge bridges both towers and visibly bears on four diagonal braces tied into the structural cores; one larger elevated residents' pool and seating deck sit above it. Repeated domestic balconies, warm occupied interiors, white stone, cobalt panels, cyan glazing, restrained gold/laurel accents, exact single naming, complete crowns/base/street and useful sky/foreground reserve remain visible. No people, vehicles, shops, laboratories, performance program, ground-level pool, public resort, floating geometry or edition traits are baked in. Environment presentation normalized by binary-mask compositing; every protected source RGB pixel is unchanged. Complete three-stage Residential comparison passed November 27, 2026.",
+      "bytes": 2178405,
+      "sha256": "32c2bf792c6701ce3074f2faede767f65219fbe36e4ec470b2995eaa2f02763f",
+      "git_blob_sha": "9f644afb5aeae8c12cf7ef883d32f13c4af725cb",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage II review. Arcadian Residences grows decisively into exactly two substantially taller inhabited apartment towers. One enclosed private sky lounge bridges both towers and visibly bears on four diagonal braces tied into the structural cores; one larger elevated residents' pool and seating deck sit above it. Repeated domestic balconies, warm occupied interiors, white stone, cobalt panels, cyan glazing, restrained gold/laurel accents, exact single naming, complete crowns/base/street and useful sky/foreground reserve remain visible. No people, vehicles, shops, laboratories, performance program, ground-level pool, public resort, floating geometry or edition traits are baked in. Environment presentation normalized by binary-mask compositing; every protected source RGB pixel is unchanged. Complete three-stage Residential comparison passed November 27, 2026. Final-export safe-area v2 promoted December 2, 2026 after the accepted presentation reached the side/bottom reserve. Uniform 92.75% retained-frame scale provides 37 px horizontal and 56 px vertical insets; native and thumbnail lineage review passes.",
       "reviewed_source_commit": "cb00c93eb3577b6634a7fc2241c9dc90e5393271",
       "architecture_source_path": "assets/pixel-evolutions/harmony-habitat-v1.png",
       "environment_mask_path": "assets/qa/environment-normalization/harmony-habitat-mask-v1.png",
       "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
       "protected_pixels": 1069843,
-      "protected_pixels_changed": 0
+      "protected_pixels_changed": 0,
+      "presentation_source_path": "assets/candidates/environment-normalization/harmony-habitat-environment-composite-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "final_export_correction": "uniform 92.75% point-resize on a low-frequency edge-compatible 1104x1656 atmospheric extension; centered x=40/y=60; source-frame edge-background feather only; original retained",
+      "final_export_evidence": "design/FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md"
     },
     {
       "identity_id": "N09-I01",
       "stage": 3,
       "stage_name": "Elysium Arcology",
-      "path": "assets/candidates/environment-normalization/elysium-arcology-environment-composite-v1.png",
+      "path": "assets/candidates/final-export-corrections/elysium-arcology-safe-area-v2.png",
       "stage_i_path": "assets/pixel-stage-i/arcadian-residences-v2.png",
       "architecture_reference": "assets/candidates/arcadia-prime-elysium-arcology-stage-3-v1.png",
       "dimensions": "1024x1536",
-      "bytes": 2612383,
-      "sha256": "7d40a092987131d65e40af916df6ce25dc3fbec182e3517c9069dc7d22d5a6a4",
-      "git_blob_sha": "8ceff56c5075abe5009bd963264cd04958f46a8f",
-      "status": "delegated_visual_selection_environment_normalized",
-      "review": "passes delegated Stage III review. The lineage becomes exactly three substantial inhabited apartment towers: a dominant taller center tower plus two substantial side towers. Two distinct enclosed private sky lounge/resort bridges sit at different heights and visibly bear on structural braces; several elevated resident pools remain above grade. The largest attached cobalt-and-gold geometric crown, repeated domestic balconies, warm occupied interiors, exact single naming, complete base/street and useful sky/foreground reserve remain visible. Elysium decisively exceeds Harmony in height, breadth, dwelling capacity, private amenity capacity and crown complexity. No people, vehicles, commercial/laboratory/performance program, ground-level pool, public resort, floating geometry or edition traits are baked in. Environment presentation normalized by binary-mask compositing; every protected source RGB pixel is unchanged. Complete three-stage Residential comparison passed November 27, 2026.",
+      "bytes": 2344730,
+      "sha256": "1908cb6e8224df2daccf858ac2b9a263163edbddde02bcab8a52b458b373e7df",
+      "git_blob_sha": "4d95e32012e2a868adb5251003ac6e0bbfd0f09b",
+      "status": "delegated_visual_selection_final_export_corrected",
+      "review": "passes delegated Stage III review. The lineage becomes exactly three substantial inhabited apartment towers: a dominant taller center tower plus two substantial side towers. Two distinct enclosed private sky lounge/resort bridges sit at different heights and visibly bear on structural braces; several elevated resident pools remain above grade. The largest attached cobalt-and-gold geometric crown, repeated domestic balconies, warm occupied interiors, exact single naming, complete base/street and useful sky/foreground reserve remain visible. Elysium decisively exceeds Harmony in height, breadth, dwelling capacity, private amenity capacity and crown complexity. No people, vehicles, commercial/laboratory/performance program, ground-level pool, public resort, floating geometry or edition traits are baked in. Environment presentation normalized by binary-mask compositing; every protected source RGB pixel is unchanged. Complete three-stage Residential comparison passed November 27, 2026. Final-export safe-area v2 promoted December 2, 2026 after the accepted presentation reached the side/bottom reserve and its crown finial entered the top guide. Uniform 92.75% retained-frame scale provides 37 px horizontal and 56 px vertical insets; native and thumbnail lineage review passes.",
       "reviewed_source_commit": "cb00c93eb3577b6634a7fc2241c9dc90e5393271",
       "architecture_source_path": "assets/pixel-evolutions/elysium-arcology-v1.png",
       "environment_mask_path": "assets/qa/environment-normalization/elysium-arcology-mask-v1.png",
       "environment_plate_path": "assets/qa/environment-normalization/arcadia-prime-environment-plate-v1.png",
       "protected_pixels": 1072722,
-      "protected_pixels_changed": 0
+      "protected_pixels_changed": 0,
+      "presentation_source_path": "assets/candidates/environment-normalization/elysium-arcology-environment-composite-v1.png",
+      "safe_area_frame_inset_px": {
+        "left": 37,
+        "right": 37,
+        "top": 56,
+        "bottom": 56
+      },
+      "final_export_correction": "uniform 92.75% point-resize on a low-frequency edge-compatible 1104x1656 atmospheric extension; centered x=40/y=60; source-frame edge-background feather only; building-free vertical sky sample extends top reserve; original retained",
+      "final_export_evidence": "design/FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md"
     },
     {
       "identity_id": "N09-I02",
@@ -1839,6 +1857,11 @@
       "date": "2026-12-02",
       "change": "Closed the Old World Steel Landmark and neighborhood safe-area gates: Rivet Monument passes unchanged; promoted Iron Crown Spire and Colossus of Steel safe-area v2 presentations with 37 px horizontal and 56 px vertical retained-frame insets; all 15 Old World Steel masters rechecked together and pass. Original v1 sources preserved; finial-crossing sky sample rejected.",
       "evidence": "design/FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md"
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Closed the Arcadia Prime Residential safe-area gate: Arcadian Residences passes unchanged; promoted Harmony Habitat and Elysium Arcology safe-area v2 presentations with 37 px horizontal and 56 px vertical retained-frame insets. Original architecture and environment-normalized v1 presentations preserved.",
+      "evidence": "design/FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md"
     }
   ]
 }

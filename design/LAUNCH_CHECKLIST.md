@@ -703,7 +703,7 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 - [x] Recompare complete Residential and Technology lineages at equal width.
 - [x] Record selected paths, byte counts, SHA-256 and Git blob IDs in the inventory and manifest.
 - [x] Close both Moonline Harbor top-clearance queue entries without advancing final NFT certification.
-- [ ] Audit Old World Steel Residential I/II/III left/right safe areas.
+- [x] Audit Old World Steel Residential I/II/III left/right safe areas; closed in the December 2 Old World Steel Residential checkpoint.
 
 
 
@@ -767,4 +767,17 @@ Verified15 unique Crimson type/stage slots against actual repository blobs/sizes
 - [x] Re-opened all 15 selected Old World Steel masters in a five-row 256×384 board with guides; naming, building-type separation, evolution, support, palette continuity and primary safe-area framing pass.
 - [x] Recorded dimensions, modes, bytes, SHA-256, Git blobs, source relationships and both QA derivatives in the evolution inventory and asset manifest.
 - [ ] Reconcile the remaining collection-wide final-export correction queue and select the next unclosed neighborhood gate.
+- [ ] Keep edition rendering, rarity assignments, permanent URIs, metadata, website/contract integration and final NFT certification deferred until artwork gates complete.
+
+## December 2, 2026 — Arcadia Prime Residential final-export checkpoint
+
+- [x] Re-opened the actual selected Arcadian Residences, Harmony Habitat and Elysium Arcology repository PNGs; reproduced source dimensions, byte counts and SHA-256 values.
+- [x] Applied 3% horizontal/vertical production-crop guides (31/46 px native; 16/23 px at 512×768 review size).
+- [x] Confirmed Arcadian Residences I passes unchanged with its full dome, Residential facade, entrance, attached base and street reserve.
+- [x] Confirmed Harmony Habitat's accepted environment-normalized presentation reaches the side/bottom reserve; preserved it and promoted safe-area v2.
+- [x] Confirmed Elysium Arcology's accepted environment-normalized presentation reaches the side/bottom reserve and places its crown finial inside the top guide; preserved it and promoted safe-area v2.
+- [x] Verified both v2 presentations retain a 37 px horizontal / 56 px vertical source-frame inset without architectural regeneration.
+- [x] Inspected the complete lineage at native and thumbnail sizes; exact names, Residential function, two-tower/three-tower progression, private supported sky lounges, elevated pools, crowns, bases and future scene reserve pass.
+- [x] Recorded dimensions, bytes, SHA-256, Git blobs, architecture/presentation provenance and equal-width QA evidence in the canonical inventory and manifest.
+- [ ] Reconcile all 15 Arcadia Prime masters for collection-wide camera scale/background consistency, especially the smaller-on-canvas Crown of Olympus Stage III.
 - [ ] Keep edition rendering, rarity assignments, permanent URIs, metadata, website/contract integration and final NFT certification deferred until artwork gates complete.

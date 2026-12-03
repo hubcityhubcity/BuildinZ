@@ -29,7 +29,7 @@ Landmark progression is one enclosed viewing gallery at Arcadia Beacon, two sepa
 ## Open gates
 
 - Beacon finial top clearance and Nexus outer side clearance require correction.
-- Residential outer side safe areas need review at final export size; add to correction queue.
+- Residential safe areas were closed December 2, 2026: Stage I passes unchanged; versioned Stage II/III safe-area v2 presentations are selected with 37 px horizontal / 56 px vertical retained-frame insets. See `FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md`.
 - Near-symmetric Entertainment II/III camera and varying backgrounds/scales need collection-wide style reconciliation.
 - Standardized margins, typography/thumbnail readability, actual edition renders, permanent storage/metadata and final release audit remain open.
 

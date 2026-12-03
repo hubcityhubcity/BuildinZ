@@ -14,6 +14,7 @@ Recorded November 7, 2026. Source snapshot: 0f42936444d372b3590913bae5be7e06189e
 | Old World Steel Technology I/II/III | Audit production-crop safe area, camera, typography and research-function readability. | FINAL_EXPORT_OLD_WORLD_STEEL_TECHNOLOGY_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted with 37/56 px frame inset** |
 | Old World Steel Entertainment I/II/III | Audit production-crop safe area, camera, typography, supports and venue-function readability. | FINAL_EXPORT_OLD_WORLD_STEEL_ENTERTAINMENT_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted with 37/56 px frame inset** |
 | Old World Steel Landmark I/II/III | Audit production-crop safe area, camera, typography, supports and landmark-function readability. | FINAL_EXPORT_OLD_WORLD_STEEL_LANDMARK_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted; 15-stage neighborhood review passes** |
+| Arcadia Prime Residential I/II/III | Verify/widen outer side and vertical safe areas at production export size. | FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md | **Closed — Stage I passes unchanged; corrected Stages II/III v2 promoted with 37/56 px frame inset** |
 | All 150 selected base stage slots when complete | Standardize export safe areas, camera/style, typography and thumbnail readability; decode/checksum actual exports. | LAUNCH_CHECKLIST.md | Open |
 
 ## Closure evidence required
@@ -99,14 +100,23 @@ This historical continuation is superseded. Current selected base coverage is 15
 - Corrected top clearances measure 57 px for Lunar Marina Arcology and 78 px for Tidal Array.
 - Native and 256×384 review passes exact single names, complete crowns/masts, residential/research function, supported bridge/deck/pier structures, full access routes and wet-street foregrounds.
 - Equal-width Residential and Technology evidence: `assets/qa/final-export/moonline-harbor-safe-area-lineages-v2.png`.
-- Final NFT certification remains 0/150. The next specific queue gate is Old World Steel Residential I/II/III side-safe-area review.
+- Final NFT certification remains 0/150. The historical next action was Old World Steel Residential; that neighborhood is now closed. Use the newest checkpoint below.
 
 ## Arcadia collection review — November 7, 2026
 
 Actual15-source equal-width comparison completed; see ARCADIA_PRIME_COLLECTION_QA.md and ARCADIA_PRIME_LANDMARK_QA.md.15/15 base candidates retained, zero final-certified. Final camera/scale/background consistency and Residential side safe areas remain open alongside Beacon/Nexus corrections. No art generated or certification advanced. Next:Crimson Commons production brief verified against registry. Current coverage135/150 selected;15 remaining.
 
-- [ ] Arcadia Residential I/II/III: verify/widen outer side safe areas at production export size.
+- [x] Arcadia Residential I/II/III: verified at production export size; Stage I passes unchanged and corrected Stage II/III v2 presentations are promoted.
 - [ ] Arcadia collection: reconcile camera scale/background variation, including smaller-on-canvas Landmark III; preserve program growth and avoid pixel-height claims.
+
+## Arcadia Prime Residential safe-area closure — December 2, 2026
+
+- Arcadian Residences I decodes and clears all 3% guides unchanged at native and 512×768 review sizes.
+- Harmony Habitat environment-composite v1 reaches the side/bottom reserve. Elysium Arcology environment-composite v1 reaches the side/bottom reserve and places its crown finial inside the top guide. Both presentations remain preserved.
+- Versioned `harmony-habitat-safe-area-v2.png` and `elysium-arcology-safe-area-v2.png` uniformly point-resize the accepted presentations to 92.75% over low-frequency edge-compatible atmospheric extensions. Their retained source frames are inset 37 px horizontally and 56 px vertically.
+- Exact single names, Residential escalation, inhabited balconies, Harmony's two towers/one braced private lounge/one elevated pool, Elysium's three towers/two supported bridges/several elevated pools, crowns, entrances, attached bases and dry scene reserve pass native and thumbnail review.
+- Equal-width evidence: `assets/qa/final-export/arcadia-prime-residential-safe-area-v2.png`.
+- Full evidence: `FINAL_EXPORT_ARCADIA_PRIME_RESIDENTIAL_SAFE_AREA_2026-12-02.md`. Selected coverage remains 150/150; final NFT certification remains 0/150.
 
 ## Crimson Arcology checkpoint — November 7, 2026
 
@@ -115,6 +125,3 @@ Built-in generation used Scarlet Habitat v1 reference. Actual output inspected: 
 Path assets/candidates/crimson-commons-crimson-arcology-stage-3-v1.png;3279182 bytes;1024×1536;PNG verified;SHA-256 aa3f774e7e9684cc79772463fe4d8f56a9bc92f44de947f2115ea106ec8e1102;Git blob f01f32381a7fe9ac19e51cf8eb4352dbe4cc415b.
 
 Totals171 assets;123 non-Neon selected+15 Neon prototypes=138/150 base slots;12 remaining;zero final-certified. Crimson3/15. Exact next:actual equal-width Residential comparison before Commons Market. Preserve III top margin and I/II site safe-area/style review on final correction queue. No paid/wallet/deploy/mint/public messaging action.
-
-
-
